@@ -4,12 +4,14 @@
 // of these requires investigation in context; record blocked matches too.
 let lookback = 30d;
 let BlockIPs = dynamic([
+    "2.26.80.51",
     "23.158.220.98",
     "23.248.249.90",
     "31.77.229.35",
     "38.244.50.120",
     "45.153.126.223",
     "65.87.223.26",
+    "78.47.123.137",
     "85.11.167.52",
     "85.11.168.45",
     "89.46.234.50",
@@ -158,6 +160,7 @@ let IOCDomains = dynamic([
     "fofoapi.com",
     "gdp.gasjy.kdns.fr",
     "gds.gasjy.kdns.fr",
+    "internet-money.xyz",
     "lanmao666.com",
     "lanmao666.xyz",
     "nginxmysql.com",
@@ -174,6 +177,7 @@ let Hashes = dynamic([
     "364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab",
     "3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4",
     "49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068",
+    "9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1",
     "d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573"
 ]);
 union
