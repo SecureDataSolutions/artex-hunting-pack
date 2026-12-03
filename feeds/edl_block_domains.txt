@@ -4,6 +4,7 @@ boss.jytian.cc.cd
 c.xs1.ccwu.cc
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr
+internet-money.xyz
 nginxmysql.com
 sqlserver-sqlite.com
 ssh.gputw.ai
