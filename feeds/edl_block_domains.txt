@@ -5,6 +5,7 @@ c.xs1.ccwu.cc
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr
 nginxmysql.com
+shiplyx.net
 sqlserver-sqlite.com
 ssh.gputw.ai
 vps.xs1.ccwu.cc
