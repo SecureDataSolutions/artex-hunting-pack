@@ -1,0 +1,485 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): Primary tool server: open directory, Chisel endpoint, OOB listener, collector (ports 8000/8081/18080/47111/9998/8443)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "4fabc1b9-9367-563d-b77e-dd72a414ed4b",
+    "value": "156.240.9.93"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): WordPress attack-kit host and ARTEX console (ports 8787/8080)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "469ff742-cb32-59a3-ac92-081f842cf1da",
+    "value": "156.233.235.221"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): ARTEX console on 8787",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "4d26bc26-5a2e-5fdd-b3af-996d577a6ffc",
+    "value": "182.16.82.194"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): ARTEX console on 8787",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "686f148c-b508-5a9b-b73a-54f4dbc67628",
+    "value": "148.66.59.46"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): ARTEX console on 8787",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "03e16ceb-1c95-5fea-96d5-6be9183c2fad",
+    "value": "148.66.13.106"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): Scope Sentry and Sub2API (ports 8082/18080)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1f2bb0af-3d0d-59f8-9985-dc8f17b56f57",
+    "value": "148.66.13.70"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): airsuperMAN console with /leak exfiltration endpoint (port 19000); earliest operator infra (RDP cert, 2026-09-16)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "7c8f1fe8-8516-51e9-83b3-0fded465f656",
+    "value": "154.36.161.241"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): airsuperMAN and CyberSuperMan (renamed CyberStrikeAI) consoles (ports 19000/18080)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "88bf22f3-052c-5896-a944-f813319b3b21",
+    "value": "23.132.132.30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): airsuperMAN console on 19000",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "901d3ded-cec1-57a1-8645-fbcd7231657c",
+    "value": "23.132.132.70"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): airsuperMAN console on 19000",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "47192106-318b-57d3-b500-f8317a7ba227",
+    "value": "186.244.247.196"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan console (18080) and payout console (16000)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "8c8334d5-2006-53af-bdf9-49966cabe752",
+    "value": "23.153.36.167"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan (renamed CyberStrikeAI) console on 18080",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "f9cfdbb7-45e5-5b56-9cec-a1bdb319efd2",
+    "value": "23.153.36.230"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan (renamed CyberStrikeAI) console on 18080",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "f139c64c-1f4a-5eca-88a5-e2c0ce048ebc",
+    "value": "186.241.121.142"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan console and open directory (ports 18080/8888)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1c5ab5d4-3cf0-599f-aa14-5419472274d4",
+    "value": "23.132.132.45"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan console and open directory (ports 18080/8888)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "87e5046b-ff2f-5360-8400-cd8e3442a942",
+    "value": "23.132.132.134"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): CyberSuperMan console and payout-console staging page (ports 18080/80)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "3d591c2f-5b4d-589e-b0aa-d8c0165943a3",
+    "value": "38.55.150.245"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): Co-hosted ARTEX and Oktos",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "68053f7a-e8b0-5800-afea-c7b5ea40f1d4",
+    "value": "156.238.235.191"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): _t.cshtml base Razor template for command execution",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "bf09e692-bf4c-5143-af35-1ab7dd31ce52",
+    "value": "cfc0aaf8f773b62b9cc849f7cf66b90cbaec3825d2be7a78635221c38060ba88"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): zz27556p.php WordPress webshell",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "cf26beda-d48e-5b73-8ccc-7c766a354edf",
+    "value": "c026f0e6d48cd8b3c31ece6739eee6b84a22300e825d1b5d81686356299adeba"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): chisel.exe tunneling tool",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "b838f5e9-7656-5e81-a7be-2a77d495e8c8",
+    "value": "ca5f8e5247f1a044b8be45ef03187726b9af3ac30fd93fb5bb54144e34ed3738"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): oob.py out-of-band callback listener",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "242cfc8a-f05a-5efe-b4d3-d05b80506240",
+    "value": "3278b8f1c73bf8619cba8eb0d206c3bb2873677e2f55b9a8eced8c2577d1d618"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberSuperMan / LATAM lender (Group-IB): gp.exe GodPotato privilege escalation",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-16T00:00:00.000000+00:00",
+    "last_seen": "2026-11-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "3556d285-7736-5fef-acc9-83fbac0d52f9",
+    "value": "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Group-IB)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "d522f9f1-3de7-5661-a0fc-d3ef13fc6b69",
+    "value": "https://www.group-ib.com/blog/cybersuperman-ai-agent/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Group-IB: CyberSuperMan / LATAM lender (Group-IB)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "a20b515a-b9a2-5c37-9886-9b5953a73f11"
+ }
+}

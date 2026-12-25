@@ -26,7 +26,7 @@ Know what you can see. Every blind spot here is a blind spot the agent will find
 | 1 | Load block lists inbound + outbound, logging on | Firewall | 15 min |
 | 2 | Search 30 days of firewall logs for the IOC list, **action = allow** | Firewall / SIEM | 15 min |
 | 3 | `01_ioc_hunt_defender.kql` or `02_ioc_hunt_sentinel_asim.kql` | Defender / Sentinel | 10 min |
-| 4 | `beacon_hunt.py` over yesterday's conn.log | Zeek / Security Onion | 10 min |
+| 4 | `agentic_hunt.py` over all of yesterday's Zeek logs, then `beacon_hunt.py` over conn.log | Zeek / Security Onion | 10 min |
 | 5 | B1 (beaconing) and B2 (machine-speed recon) | Defender | 20 min |
 | 6 | B3–B5 (ARTEX markers, BLOODALCHEMY, EDR inventory) | Defender | 20 min |
 | 7 | B6–B8 / S1–S2 (Kerberoast, DCSync, LSASS) | Defender / Sentinel | 20 min |
@@ -48,6 +48,10 @@ Severity is what to do **now**, not how bad the story sounds.
 | DNS resolution of a BLOODALCHEMY domain | 🔴 Incident | Something tried to reach C2, even if the connection was blocked | Find the process that made the query. Isolate the host |
 | SHA256 match in file events | 🔴 Incident | BLOODALCHEMY is on disk | Isolate the host. Collect memory before reboot if you can |
 | DCSync (B7 / S2) from a non-DC | 🔴 Incident | Someone is pulling password hashes for the whole domain | Section 4, plus plan a krbtgt double-reset |
+| Suricata 9261111 / Zeek `WebShell_OS_Probe` | 🔴 Incident | A web shell on your Windows server ran a command. The reply contained an expanded variable, which reflection cannot produce | Isolate the server. Preserve web logs and the web root |
+| Implant check-in (9261120–9261126, Zeek `Implant_Checkin`, `PentestCode_Bot`) | 🔴 Incident | A host is speaking a known implant protocol, whatever the address | Isolate the host. Go to section 4 |
+| Framework user agent or probe marker inbound (9261100–9261107) | 🟡 Investigate | An AI attack tool is testing your site. It does not mean it got in | Read every request from that source around that time, and what your server answered |
+| `Tool_Family_Rotation` | 🟡 Investigate | One source switched between several tools within a minute | Rule out a NAT gateway or your own scanner, then treat as above |
 | Denied connection to an IOC (any direction) | 🟡 Investigate | Your controls worked. Something still tried | Find the source host and process. Check it for the behaviors in B1–B9 |
 | `beacon_hunt.py` / B1 regular beacon, no IOC match | 🟡 Investigate | Could be C2 on new infrastructure, could be a legit agent or updater | Identify the process. Check how new the destination domain or IP is |
 | B2 machine-speed recon | 🟡 Investigate | A script or agent ran a burst of discovery commands | Was it your own automation, RMM or admin tooling? If not, escalate |

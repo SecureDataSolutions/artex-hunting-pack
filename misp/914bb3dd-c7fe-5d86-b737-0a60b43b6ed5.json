@@ -1,0 +1,203 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Serves WWW-Authenticate Basic realm=\"ARTEX\" + Sub2API gateway on TCP 8080; primary source of self-registration and API data access. Unit 42 says not all ARTEX activity is malicious; no block needed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "aa33f628-65c0-5e21-b4b5-c79eb1a4e8d8",
+    "value": "31.40.205.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Same Sub2API gateway on TCP 8080; consumer-site recon, config harvesting, account-recovery probing",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "57d71e08-b8cc-5773-bd0c-74a7aaf05976",
+    "value": "173.254.220.78"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Unit 42: monitor only. Shares UAs/client IDs with 31.40.205.155; scanning and OAuth probing; has hosted a lanmao666.com subdomain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "fb54cb49-5687-5648-9916-a048cb829be7",
+    "value": "103.100.158.103"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Unit 42: monitor only. Probing and unauthenticated API writes",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a9f65e0b-60af-5329-b864-44572581001e",
+    "value": "152.233.51.12"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): AI/LLM gateway surface with multiple LLM subdomains; pivot for ARTEX-derived infra. Operator vs third party undetermined (Unit 42 writes lanmao666[.](xyz|com))",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-30T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "domain",
+    "uuid": "ea0de4e4-32df-51cb-9ce0-08b5133c2f66",
+    "value": "lanmao666.xyz"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): AI/LLM gateway surface with multiple LLM subdomains; pivot for ARTEX-derived infra. Operator vs third party undetermined (Unit 42 writes lanmao666[.](xyz|com))",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-30T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "domain",
+    "uuid": "ed18c073-6d1e-547a-a05f-bc3bd2b95268",
+    "value": "lanmao666.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Self-describing UA in ARTEX web/IdP probing",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "dc57bb7a-7a13-5b97-8f76-24e861a9b8d9",
+    "value": "Mozilla/5.0 (security-testing; authorized)"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX web/IdP probing (Unit 42): Self-describing UA in ARTEX web/IdP probing",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-09-24T00:00:00.000000+00:00",
+    "last_seen": "2026-10-27T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "21c4a3fe-97a1-5cc0-99b0-3c1b39841d12",
+    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) recon-audit"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Palo Alto Unit 42)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "2d2301b0-a77c-5abb-8aca-ce2365b98c3e",
+    "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Palo Alto Unit 42: ARTEX web/IdP probing (Unit 42)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5"
+ }
+}

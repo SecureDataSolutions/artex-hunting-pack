@@ -1,0 +1,334 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller (80); cert/fingerprint artex.112.213.123.38.sslip.io; HK",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "d4677892-423a-53cf-8ba5-47649c087c7d",
+    "value": "112.213.123.38"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller (443); cert CN artex.dwwork.live; US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "cfed673e-7fab-53f7-881c-49811f6a703f",
+    "value": "45.156.87.185"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller (80); CN cloud hosting",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "8c5c9a4a-6c82-5da1-ae0d-84b0760dc617",
+    "value": "8.135.3.123"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller (443); CN cloud hosting",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "d761aead-916a-59fc-ae1d-353e866905b0",
+    "value": "8.135.30.162"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller with open workbench (80; 8080 on watchlist); NL",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "c78efb0b-cd7b-56d5-bb9b-de2f04d99a10",
+    "value": "45.144.137.148"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: ARTEX controller (80) and CyberStrikeAI (8443) co-hosted; US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b77c8c5e-7e0a-5a71-814a-90b6510e7821",
+    "value": "144.172.68.197"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: CyberStrikeAI controller with open workbench (443); US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "09dbf1a1-27b1-5735-b564-b691bcff1afc",
+    "value": "144.172.118.88"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: CyberStrikeAI controller with SuperShell (8089); MY",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "194f4ca3-36cd-52f4-b90b-5751683818d8",
+    "value": "205.186.67.47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: PentAGI controller (8443); open-directory dropzone 8089; AS399077; US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "7b7aa6ff-f12f-5b2d-ab32-b1ae98da6b4b",
+    "value": "38.127.244.14"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: PentAGI controller (8443); cert CN vps.notelab.cc; GB",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "81202791-baae-548c-a4bb-bf67fdf19242",
+    "value": "82.208.23.183"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: PentAGI controller (8443); SG",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "ef726d1a-f0e4-5acd-961b-b20dcf67cdea",
+    "value": "134.122.200.96"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: DeepAudit controller (8000; 5000 on watchlist); HK",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "22d16f1a-cec7-547c-b95e-8719c2548771",
+    "value": "38.76.218.100"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): Internet-exposure scan, not tied to a specific intrusion: DeepAudit controller (8000); CN cloud hosting",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "45f21094-8c71-5d74-893c-ca58cc0fded6",
+    "value": "47.120.40.104"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] White-labeled AI offense exposure (Brandefense): TLS cert CN on ARTEX controller 45.156.87.185",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "a0fe79d1-d3ba-58e1-84ee-b5de0c2668b8",
+    "value": "artex.dwwork.live"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] White-labeled AI offense exposure (Brandefense): TLS cert CN on PentAGI controller 82.208.23.183; parent domain ownership unknown",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "71079c7e-9a91-51fd-996a-e01e447a0681",
+    "value": "vps.notelab.cc"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Brandefense (Odin))",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "bc206d3b-25f4-5993-875b-a7ff0b6c5a0a",
+    "value": "https://brandefense.io/odin-research/reports/white-labeled-ai-offense/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Brandefense (Odin): White-labeled AI offense exposure (Brandefense)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "75d68c0f-989d-52fc-9bbd-730f39570b17"
+ }
+}

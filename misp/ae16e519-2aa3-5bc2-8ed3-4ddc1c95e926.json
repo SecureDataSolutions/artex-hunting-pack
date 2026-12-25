@@ -1,0 +1,313 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-0940: Cross-tenant password spray (151k+ failures) and SP sign-ins/Graph via compromised ConnectWise apps",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-10T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "e33addee-3c50-57db-9f73-f89661eeb71a",
+    "value": "144.172.64.99"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-0940: SP sign-ins and Graph API activity via compromised ConnectWise apps",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "a6bc4ff9-97c3-5dbd-ad7f-de77a6070d43",
+    "value": "144.172.64.60"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-0940: SP sign-ins and Graph API activity via compromised ConnectWise apps",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "861ecf95-3bd3-5438-adac-b8aa79b7c9d2",
+    "value": "144.172.64.128"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: Commercial VPN exit used for Graph access; only meaningful Oct 15-16 with ConnectWise app context. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a4634312-2e0d-5123-b095-378d666ecab6",
+    "value": "187.15.88.186"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: Commercial VPN exit; Oct 15-16 context only. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "33effcbe-5b13-5358-9bf2-46362eacf96f",
+    "value": "187.15.89.186"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: Commercial VPN exit; Oct 15-16 context only. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e2685bba-f53b-5edd-aaf8-3e027a6301a4",
+    "value": "187.15.90.217"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Other",
+    "comment": "[hunt_only] Storm-0940: ConnectWise Cloud Backup app ID abused for tenant access",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "other",
+    "uuid": "69739eaa-5029-59b2-85f4-fe6385e56cc1",
+    "value": "506e08f9-6e9a-4da4-942b-a099a03644ae"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Other",
+    "comment": "[hunt_only] Storm-0940: ConnectWise - MS Teams app ID",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "other",
+    "uuid": "9fa9903c-af6a-5edf-9c9e-5c5e1219ce68",
+    "value": "24205314-2b89-4e07-a2a4-579e898a5640"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Other",
+    "comment": "[hunt_only] Storm-0940: ConnectWise - MS Graph app ID",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "other",
+    "uuid": "992ba509-a608-5bbf-8c88-475caea0980c",
+    "value": "0de14c77-b9b0-4137-9360-34878a929827"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: Seen on SP sign-ins/Graph calls. Common legit UA; only useful combined with app/IP context",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "252df0c1-a936-55f4-8e4f-a6d43b3c34df",
+    "value": "Python-urllib/3.12"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: As above",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "862e6d5d-9fa1-5419-b6da-3b5b372716a5",
+    "value": "python-requests/2.31.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: As above",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "7d6c00fe-5aa7-56b1-ad13-9f6b3d2ec20a",
+    "value": "python-requests/2.34.2"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: As above",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "8999379f-0e5d-573b-8a6d-1b4d69688e45",
+    "value": "curl/7.88.1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-0940: Uncommon UA seen on SP sign-ins/Graph calls",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "first_seen": "2026-10-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "97e8db48-148a-56e2-b2cf-8551d994e28e",
+    "value": "azure-toolkit/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Microsoft)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "791b0d91-9d5b-5b78-960f-829352633668",
+    "value": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Microsoft: Storm-0940",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "ae16e519-2aa3-5bc2-8ed3-4ddc1c95e926"
+ }
+}

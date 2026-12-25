@@ -1,0 +1,125 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic framework detection (Elastic): CyberStrikeAI webshell default UA; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "c57f5a83-749f-5b5e-b555-95ffe95fcb1d",
+    "value": "Mozilla/5.0 (compatible; CyberStrikeAI-WebShell/1.0)"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic framework detection (Elastic): HexStrike HTTP tooling default UA; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "d7e0c3df-032f-54e7-939c-4323a40d2167",
+    "value": "HexStrike-HTTP-Framework/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic framework detection (Elastic): HexStrike browser agent default UA; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "ca53ff40-a4f6-5c3d-95fa-01cdf1ce4c76",
+    "value": "HexStrike-BrowserAgent/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic framework detection (Elastic): PentAGI update check (~every 3h). Legit vendor domain: a hit means a PentAGI install on your network, not compromise. Never block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "78cdbf05-c27b-51f2-8277-77baff6edcc0",
+    "value": "update.pentagi.com"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Elastic Security Labs)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "d8f90320-7f21-5805-a780-11d92bf9955b",
+    "value": "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Elastic Security Labs: Agentic framework detection (Elastic)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "e0ebf20c-a4ae-5bf1-b15b-7e370e81c94b"
+ }
+}

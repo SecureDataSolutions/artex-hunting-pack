@@ -142,3 +142,32 @@ DeviceProcessEvents
 | project Timestamp, DeviceName, InitiatingProcessAccountName, InitiatingProcessParentFileName,
           InitiatingProcessFileName, FileName, ProcessCommandLine
 | order by Timestamp desc
+
+
+// --- B10. PentestCode download-site campaign: loader and bot on the endpoint (Censys, 2026-12-22) ---
+// A fake RuntimeBroker.exe under ProgramData, Defender exclusions for ProgramData, and four task names.
+union
+(DeviceProcessEvents
+ | where Timestamp > ago(30d)
+ | where (FileName =~ "RuntimeBroker.exe" and FolderPath has @"\ProgramData\")
+     or (ProcessCommandLine has "Add-MpPreference" and ProcessCommandLine has "ExclusionPath" and ProcessCommandLine has "ProgramData")
+     or (FileName =~ "schtasks.exe" and ProcessCommandLine has_any ("ProgramDataUpdate", "ScheduledDef", "MicrosoftUpdaterMachineCore", "SvcRestartTaskWindowsLogins"))
+ | project Timestamp, Source = "process", DeviceName, AccountName, FileName, FolderPath, Detail = ProcessCommandLine),
+(DeviceFileEvents
+ | where Timestamp > ago(30d)
+ | where FolderPath has @"\ProgramData\Windows\Microsoft\RuntimeBroker.exe"
+ | project Timestamp, Source = "file", DeviceName, AccountName = InitiatingProcessAccountName, FileName, FolderPath, Detail = SHA256)
+| order by Timestamp desc
+
+
+// --- B11. Script files dropped into web folders with counting names (cl1217.jsp, f1219a.jsp, ...) ----
+// Agents number their attempts. Several script files with digits in the name, one folder, one hour.
+DeviceFileEvents
+| where Timestamp > ago(14d)
+| where ActionType in ("FileCreated", "FileRenamed")
+| where FileName matches regex @"(?i)^[a-z_-]{1,12}\d{2,6}[a-z]?\.(jsp|jspx|php|aspx|ashx)$"
+| where FolderPath has_any ("wwwroot", "webapps", "htdocs", @"\inetpub\", "/var/www/")
+| summarize Files = dcount(FileName), Names = make_set(FileName, 20), Writers = make_set(InitiatingProcessFileName, 5)
+            by DeviceName, Folder = tostring(parse_path(FolderPath).DirectoryPath), bin(Timestamp, 1h)
+| where Files >= 2
+| order by Files desc

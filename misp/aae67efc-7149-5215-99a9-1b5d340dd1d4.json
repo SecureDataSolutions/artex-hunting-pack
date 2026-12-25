@@ -1,0 +1,1881 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI example of a user agent containing 'artex'; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "1408ea3e-c057-5c1f-9910-e7cfd212b386",
+    "value": "artex-auth-pentest"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9bc798a8-7a70-5201-86d9-8e5a7d0b765c",
+    "value": "23.227.197.229"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ffbad631-062e-574c-9644-e4289d526826",
+    "value": "23.227.198.206"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "83351ef8-dd76-58c8-84b6-c06ac4506d59",
+    "value": "31.31.226.238"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "6c564f37-262e-5673-8d05-2ff952565e0d",
+    "value": "34.156.218.56"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "190698c0-5dff-5b71-bcf5-5666d3840e26",
+    "value": "45.5.45.97"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5be42f07-e4d6-5435-a9d6-0fd5f9d28dc7",
+    "value": "45.71.45.246"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c8fbf5d6-82c3-5704-b66f-d7774440174f",
+    "value": "45.161.237.184"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a9c54bbe-3a72-5bf1-bb51-694f4679bf9b",
+    "value": "45.172.90.130"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a77ea676-253f-5dee-9415-f09618e08a03",
+    "value": "46.23.55.118"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "47d241d2-c2f5-53ee-b6e4-288a7cc24fbb",
+    "value": "46.23.55.171"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "0ab0448e-9804-52c9-af5e-5fa57bc944e8",
+    "value": "46.33.102.18"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7fb1d48d-0019-5144-a5da-fd4b823566e5",
+    "value": "46.167.234.222"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "16ab5c41-c312-5402-84d0-67df58abc550",
+    "value": "46.175.172.34"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "be7ba8c1-91a8-5a5d-adc5-06ebfc446d61",
+    "value": "49.238.57.250"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "86e1b994-4952-56fe-aef9-48edd9b1e3ec",
+    "value": "59.126.49.238"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "50119ca1-e5cc-563a-9700-5f433c1f198d",
+    "value": "60.249.180.219"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b7b54c42-92f5-5fe6-ab5c-c60755e1511a",
+    "value": "66.165.246.73"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b14f9e27-23e2-5806-8969-c0cb7253a028",
+    "value": "80.78.226.43"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "cb0aef38-97a3-562d-b0ed-3314980f5945",
+    "value": "80.250.56.25"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "8423dd04-d358-5e56-8723-0604e2b86308",
+    "value": "80.253.237.154"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ad488748-f191-58e3-b017-48c7cb8f29f5",
+    "value": "81.177.186.247"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "04ee6b50-8c8c-57d8-a9c0-90749df57860",
+    "value": "84.245.108.83"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "faa2f3d8-a6e7-5a8a-a80c-721db2ab8e24",
+    "value": "87.229.96.242"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "25ccf78c-a0ec-55f9-b496-1c11dc88c394",
+    "value": "87.255.201.8"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "4c0c7c90-a668-5bf6-a388-ee7f0b8495f9",
+    "value": "89.28.166.14"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "483bc6e5-05d5-5aa1-a6cf-8f387e7bde7b",
+    "value": "89.40.206.70"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "638dcdc2-68f2-54d2-804e-3b0cb899dbe2",
+    "value": "89.203.148.103"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "3932ad31-cffa-5c0f-b036-f7116d49984c",
+    "value": "91.92.103.116"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7f0be25d-5da1-5745-b611-7ffd5fc44080",
+    "value": "91.103.248.111"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "daf52e70-a91a-5b06-a09f-bf8d716cbd9b",
+    "value": "91.205.93.210"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b72c171a-1465-5658-88df-e03dd9e7d06c",
+    "value": "91.234.162.115"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "1ce34792-e388-5795-885e-fa36fd5eda74",
+    "value": "93.183.128.31"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d8e22978-9cfa-5470-8748-b87763995c4f",
+    "value": "103.158.45.246"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "fb0b5f40-d504-5c9c-b320-add98f34b3a5",
+    "value": "109.120.37.30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d747f2e8-ed67-5497-94f5-2a09038f1666",
+    "value": "109.237.233.52"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "200f652d-9877-5309-ad9a-9dcb17266f6d",
+    "value": "112.120.34.17"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "1610ce0b-0bac-5ae8-8a6c-7164ebed7ae2",
+    "value": "121.143.99.191"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "cae05c9e-3ac2-5d89-9308-88cc87a9b949",
+    "value": "122.45.170.63"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "6151e0af-e4a9-5c2d-b000-e9d22488bd91",
+    "value": "122.117.135.202"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "dc1d8e42-9849-5cd6-a279-80a849d61d50",
+    "value": "128.0.182.166"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a602fb2d-c26f-5d66-9d5d-2d30f698d714",
+    "value": "146.70.100.98"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "dc0c31d7-1b4e-5e72-bb97-eac3ef814801",
+    "value": "146.70.143.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d578e988-c7e2-577a-b16c-ae1454c62627",
+    "value": "151.237.57.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "79f8e149-7f8e-5cbb-aebe-d8e2eae20c0e",
+    "value": "167.250.91.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f5ca8f12-92c1-53c0-ba7b-7f0553bba082",
+    "value": "172.82.66.119"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "807c2e1d-bb93-57e5-9b21-7be4e1dcd19f",
+    "value": "176.62.228.82"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e693b4bb-3ed1-5f4a-9624-fc19b9129b2a",
+    "value": "176.62.229.206"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "aa748dd7-1d9d-5ce1-a250-a694b29e477d",
+    "value": "176.121.7.75"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e3a010ec-eb8c-56b9-888b-5cb2e99f7214",
+    "value": "176.226.140.53"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b2fcd4f4-6c7c-53cf-898e-85545208c390",
+    "value": "177.52.118.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "70678d67-e359-574b-b30a-dc9e350f5a8f",
+    "value": "177.129.204.54"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b2561bfc-5d14-57ac-94d3-bbd6de41526b",
+    "value": "178.72.246.229"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "2e713dae-3e89-5d55-b98f-17d0aa8f4f1b",
+    "value": "178.77.217.52"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b044a9df-2be9-5dfc-b3f6-d6c64843fadd",
+    "value": "181.188.202.22"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "4a7e9b9d-1f26-56c0-b8e5-214ae5af526e",
+    "value": "185.19.2.152"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f4da6ad5-8e6e-52e3-b13c-612b04143f1c",
+    "value": "185.25.249.207"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5bd9a3c3-fe72-53a7-a63d-7adf16421e78",
+    "value": "185.52.173.122"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "3c0a57b3-6a2d-518a-9c27-b590bb52ad35",
+    "value": "185.67.78.178"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b0f77738-def7-56c9-b500-54894468208c",
+    "value": "185.74.60.80"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9a8574cb-10d8-5d09-ae0e-98dbf98ba345",
+    "value": "185.90.164.4"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7dbb906f-2b92-5781-9f8b-f706fbf5b935",
+    "value": "185.90.164.218"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a0a6ea8e-0652-5083-89d9-89af17f487ea",
+    "value": "185.93.93.158"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "bd2d8519-e4c8-5bd0-94c5-973991064e54",
+    "value": "185.152.181.15"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9e7f562b-d19d-5fdf-990c-f96a2a44a1e0",
+    "value": "185.160.21.61"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "2342b18a-385f-545c-8b5b-4c11326493a6",
+    "value": "187.15.92.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "fab9b0d1-8394-5f52-bc3d-27f3310a6919",
+    "value": "187.15.95.47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d6113fb4-bc6d-5343-8e97-0f72ae74b48e",
+    "value": "187.103.56.47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5e72c605-499c-5a5f-b9d7-041aa65a77aa",
+    "value": "188.75.131.212"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ad63583b-8f7a-546f-af9c-dc73e05a6403",
+    "value": "188.75.152.58"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "994ab813-95d8-5e8a-bd1a-2f6f1c9cb77d",
+    "value": "188.120.212.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "14ef9e7b-fdcd-54bd-a153-c4ee43575f43",
+    "value": "188.130.130.111"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "fd97e5b6-143d-5cf0-98d7-f6c1ca7522e7",
+    "value": "189.1.185.123"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "641090d8-ead6-53b5-bedd-f413eaad4a47",
+    "value": "190.47.106.10"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5f44bd1b-db5e-5c84-9deb-ee066a673c80",
+    "value": "191.187.225.252"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a7a2e855-3e38-5603-b115-9eb94c7e1fc2",
+    "value": "193.86.97.83"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "38a3ca74-3d2d-5857-9a71-391a0ac6e677",
+    "value": "193.86.97.86"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "38337602-66d1-54aa-b500-9259e14506d2",
+    "value": "193.86.97.89"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "97e11573-7031-5ddb-be3c-1d8dc369ca87",
+    "value": "193.86.97.133"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "abd0d7e1-6587-5aa7-94e0-789a904112ab",
+    "value": "193.228.206.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e2199ea9-ed4d-5217-a1c1-5f92962d0361",
+    "value": "194.1.227.97"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "81345d4f-2a0a-5496-a52b-1897c6ae958b",
+    "value": "197.248.143.246"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b48bbe7c-3ef8-5f85-9edf-bf69d9329513",
+    "value": "202.126.93.163"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b10dd3fb-7f48-52a1-859c-5083e60f38cd",
+    "value": "211.21.221.71"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d99524e6-1d24-5fd7-bcf8-a14f8c2e0fa5",
+    "value": "211.73.189.137"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "51212674-aec6-5316-9f78-c7c89f15d644",
+    "value": "211.73.189.140"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "bec3d5ce-e01f-525e-9c38-e630e46f2991",
+    "value": "211.75.35.49"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "362ba994-2460-5051-bddf-d8a3d4d45028",
+    "value": "212.49.22.46"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "97fd3b9d-9994-5c79-91d6-ce65f9417d14",
+    "value": "212.81.208.106"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a8f1bdab-eb4d-5bb6-a41b-b410930ad6fd",
+    "value": "212.158.152.61"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f0b7b333-4d81-5e02-b60b-c7e56e5c711f",
+    "value": "212.158.152.157"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "16aa458b-6ef7-5d5f-b34d-1767e82ac9b5",
+    "value": "213.81.174.19"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c42e34c6-9bf9-5bc9-a055-8c95e8589236",
+    "value": "213.184.245.27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "2d367b4f-44b6-5061-b1b7-693cdc85adf6",
+    "value": "213.191.117.153"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "df688901-1322-58f5-b688-a0ae5b98895e",
+    "value": "216.183.125.200"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "86596977-2d8a-5eb3-a41e-e808f742b0b5",
+    "value": "216.183.125.201"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "3a07a580-6bf8-5cf1-8788-ba77fec9b31e",
+    "value": "220.83.251.183"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c073a0c1-cb1c-556a-9dcf-95b15f691fcb",
+    "value": "220.117.140.186"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5ebc9d28-f464-5c78-9fb4-8544ccee311c",
+    "value": "220.132.193.35"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "0ddb5dee-b492-5b95-ae0c-3e0bf7c0210f",
+    "value": "220.133.207.128"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c2a6fb7c-8749-5020-8e5f-37f8ddadf168",
+    "value": "220.134.98.202"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] FBI PSA I-120526 (AI-automated intrusions): FBI: historically observed infrastructure in AI-automated intrusion activity since at least Oct 2026. Role (source/proxy/C2) and per-IP dates not published; vet against current telemetry, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e5c4f69a-05b3-5a16-8565-3c475a039556",
+    "value": "220.174.100.46"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (FBI IC3)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "be2f61b1-0a6d-5729-a912-850eb8ad8dd5",
+    "value": "https://www.ic3.gov/PSA/2026/PSA261205"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "FBI IC3: FBI PSA I-120526 (AI-automated intrusions)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "aae67efc-7149-5215-99a9-1b5d340dd1d4"
+ }
+}

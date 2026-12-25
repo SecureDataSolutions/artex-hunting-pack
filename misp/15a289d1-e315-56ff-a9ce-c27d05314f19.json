@@ -1,0 +1,1476 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); HostPapa. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-05T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "362ab529-2e63-555c-9866-1f891a735270",
+    "value": "192.236.187.90"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); HostPapa. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-05T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c68f1707-805f-53e8-a662-232a15186aff",
+    "value": "104.223.50.72"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); HostPapa. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-05T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f14b3ef1-2e92-555e-9b7d-4279b9604f1e",
+    "value": "107.172.5.167"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); HostPapa. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-05T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c48392ea-a9d2-5093-b38d-201b6f6c383e",
+    "value": "107.173.104.66"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); LIGHT NODE. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-08T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "932fe235-d545-5ada-af08-1967e25bad73",
+    "value": "130.94.102.111"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); LIGHT NODE. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-08T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "aa26edc2-549d-5bc6-b78b-f39e9b3efe06",
+    "value": "130.94.103.64"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); LIGHT NODE. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-08T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "034438ef-f12a-5c25-8ce7-82565c7ece89",
+    "value": "130.94.109.218"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); LIGHT NODE. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-08T00:00:00.000000+00:00",
+    "last_seen": "2026-11-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "82d7388a-238c-5320-a4e1-7e10f1308baa",
+    "value": "38.60.171.222"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "988e1d8d-ebc2-556a-b06b-d8bb38908721",
+    "value": "172.86.80.80"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "dda93d21-d7cc-5447-a391-e2bb65490efb",
+    "value": "172.86.82.159"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1cd167cf-e39a-5989-bae2-fbeb7c6d6d54",
+    "value": "172.86.82.160"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3643ebb8-9821-5264-823e-fbb673236fff",
+    "value": "172.86.82.161"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d05af09f-59ef-50c1-a9ea-7de9b679dca3",
+    "value": "172.86.82.163"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "166f79f2-3dd7-516a-876b-498d439f319e",
+    "value": "172.86.82.164"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "abfb2778-6e1c-54e0-bad5-422a8e593469",
+    "value": "172.86.82.178"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); RouterHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ad8f450d-1a5c-53ef-980c-726e7ae06aba",
+    "value": "172.86.82.179"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); CTG Server. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7479182e-8c41-5c18-a04f-ce6739105586",
+    "value": "118.107.19.99"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); CTG Server. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "70bd0f0a-f92c-599d-87f4-4f194824f0e2",
+    "value": "137.220.202.200"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); CTG Server. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "71b923d6-fd80-5c59-bf58-7d11d92bde40",
+    "value": "134.122.173.40"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); CTG Server. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1a29841d-01b6-5ebe-a536-a72f442cff12",
+    "value": "134.122.163.240"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); CTG Server. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2747731b-6f40-5a1d-9a0a-fdc052001e6c",
+    "value": "143.92.37.131"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); FDCservers. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-12T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "9ff27a06-f286-5260-8a1d-aaa0cad7bddb",
+    "value": "68.166.169.20"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); EGIHosting. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-12T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8d87f97c-c011-57dc-b367-00038e67d325",
+    "value": "134.222.209.136"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Oracle Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-12T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c9b1d465-0d89-51da-8dae-cae49a4040d8",
+    "value": "129.80.215.35"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Oracle Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-12T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "86edb616-ef7e-5903-acb3-7a6557eade09",
+    "value": "129.121.162.36"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Tencent Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-19T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "66e59c0b-0fa1-5996-a6f4-d9d62062d8da",
+    "value": "43.172.40.251"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Tencent Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-19T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "5231610e-b875-5197-94e8-46fc683d748e",
+    "value": "129.226.56.74"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Tencent Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-19T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0ad62159-bf47-5980-9be9-5972db5f95bf",
+    "value": "142.86.89.21"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); NTT. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-15T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "bf887e92-5e48-5e02-8119-d9e713c920a3",
+    "value": "168.143.104.44"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); NTT. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-15T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0fda081e-6933-5f31-9a27-8bceb48db662",
+    "value": "103.27.80.145"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); BL Networks. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-14T00:00:00.000000+00:00",
+    "last_seen": "2026-11-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b8c7c626-3596-522d-bfdf-ff219cec2834",
+    "value": "216.203.20.186"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); BL Networks. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-14T00:00:00.000000+00:00",
+    "last_seen": "2026-11-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c8652e96-b7f5-53bb-89e3-9b29ec4edb93",
+    "value": "66.179.31.32"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Alibaba Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "fe3a5ffc-b1c2-5413-8135-409313ede1ff",
+    "value": "8.208.101.210"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Alibaba Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "113acdaf-0a56-50e0-8246-260705533191",
+    "value": "8.222.148.117"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Alibaba Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "81452cbb-ad77-5c35-a59c-8181e60325ab",
+    "value": "47.79.40.236"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Alibaba Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ea977003-e6b1-526c-8f3c-fae381b92aad",
+    "value": "47.84.82.39"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Alibaba Cloud. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "158b5943-6eeb-5681-81a5-eaed896b8907",
+    "value": "47.79.89.122"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); China Unicom. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "cb8682f0-1e2e-5722-a54e-4b4125c31fdb",
+    "value": "58.243.42.153"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); China Unicom. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "6e4f2c6b-e6ec-5b46-bd17-9bb72e376d6e",
+    "value": "123.116.51.114"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Mynymbox. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "49ea1e81-ffb2-5ff7-9071-7a1a37230761",
+    "value": "5.181.181.168"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Proton66. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3ed2a768-8276-57a8-b0e4-6d54e2530314",
+    "value": "37.77.150.119"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Vultr. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "76751c96-dec6-5ce8-a418-1a21c0271104",
+    "value": "45.76.225.196"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); provider not listed. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a5d1fc0c-91d0-59da-aced-a95e5e2abe66",
+    "value": "72.57.131.24"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Hivelocity. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "886ded98-cb9e-5461-8fc4-4f003e47ec1c",
+    "value": "149.255.35.138"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); LightLayer. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8acd38e2-8fdc-5e57-94c9-c7cdb7478e63",
+    "value": "154.86.0.28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); provider not listed. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a4bd9119-4125-5485-b3f1-ee633438c1ca",
+    "value": "162.251.248.190"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Evoxt. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d3f26198-e4d9-5059-bb7e-af564f8c7685",
+    "value": "166.0.23.89"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); N963. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d1e3febc-5949-589a-936f-7d9e1121d480",
+    "value": "180.178.51.150"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Hostinger. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "fcfda135-9bc3-50a8-a734-79889574dbf1",
+    "value": "187.77.250.192"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); provider not listed. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e5cf8160-c1ad-541c-b5b9-d623b2ee760a",
+    "value": "194.59.30.231"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Zillion Network. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0bf923c4-5cc4-5f62-ba15-4f13c3524b75",
+    "value": "45.199.130.250"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); BGP Network. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b82e9bae-8993-5a85-a153-7aaae5c5307f",
+    "value": "111.223.247.165"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Aokigahara. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "9d2652f2-c265-5191-8d6d-b63cb791cbcf",
+    "value": "45.38.20.153"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); B2 Net Solutions. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "cfe16a9b-1e45-5b6a-a425-caa14b6f2f58",
+    "value": "85.193.69.250"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Used with stolen credentials in ARTEX cloud intrusions (Wiz 'ARTEX-Harvester' and related clusters); Hosteons. Hosting/proxy pool that rotates per request; hunt in cloud audit logs, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "385c9fd0-fc68-5082-a985-07f13ff64b02",
+    "value": "82.29.53.185"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX agentic attacks in the wild (Wiz): ARTEX operator host per Wiz; provider not listed. Window short (late Oct to Nov 1), so treat as historical",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-01T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "04523820-94aa-542a-9a32-e27f776842fa",
+    "value": "68.68.250.114"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX agentic attacks in the wild (Wiz): ARTEX operator host per Wiz; provider not listed. Window short (late Oct to Nov 1), so treat as historical",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-01T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1aeede65-d29d-527a-911a-aeed5cf193b9",
+    "value": "192.238.246.157"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX agentic attacks in the wild (Wiz): ARTEX operator host per Wiz; Vultr. Window short (late Oct to Nov 1), so treat as historical",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-01T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b9642338-f99c-5239-ab81-d6a8bc04c4e8",
+    "value": "104.207.150.173"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; VPSPay Networks. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "965bd42c-3ea2-569c-84f5-9857102038fb",
+    "value": "2.26.225.135"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; B2 Net Solutions. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b3931ed0-0502-5d5d-a160-eb976fe6de1d",
+    "value": "109.238.87.4"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; BGP Network. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "01d37951-a214-51be-acbc-cbe7175c0fd9",
+    "value": "111.223.247.202"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; LIGHT NODE. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3f1a53ac-e897-5403-a8db-e7dd38441c3f",
+    "value": "130.94.108.151"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; RingSquared. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0db2fd3f-15c3-5c88-9809-9636b37499b1",
+    "value": "161.77.116.139"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; MDN Technology. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "126d515b-ba70-5a43-ad09-463d35d99b17",
+    "value": "185.87.121.140"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; Zillion Network. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "36b3df6a-4ece-5f8e-affa-9480513d3bef",
+    "value": "45.199.130.245"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; VPSPay Networks. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "40cac263-5c1a-5ea1-9cb5-7ead1ed85092",
+    "value": "2.26.226.17"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; VPSPay Networks. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "54b8c990-0552-58c9-ab0c-7b5b124e79b4",
+    "value": "2.26.225.235"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; CTG Server. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c3553dba-185f-53bb-b536-b30e48028c80",
+    "value": "134.122.173.60"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; LIGHT NODE. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a6065663-f501-5864-89ff-b52411e961c8",
+    "value": "130.94.103.197"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; Hostinger. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ec4602a3-dfff-5923-90e5-3da07183979a",
+    "value": "76.13.169.197"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; Hosteons. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "98cec2e8-6f44-55c4-971d-02d6872db4ba",
+    "value": "82.29.131.60"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): Stolen credentials plus wide probing/spraying; Wiz notes a match may be a failed attempt; LIGHT NODE. Do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-11-23T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1698030f-d689-5588-9e41-a7e4e0616411",
+    "value": "130.94.35.151"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX agentic attacks in the wild (Wiz): User agent seen in Wiz agentic-framework cloud intrusions alongside pentest-*/probe/recon resource names and csai- prefixes; operator-chosen, easy to change",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "3a8d49f6-d4d4-5a41-baed-65cc7b8bae71",
+    "value": "pentest-recon"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Wiz Research)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "b2eebf55-d1fe-50df-97b7-7ecfad5fb41f",
+    "value": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Wiz Research: ARTEX agentic attacks in the wild (Wiz)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "15a289d1-e315-56ff-a9ce-c27d05314f19"
+ }
+}
