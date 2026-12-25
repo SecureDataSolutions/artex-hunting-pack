@@ -1,0 +1,101 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX finance campaign (Sophos): Primary ARTEX orchestrator host; LLM gateway on 8888 and open dir on 9999",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-09T00:00:00.000000+00:00",
+    "last_seen": "2026-11-11T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "a1a78855-378f-59c3-b5cd-82674bc4fb86",
+    "value": "85.202.161.25"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX finance campaign (Sophos): Second ARTEX-associated host: same LLM gateway fingerprint on 8888 plus AdaptixC2 listeners. Linked by fingerprint, not by task records",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b77b6eba-f556-5caf-9589-6d06c4a68433",
+    "value": "45.249.89.172"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX finance campaign (Sophos): AdaptixC2 backdoor staged as msdtc.exe on the exposed ARTEX host; no deployment to a target documented",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "ef68baff-7dab-5801-a7bb-4d92a3f3376d",
+    "value": "527b66e91b4b7d382fadffc6127e07b0c0543ef1c2d18ac0f16dfde9da8934d5"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Sophos)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "cca5ad54-8282-5a56-a81d-b7b21ba823f7",
+    "value": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Sophos: ARTEX finance campaign (Sophos)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "f43b1fa7-b590-5cdf-adfd-bdd25e9f6b0b"
+ }
+}

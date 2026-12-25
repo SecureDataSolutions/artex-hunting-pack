@@ -1,0 +1,60 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3358 (finance): New server (2026-12-10) sharing JARM with Storm-3358 Kyiv Wisp C2; cert CN cdn-metrics.local. Flare rates attribution lower confidence",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-10T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7a5c0e5c-2625-5d8b-922e-c516b38997dc",
+    "value": "85.239.144.120"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Flare)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "c950ba50-548b-52c0-a38f-3ce3c782f163",
+    "value": "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Flare: Storm-3358 (finance)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "d1b8a948-dd9f-5d08-8d27-32c7be8df17b"
+ }
+}

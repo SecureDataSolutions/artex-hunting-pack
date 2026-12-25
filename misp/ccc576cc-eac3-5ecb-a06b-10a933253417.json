@@ -1,0 +1,63 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX fork user agents (Elastic): Asset-enrichment user agent of AntiFox, an ARTEX fork",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "082ffac5-8ecb-5e7a-8288-7249cd4b19bb",
+    "value": "antifox-enrich/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Elastic Security Labs)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "57bf77b5-3ef5-5f9c-828e-927299fe38b7",
+    "value": "https://www.elastic.co/guide/en/security/8.19/potential-agentic-offensive-frameworks-user-agent.html"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Elastic Security Labs: ARTEX fork user agents (Elastic)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "ccc576cc-eac3-5ecb-a06b-10a933253417"
+ }
+}

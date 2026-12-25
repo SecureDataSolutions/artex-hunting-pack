@@ -1,0 +1,449 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Exposed ARTEX + PentAGI + Cobalt Strike teamserver (50050) + Adaptix C2 (4321). Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "1a074473-750c-55e5-a2b6-995b53978779",
+    "value": "1.14.104.208"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Two exposed ARTEX consoles + Vshell + NPS + Gophish. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e7c8a068-a2a6-54d5-8f62-1d54596c19f7",
+    "value": "1.14.193.53"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Exposed ARTEX console (443) + Vshell login (18080). Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5560e5e3-6119-5d47-809f-0ffde3c8f6c2",
+    "value": "101.42.4.91"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Exposed ARTEX + two Vshell listeners + FRP. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "dd0ed211-a6c4-5c66-b776-056c5ea7e3f7",
+    "value": "192.210.193.156"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Identically configured ARTEX + CyberStrikeAI + ARL + Vshell host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "28d951ca-c6cf-581a-bd18-610a8fb53ab0",
+    "value": "45.87.53.3"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Identically configured ARTEX + CyberStrikeAI + ARL + Vshell host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "84c68b6c-6948-5192-a7f5-8ebb3440f526",
+    "value": "45.87.53.4"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Identically configured ARTEX + CyberStrikeAI + ARL + Vshell host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d5b15a52-8f6b-548a-a35e-0597986017ca",
+    "value": "45.87.53.6"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Identically configured ARTEX + CyberStrikeAI + ARL + Vshell host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9c2471f8-55f6-5407-997d-5f7126880cfe",
+    "value": "45.87.53.10"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Identically configured ARTEX + CyberStrikeAI + ARL + Vshell host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e478c2ac-aaf0-5790-aff8-6b843ee60125",
+    "value": "45.87.53.14"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Customized 'ARTEX MX' console. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "17f433ec-f28b-58e2-b6a3-7461c00c12f1",
+    "value": "104.250.149.210"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Customized 'ARTEX MX' console. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d3692d97-d27f-509c-b513-d83d9904e3ac",
+    "value": "104.250.149.211"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Customized 'ARTEX MX' console. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9909d5d0-7d02-5bfd-a74b-9b16719bf9c6",
+    "value": "104.250.149.212"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Customized 'ARTEX MX' console. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "79a03770-7ab2-51dd-89e7-8dd28cb18ceb",
+    "value": "104.250.149.213"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :18080 with GodPotato, Invoke-TheHash, PtH scripts, MSSQL UDF DLL on ARTEX host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ffdece26-1c77-53e1-95ba-d39cd481718c",
+    "value": "110.42.215.163"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :18080 with CVE-2021-3156 exploit, brute-force scripts on ARTEX host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f7b039e5-d51e-5fee-8823-ef483410700c",
+    "value": "111.68.4.13"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :8299 with beacon_linux_amd64 builds, reverse shells; also FRP + CyberStrikeAI. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e40b146e-96d1-5ab7-9e47-ec7bdf951f46",
+    "value": "108.165.147.226"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :8081 with c2.py, stager.c, Windows stager on ARTEX host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "05a6486a-e252-5709-bad8-c9192ea4da3f",
+    "value": "206.187.215.173"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :8081 with HTA droppers, wpad.dat, MITM root CA key on ARTEX host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c5c36528-9407-56ad-b845-db81372cfc54",
+    "value": "181.41.194.136"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :80 with fscan + payloads, co-located Vshell listener on ARTEX host. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "61816760-322d-578c-8808-c5a9129ff559",
+    "value": "203.195.243.103"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Censys exposure scan: Open dir :18080 with operator home dir (.ssh, .bash_history) + ARTEX install. Censys scan observation, NOT attributed to a specific intrusion; could be a tester",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-03T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "31193f9f-3514-5c60-8b9d-27b09adf0b94",
+    "value": "154.12.86.207"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Censys)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "869de049-6800-5667-938a-1e2d575fefd7",
+    "value": "https://censys.com/blog/artex-agentic-asbestos/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Censys: Censys exposure scan",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "c9f6205a-86e0-5bd3-a39a-6226a6c33c68"
+ }
+}

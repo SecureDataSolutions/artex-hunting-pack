@@ -1,0 +1,60 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] FortiGate campaign: Exposed CyberStrikeAI banner; overlaps 600+ FortiGate campaign infrastructure (last seen running CyberStrikeAI Jan 30 2026, may be stale)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-01-30T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "6a1191b5-ac9e-5362-b1ef-fb6c767745c4",
+    "value": "212.11.64.250"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Team Cymru (via secondary reporting))",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "37507e5c-734b-5703-84ea-342f24c7de4e",
+    "value": "https://www.bleepingcomputer.com/news/security/cyberstrikeai-tool-adopted-by-hackers-for-ai-powered-attacks/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Team Cymru (via secondary reporting): FortiGate campaign",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "c6333b51-b669-5ede-90d6-a61b63d2c1be"
+ }
+}

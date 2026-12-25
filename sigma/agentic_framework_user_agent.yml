@@ -1,0 +1,42 @@
+title: Agentic Offensive Framework User Agent
+id: 6b0f3c0e-6c1f-4e0b-9d0b-2f6a3a7f1c11
+status: experimental
+description: Default user agents of ARTEX, AntiFox, HexStrike-AI, CyberStrikeAI and related AI attack frameworks. Operators can change these, so silence proves nothing.
+references:
+    - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+    - https://corelight.com/blog/detecting-and-hunting-artex-with-corelight
+    - https://andpalmier.com/posts/agentic-frameworks-beyond-artex/
+author: Secure Data Solutions
+date: 2026-12-25
+tags:
+    - attack.reconnaissance
+    - attack.t1595.002
+    - attack.initial-access
+    - attack.t1190
+logsource:
+    category: webserver
+detection:
+    selection_prefix:
+        cs-user-agent|startswith:
+            - 'artex-enrich/'
+            - 'artex-selfupdate'
+            - 'artex-pentest'
+            - 'artex-audit/'
+            - 'artex-readonly/'
+            - 'artex-spawn/'
+            - 'artex-verify'
+            - 'artex-worker/'
+            - 'antifox-enrich/'
+            - 'antifox-selfupdate'
+            - 'HexStrike-HTTP-Framework/'
+            - 'HexStrike-BrowserAgent/'
+            - 'Mozilla/5.0 (spa-api-recon'
+            - 'Mozilla/5.0 (artex-recon'
+    selection_contains:
+        cs-user-agent|contains: 'CyberStrikeAI-WebShell/'
+    selection_exact:
+        cs-user-agent: 'Mozilla/5.0 (Compatible Exploit)'
+    condition: 1 of selection_*
+falsepositives:
+    - Approved penetration tests. Exclude the tester's source address, not the user agent.
+level: high

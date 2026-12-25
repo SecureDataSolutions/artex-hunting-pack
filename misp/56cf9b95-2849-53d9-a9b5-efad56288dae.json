@@ -1,0 +1,387 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list); TCP 3000 served a 'Jy' team service. Single Taiwan-based operator; agents used HexStrike via MCP",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b2bfb58d-ea3a-58cc-a4bb-821ddda2b31f",
+    "value": "112.121.185.218"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "8d0fecf9-83b9-5851-8bf4-bc40b63b1ff3",
+    "value": "202.160.76.153"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "42fffb79-1b64-5a3c-a71f-6fe3795962d7",
+    "value": "202.160.76.154"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "eb0b4a30-0edd-59dd-8263-5047feee6e22",
+    "value": "202.160.76.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "e673093a-afb3-5ebf-b108-78c36dac9271",
+    "value": "202.160.76.156"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "223cf461-a8a6-5cd0-9e2f-88a4a9186da4",
+    "value": "202.160.76.157"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; part of the operator's VPS fleet per report, per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "d95b6514-90f1-5f1c-ae13-5f6ac4fb10d6",
+    "value": "202.160.76.174"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; per-IP role not given)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "6616ac96-4972-5943-a14c-cf3ca127424e",
+    "value": "156.240.109.26"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator infrastructure (Acronis IOC list; per-IP role not given). Address appears to be Taiwan broadband rather than hosting; possible reassignment, hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f2481aef-0ca5-56e5-b6fb-8ccf89f5641d",
+    "value": "49.158.237.136"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); xss/c names suggest XSS callback and collection. Block the FQDN only, parent zone is a shared subdomain service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "d7f4ae40-7f28-51c5-8a5a-d55e99558e6c",
+    "value": "vps.xs1.ccwu.cc"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); xss/c names suggest XSS callback and collection. Block the FQDN only, parent zone is a shared subdomain service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "3f8cf5b7-cbb7-521f-807c-d92522fd7af2",
+    "value": "xss.xs1.ccwu.cc"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); xss/c names suggest XSS callback and collection. Block the FQDN only, parent zone is a shared subdomain service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "0fb96cf7-ca75-5511-be19-4da2aaa9905e",
+    "value": "c.xs1.ccwu.cc"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI IOC list (Acronis); name suggests data collector, role not detailed in report",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "9c775175-c328-5f42-8002-a3af0c209ffd",
+    "value": "attacker-collector.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); block the FQDN only, cc.cd is a shared subdomain zone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "6cc5893d-1713-5069-8a5a-c9884b259831",
+    "value": "boss.jytian.cc.cd"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); block the FQDN only, kdns.fr parent is shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "66c158a2-17d7-5eeb-a26b-4f57220eabd9",
+    "value": "gdp.gasjy.kdns.fr"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); block the FQDN only, kdns.fr parent is shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "8fcfcd1b-e7a3-53ba-a53b-a48754f74985",
+    "value": "gds.gasjy.kdns.fr"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator domain (Acronis IOC list); block the FQDN only, kdns.fr parent is shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "67dc33cb-3165-5661-9d4b-b86663dcaabd",
+    "value": "888.bossjy.kdns.fr"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] BOSSAI multi-agent intrusions (Acronis): BOSSAI operator GPU host name (Acronis IOC list); report says operator rented GPU capacity for abliterated local models",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "a8b4b79a-d53a-558b-9f37-a5c4aa37dd00",
+    "value": "ssh.gputw.ai"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Acronis TRU)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "178a84fa-61bd-596d-9f18-683caa099681",
+    "value": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Acronis TRU: BOSSAI multi-agent intrusions (Acronis)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "56cf9b95-2849-53d9-a9b5-efad56288dae"
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Jump server; open dir on 18099; JNDI/LDAP rig on 8001. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "6f722bec-dd36-5de2-838b-e6fbbff656a6",
+    "value": "23.248.226.250"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): ARTEX panel on 8787; SMB toolkit. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "fe4f58e4-3ee8-58df-9515-38ef9e0b9050",
+    "value": "156.251.11.39"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Open dir on 18888; ARTEX panel on port '878' as published (possibly 8787 typo). S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "395f7118-a7eb-5640-b9aa-218b909571ee",
+    "value": "130.94.31.86"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Open dir on 18090. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f0535b87-3756-5777-91c4-73c131375ce3",
+    "value": "202.95.14.60"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Open dir on 9999. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "16dcdf03-c23d-5b51-82ab-3467ce98b653",
+    "value": "118.107.47.11"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Open dir on 8080. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "056dbbf8-1237-5e42-9bef-d86803020a42",
+    "value": "212.129.221.26"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Open dir on 8899. S1 appendix lists it as publicly associated with malicious ARTEX campaigns; no actor or original source given",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c8ce05c4-11fd-5573-bec9-7907973d2e44",
+    "value": "149.88.85.20"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Model routing endpoint in ARTEX operator shims (subdomain of xcai.pro already in pack)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "1d12630b-14be-5ada-91ba-233f4f088f8c",
+    "value": "direct.xcai.pro"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): FOFA API client used by ARTEX operators; may be a legitimate third-party service, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "domain",
+    "uuid": "2ed52fe3-f000-5ca4-af4f-6a2ed667032c",
+    "value": "fofoapi.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): DNS callback hard-coded in Exploit.class (JNDI rig). FQDN only: dnslog.cn is a shared OOB service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "cd7ade61-d60d-508b-8a68-6b7a382a8df6",
+    "value": "u6ud2s.dnslog.cn"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX appendix (SentinelOne): Example backdoored ARTEX component (trojanized tool, targets ARTEX users)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "280b0ac1-b68c-564b-972c-90643bf43d03",
+    "value": "d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): ARTEX default TLS certificate (issuer O=ARTEX), SHA-256 fingerprint published uppercase. Not consumed by build.py; use in Zeek x509 / SIEM",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "x509-fingerprint-sha256",
+    "uuid": "775a5fc6-1d87-55f1-a590-fe4425747e00",
+    "value": "c7a884afcd7f91408921890d9617bef6bfac3dae992bc25bb9c48c0395a60842"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Backdoored ARTEX Docker Hub image. Not consumed by build.py; check registries/container inventory",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "other",
+    "uuid": "6456c4c7-7166-5efc-9864-a488a6f5fd29",
+    "value": "tomicdd/artex"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] ARTEX appendix (SentinelOne): Backdoored ARTEX Docker Hub image. Not consumed by build.py; check registries/container inventory",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "other",
+    "uuid": "9edc4252-6b48-5dd2-bce8-e0e47fc53597",
+    "value": "congdonglinux/artex"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (SentinelOne)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "0f5b798d-99c8-5beb-b461-a13910aa78ef",
+    "value": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "SentinelOne: ARTEX appendix (SentinelOne)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "eb8f731c-3195-5510-909a-fb25d7e08678"
+ }
+}
