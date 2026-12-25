@@ -10,6 +10,7 @@ gds.gasjy.kdns.fr
 internet-money.xyz
 newpayapp.com
 nginxmysql.com
+shiplyx.net
 sqlserver-sqlite.com
 ssh.gputw.ai
 vps.xs1.ccwu.cc
