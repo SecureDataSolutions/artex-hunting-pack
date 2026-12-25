@@ -1,6 +1,7 @@
 2ev5.newpayapp.com
 888.bossjy.kdns.fr
 api-zt.newpayapp.com
+artex.dwwork.live
 attacker-collector.com
 boss.jytian.cc.cd
 c.xs1.ccwu.cc
