@@ -4,7 +4,10 @@ set -eu
 here=$(cd "$(dirname "$0")/.." && pwd); pcap=$(realpath "$1"); want=$(realpath "$2")
 work=$(mktemp -d); cd "$work"
 cat > local.zeek <<Z
+# Zeek counts the RFC 5737 documentation ranges as local by default. Here they play the internet.
+redef Site::private_address_space_is_local = F;
 redef Site::local_nets += { 10.0.0.0/8 };
+event zeek_init() { print fmt("test source counted as local: %s", Site::is_local_addr(203.0.113.9)); }
 @load $here/zeek/agentic
 @load $here/zeek/artex_intel.zeek
 redef Intel::read_files = { "$here/feeds/artex_intel.dat" };
