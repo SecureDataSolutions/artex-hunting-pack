@@ -4,7 +4,6 @@
 
 @load base/protocols/http
 @load base/frameworks/notice
-@load base/frameworks/sumstats
 @load base/frameworks/signatures
 @load-sigs ./agentic.sig
 
@@ -37,11 +36,12 @@ export {
         /^BugtraceAI\/[0-9].*/ &redef;
 
     ## Rotation: at least this many requests in the window...
-    const rotation_requests = 20.0 &redef;
+    const rotation_requests = 20 &redef;
     ## ...from at least this many tool families.
     const rotation_families = 3 &redef;
-    ## Zeek counts in fixed windows, so a short burst that straddles a boundary can be missed.
-    ## zeek/agentic_hunt.py uses a true sliding window over the logs and does not have this gap.
+    ## Sliding window, per source. On a Zeek cluster each worker counts only the flows it sees, so a
+    ## source spread over many workers needs more requests to trip this. zeek/agentic_hunt.py reads the
+    ## combined logs and does not have that limit.
     const rotation_window = 1min &redef;
     ## NAT gateways, proxies and approved scanners that legitimately mix clients.
     const rotation_ignore: set[subnet] = {} &redef;
@@ -62,25 +62,33 @@ function ua_family(ua: string): string
     return "other";
     }
 
-event zeek_init()
+type Seen: record { t: time; family: string; };
+
+global recent: table[addr] of vector of Seen &write_expire=5min;
+
+function track_rotation(src: addr, family: string)
     {
-    local r_all = SumStats::Reducer($stream="agentic.requests", $apply=set(SumStats::SUM));
-    local r_fam = SumStats::Reducer($stream="agentic.families", $apply=set(SumStats::UNIQUE));
-    SumStats::create([$name="agentic-tool-rotation", $epoch=rotation_window, $reducers=set(r_all, r_fam),
-        $threshold=1.0,
-        $threshold_val(key: SumStats::Key, result: SumStats::Result): double =
-            {
-            if ( "agentic.requests" !in result || "agentic.families" !in result ) return 0.0;
-            return (result["agentic.requests"]$sum >= rotation_requests &&
-                    result["agentic.families"]$unique >= rotation_families) ? 1.0 : 0.0;
-            },
-        $threshold_crossed(key: SumStats::Key, result: SumStats::Result) =
-            {
-            NOTICE([$note=Tool_Family_Rotation, $src=key$host,
-                $msg=fmt("%s sent %.0f requests from %d tool families within %s", key$host,
-                         result["agentic.requests"]$sum, result["agentic.families"]$unique, rotation_window),
-                $identifier=cat(key$host), $suppress_for=1hr]);
-            }]);
+    local now = network_time();
+    local kept: vector of Seen = vector();
+    if ( src in recent )
+        {
+        local old = recent[src];
+        # Keep what is inside the window, and never more than three thresholds' worth per source.
+        for ( i in old )
+            if ( now - old[i]$t <= rotation_window && |old| - i < 3 * rotation_requests )
+                kept += old[i];
+        }
+    kept += Seen($t=now, $family=family);
+    recent[src] = kept;
+    if ( |kept| < rotation_requests ) return;
+
+    local families: set[string] = set();
+    for ( i in kept )
+        add families[kept[i]$family];
+    if ( |families| >= rotation_families )
+        NOTICE([$note=Tool_Family_Rotation, $src=src,
+            $msg=fmt("%s sent %d requests from %d tool families within %s", src, |kept|, |families|, rotation_window),
+            $identifier=cat(src), $suppress_for=1hr]);
     }
 
 event http_header(c: connection, is_orig: bool, name: string, value: string)
@@ -118,10 +126,7 @@ event http_message_done(c: connection, is_orig: bool, stat: http_message_stat)
     c$agentic_ws_key = F;
 
     if ( Site::is_local_addr(c$id$orig_h) || c$id$orig_h in rotation_ignore ) return;
-    local key = SumStats::Key($host=c$id$orig_h);
-    SumStats::observe("agentic.requests", key, SumStats::Observation($num=1));
-    if ( c$http?$user_agent )
-        SumStats::observe("agentic.families", key, SumStats::Observation($str=ua_family(c$http$user_agent)));
+    track_rotation(c$id$orig_h, c$http?$user_agent ? ua_family(c$http$user_agent) : "none");
     }
 
 event signature_match(state: signature_state, msg: string, data: string)
