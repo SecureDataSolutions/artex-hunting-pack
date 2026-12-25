@@ -40,6 +40,8 @@ export {
     const rotation_requests = 20.0 &redef;
     ## ...from at least this many tool families.
     const rotation_families = 3 &redef;
+    ## Zeek counts in fixed windows, so a short burst that straddles a boundary can be missed.
+    ## zeek/agentic_hunt.py uses a true sliding window over the logs and does not have this gap.
     const rotation_window = 1min &redef;
     ## NAT gateways, proxies and approved scanners that legitimately mix clients.
     const rotation_ignore: set[subnet] = {} &redef;

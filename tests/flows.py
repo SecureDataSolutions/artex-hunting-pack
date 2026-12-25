@@ -157,12 +157,13 @@ def cases():
     pos("webhook.site SNI", tls(SERVER, EXT, "webhook.site", t()), [9261131])
     neg("mywebhook.site SNI", tls(SERVER, EXT, "mywebhook.site", t()))
 
-    # tool rotation from one source: 24 requests, 4 tool families, 24 s
+    # tool rotation from one source: 45 requests, 4 tool families, 45 s. Long enough that any split
+    # across Zeek's fixed one-minute windows still leaves 20 requests on one side.
     t0 = t()
     fam = ["curl/8.5.0", "python-requests/2.32", "Go-http-client/1.1", "Mozilla/5.0 (X11; Linux x86_64) Firefox/140.0"]
-    pos("tool rotation", [p for i in range(24) for p in http(EXT2, SERVER, req(f"/p{i}", fam[i % 4]), t0=t0 + i)], [], ["Tool_Family_Rotation"])
+    pos("tool rotation", [p for i in range(45) for p in http(EXT2, SERVER, req(f"/p{i}", fam[i % 4]), t0=t0 + i)], [], ["Tool_Family_Rotation"])
     t0 = t()
-    neg("same volume, one tool", [p for i in range(24) for p in http(EXT2, SERVER, req(f"/p{i}", fam[0]), t0=t0 + i)])
+    neg("same volume, one tool", [p for i in range(45) for p in http(EXT2, SERVER, req(f"/p{i}", fam[0]), t0=t0 + i)])
 
     # rules that shipped in v1 (artex_behavior.rules)
     pos("v1 HeadlessChrome burst", burst(25, req(ua="Mozilla/5.0 HeadlessChrome/121.0.0.0")), [9261001])

@@ -8,7 +8,7 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 
 ## New in v2.0
 
-- **552 indicators from 34 public reports** (was 168). 162 are block-grade. The other 390 are hunt-only on purpose: they are VPN exits, shared cloud and scanners that would hurt you if you blocked them.
+- **552 indicators from 34 public reports** (was 168). 162 are block-grade. The other 390 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
 - **A MISP feed you can subscribe to**, and a STIX 2.1 bundle. See [MISP and STIX](#misp-and-stix).
 - **Framework rules, not just addresses.** 20 Suricata rules and a Zeek package for how ARTEX, CyberStrikeAI, HexStrike-AI, Wisp and the PentestCode campaign's bot behave on the wire. They keep working when the IPs change, until an operator changes the defaults.
 - **`zeek/agentic_hunt.py`** searches the Zeek logs you already have. Nothing to install.
