@@ -17,6 +17,7 @@ zeek -C -r "$pcap" ./local.zeek 2>&1 | tee zeek.err
 if grep -iE "error|fatal" zeek.err; then exit 2; fi
 [ ! -s reporter.log ] || { cat reporter.log; ! grep -q "Reporter::ERROR" reporter.log; }
 zeek-cut -d note id.orig_p src < notice.log | sort | uniq -c
+zeek-cut ts note src msg < notice.log | grep Rotation || true
 # framework notices, by client port: exact match, so near misses must be silent
 zeek-cut note id.orig_p < notice.log | grep '^Agentic::' | grep -v Rotation | sort -u > got.txt || true
 zeek-cut note src < notice.log | grep Rotation | sort -u >> got.txt || true
