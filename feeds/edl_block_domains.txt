@@ -7,6 +7,7 @@ c.xs1.ccwu.cc
 data-zt.newpayapp.com
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr
+internet-money.xyz
 newpayapp.com
 nginxmysql.com
 sqlserver-sqlite.com
