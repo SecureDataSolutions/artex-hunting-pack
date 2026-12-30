@@ -1,0 +1,81 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Apereo CAS LLM-assisted (unattributed): C2 / reverse-shell and SSH tunnel endpoint in LLM-assisted (human-guided agentic) Apereo CAS intrusions; activity window Oct 4-9 so expect few current hits",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-04T00:00:00.000000+00:00",
+    "last_seen": "2026-10-09T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "7aa94eed-3e01-5c2b-98ae-584291832919",
+    "value": "84.75.40.95"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Apereo CAS LLM-assisted (unattributed): Exploit binary (CVE-2026-52910 Linux kernel LPE attempt, dropped as /tmp/poc)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-04T00:00:00.000000+00:00",
+    "last_seen": "2026-10-09T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "30356652-28d1-5ab1-83bb-0dda7d48d34d",
+    "value": "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (CrowdStrike)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "711fd91b-d1ec-5051-a046-8b670c441180",
+    "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "CrowdStrike: Apereo CAS LLM-assisted (unattributed)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "10bfefc3-accb-5bff-881b-8a8c8af86d26"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX exposed host seen scanning (CIRCL): Labelled ARTEX in the exposed-framework feed CIRCL correlated with its network telescope; probed 12 TCP ports in 138 seconds on 2026-11-20. CIRCL cautions that an IP match cannot show which process sent the packets",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-20T00:00:00.000000+00:00",
+    "last_seen": "2026-11-21T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "48e58129-542c-5a09-b4c0-22eb94fc1ffe",
+    "value": "31.58.216.211"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (CIRCL)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "9ef39466-d693-5138-b061-ee80ada2f013",
+    "value": "https://www.circl.lu/blog/ai-agents-through-the-lens-of-a-network-telescope/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "CIRCL: ARTEX exposed host seen scanning (CIRCL)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "410995dd-0c86-5fd3-86f2-bb8cf2940a1a"
+ }
+}

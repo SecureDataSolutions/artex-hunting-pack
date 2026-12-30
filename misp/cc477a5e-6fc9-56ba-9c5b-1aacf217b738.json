@@ -1,0 +1,81 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Cairn university intrusions (Amazon): Listed by Amazon as IOC from exposed Cairn server records (MONAI Label zero-day GHSA-qc22-rmgc-vg94 campaign). Per-IP role not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-08T00:00:00.000000+00:00",
+    "last_seen": "2026-09-10T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2114f5e3-cfc6-55aa-9736-56786d98d646",
+    "value": "142.4.98.145"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Cairn university intrusions (Amazon): Listed by Amazon as IOC from exposed Cairn server records (MONAI Label zero-day GHSA-qc22-rmgc-vg94 campaign). Per-IP role not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-08T00:00:00.000000+00:00",
+    "last_seen": "2026-09-10T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "55c00428-f00f-5323-af59-394ac53af466",
+    "value": "142.4.107.34"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Amazon Threat Intelligence)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "86b7da3f-9e45-5106-8584-8b87e750ca20",
+    "value": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Amazon Threat Intelligence: Cairn university intrusions (Amazon)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "cc477a5e-6fc9-56ba-9c5b-1aacf217b738"
+ }
+}

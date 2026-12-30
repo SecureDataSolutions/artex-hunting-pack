@@ -1,0 +1,225 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Aerospace/defense supplier targeting (Hunt.io): AI assistant probe node; open dir on 18080 with recovered HTTP logs. Ports 20080/20081 also referenced",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "af699206-6fc1-574f-956b-6ea372c0ed66",
+    "value": "130.94.114.30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Aerospace/defense supplier targeting (Hunt.io): Intelligence aggregation node; AI-platform scanning, open dir on 9999",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b975a18f-322a-515e-a33d-c6d264c82a56",
+    "value": "64.94.85.174"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Aerospace/defense supplier targeting (Hunt.io): Hermes AI agent and recon pipeline host; open dir on 8080",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "24d088e2-b27d-5dc8-8346-415d3bf40829",
+    "value": "203.25.119.71"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Aerospace/defense supplier targeting (Hunt.io): ARTEX framework and CVE operations host; open dir on 18788",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "f1fb7fc4-50ea-50ac-969b-d9ee7e368656",
+    "value": "96.44.157.145"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Aerospace/defense supplier targeting (Hunt.io): Second operator host; source of ARTEX code copied by SCP to 96.44.157.145",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "7068db6f-2df9-5150-ada3-f185bbfdfc72",
+    "value": "198.44.51.39"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Aerospace/defense supplier targeting (Hunt.io): Operator access IP allow-listed on the ARTEX and cve-ops panels; exit type not stated so do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "bf29f2e8-61d5-5db4-8a92-75ad52efc833",
+    "value": "185.220.236.52"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Aerospace/defense supplier targeting (Hunt.io): Operator client address in SSH/curl activity in ARTEX host bash history; exit type not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5e2cefeb-af5d-5043-b7e5-65aaf2a97dfc",
+    "value": "198.44.58.7"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Aerospace/defense supplier targeting (Hunt.io): Operator browser self-check to OOB server (Accept-Language zh-CN); exit type not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ae44a608-2fa6-5918-90fa-0ba200fbef15",
+    "value": "128.14.226.191"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Aerospace/defense supplier targeting (Hunt.io): US residential proxy (port 9999) used by enumeration and LiteLLM probe scripts; do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "5d509142-de16-5f90-a972-3316b9b6b4e6",
+    "value": "82.26.171.177"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Aerospace/defense supplier targeting (Hunt.io): scp destination in operator shell history on a SHARED hosting account; staging use unconfirmed by Hunt.io",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "9d341203-45f3-5d57-bfd2-68f9ff26a71b",
+    "value": "previous-scene.metalseed.io"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Hunt.io)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "2d78d9ec-e91e-54fb-b15a-d16b11c14637",
+    "value": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Hunt.io: Aerospace/defense supplier targeting (Hunt.io)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "b7004053-6baf-5d0c-a70c-c20fb82fd441"
+ }
+}

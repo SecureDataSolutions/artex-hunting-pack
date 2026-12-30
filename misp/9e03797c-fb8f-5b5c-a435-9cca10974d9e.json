@@ -1,0 +1,102 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CL-CRI-1331 Inception extortion (Unit 42): ARTEX api-recon skill UA seen in Inception extortion intrusion; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-12-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "35710c0e-6e7f-5532-a962-903d871a347b",
+    "value": "Mozilla/5.0 (spa-api-recon)"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CL-CRI-1331 Inception extortion (Unit 42): ARTEX api-recon skill UA seen in Inception extortion intrusion; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-12-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "4c17bc07-b899-5e59-81a3-eaf324cfa937",
+    "value": "Mozilla/5.0 (spa-api-recon spider)"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CL-CRI-1331 Inception extortion (Unit 42): ARTEX api-recon skill UA seen in Inception extortion intrusion; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-12-15T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "4453c3ef-2cc0-5733-8b65-eae79945e943",
+    "value": "Mozilla/5.0 (artex-recon)"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Palo Alto Unit 42)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "59a3b3d3-6d68-5d3c-82f8-768954e84a81",
+    "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Palo Alto Unit 42: CL-CRI-1331 Inception extortion (Unit 42)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "9e03797c-fb8f-5b5c-a435-9cca10974d9e"
+ }
+}

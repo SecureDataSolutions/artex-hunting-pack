@@ -1,0 +1,39 @@
+name: Test pack
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * 1"   # weekly: catches indicators that landed on a MISP warninglist since release
+permissions:
+  contents: read
+jobs:
+  indicators:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages pymisp pymispwarninglists stix2 stix2-validator sigma-cli
+      - name: Generated files match iocs.csv
+        run: python3 build.py && git diff --exit-code
+      - run: python3 tests/validate.py
+      - run: python3 tests/test_hunters.py
+      - run: sigma check --fail-on-error sigma/
+  suricata:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq suricata && pip install --break-system-packages scapy
+      - run: python3 tests/run_suricata.py
+  zeek:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages scapy && python3 tests/make_zeek_inputs.py out
+      - run: docker run --rm -v "$PWD:/pack" -w /pack zeek/zeek:lts sh tests/run_zeek.sh out/zeek.pcap out/expected.txt
+  kql:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: "8.0.x" }
+      - run: dotnet run --project tests/kql -- kql
