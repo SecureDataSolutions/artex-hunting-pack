@@ -11,12 +11,19 @@ of CIDR blocks that covers exactly those addresses, so nothing outside the range
 """
 import csv
 import ipaddress
+import re
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "tools"))
 rows = list(csv.DictReader(open(HERE / "iocs.csv", newline="")))
+
+# A note that casts doubt on a row means nobody should block on it automatically.
+DOUBT = re.compile(r"not tied|historical|recheck|legit|does not say who runs", re.I)
+doubtful = [r["indicator"] for r in rows if r["action"] == "block_and_hunt" and DOUBT.search(r["context"])]
+if doubtful:
+    raise SystemExit("block_and_hunt rows whose note says they are not safe to block, make them hunt_only: " + ", ".join(doubtful))
 
 out = HERE / "feeds"
 out.mkdir(exist_ok=True)
@@ -61,6 +68,7 @@ block_cidrs = cidrs_for("block_and_hunt")
 hunt_cidrs = cidrs_for("hunt_only")
 block_domains = sorted({r["indicator"] for r in rows if r["type"] == "domain" and r["action"] == "block_and_hunt"})
 hashes = sorted({r["indicator"] for r in rows if r["type"] == "sha256"})
+block_hashes = sorted({r["indicator"] for r in rows if r["type"] == "sha256" and r["action"] == "block_and_hunt"})
 
 # Firewall external lists (Palo Alto EDL, FortiGate external threat feed, Check Point
 # custom intelligence feed and Cisco FMC all accept one-indicator-per-line text).
@@ -71,7 +79,7 @@ hashes = sorted({r["indicator"] for r in rows if r["type"] == "sha256"})
 (out / "edl_block_ipv4_ranges.txt").write_text("\n".join(block_ips + ranges_for("block_and_hunt")) + "\n")
 (out / "edl_block_domains.txt").write_text("\n".join(block_domains) + "\n")
 (out / "hunt_only_ipv4.txt").write_text("\n".join(hunt_ips + hunt_cidrs) + "\n")
-(out / "sha256.txt").write_text("\n".join(hashes) + "\n")
+(out / "sha256.txt").write_text("\n".join(block_hashes) + "\n")
 
 # Zeek Intel framework file (tab separated, header required).
 zeek_types = {"ipv4": "Intel::ADDR", "ipv4_range": "Intel::SUBNET", "domain": "Intel::DOMAIN", "sha256": "Intel::FILE_HASH",
@@ -219,7 +227,7 @@ def addr_count(cidrs):
 
 print(f"{len(block_ips)} block IPs + {len(block_cidrs)} block CIDRs ({addr_count(block_cidrs)} addresses), "
       f"{len(hunt_ips)} hunt-only IPs + {len(hunt_cidrs)} hunt-only CIDRs ({addr_count(hunt_cidrs)} addresses), "
-      f"{len(block_domains)} domains, {len(hashes)} hashes, {len(rules) - 3} Suricata rules")
+      f"{len(block_domains)} domains, {len(block_hashes)} block hashes, {len(rules) - 3} Suricata rules")
 
 import export_sharing  # noqa: E402  MISP feed + STIX 2.1 bundle
 export_sharing.main(rows, range_to_cidrs)

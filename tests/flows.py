@@ -184,9 +184,13 @@ def cases():
     # every IOC rule, generated from the CSV
     rows = list(csv.DictReader(open(ROOT / "iocs.csv", newline="")))
     sids = {r["domain"]: int(r["dns_sid"]) for r in csv.DictReader(open(ROOT / "suricata" / "sid_map.csv", newline=""))}
-    for d, s in sids.items():
+    live = {r["indicator"] for r in rows if r["type"] == "domain" and r["action"] == "block_and_hunt"}
+    for d in sids:
         # the campaign's other domains may be parents of this one, so accept any parent's rule as well
-        fam_ = [x for x in sids if d == x or d.endswith("." + x)]
+        fam_ = [x for x in sids if x in live and (d == x or d.endswith("." + x))]
+        if not fam_:  # retired or hunt-only: sid_map keeps its SIDs, no rule may fire
+            neg(f"hunt-only dns {d} must not alert", dns(SERVER, d, t()))
+            continue
         pos(f"IOC dns {d}", dns(SERVER, d, t()), [sids[x] for x in fam_])
         pos(f"IOC sni {d}", tls(SERVER, EXT, d, t()), [sids[x] + 1 for x in fam_])
     neg("IOC lookalike domain", dns(SERVER, "notnginxmysql.com", t()))
