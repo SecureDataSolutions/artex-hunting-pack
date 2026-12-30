@@ -20,7 +20,7 @@ sys.path.insert(0, str(HERE / "tools"))
 rows = list(csv.DictReader(open(HERE / "iocs.csv", newline="")))
 
 # A note that casts doubt on a row means nobody should block on it automatically.
-DOUBT = re.compile(r"not tied|historical|recheck|legit|does not say who runs", re.I)
+DOUBT = re.compile(r"not tied|historical|recheck|legit|does not say who runs|role not stated|exact role not stated", re.I)
 doubtful = [r["indicator"] for r in rows if r["action"] == "block_and_hunt" and DOUBT.search(r["context"])]
 if doubtful:
     raise SystemExit("block_and_hunt rows whose note says they are not safe to block, make them hunt_only: " + ", ".join(doubtful))

@@ -1,4 +1,19 @@
 {
+ "https://agenticir.si/100daysofaofs/day-4": {
+  "date": "2026-12-30",
+  "sha256": "b0a3767762378b3b37a632cb6e8e7261e5ada334f601d6afcfda43d355183010",
+  "timestamp": 1798610157
+ },
+ "https://agenticir.si/100daysofaofs/day-5": {
+  "date": "2026-12-30",
+  "sha256": "45f886ffe964ebdab6de864d7d818811f518739cea676c6f2446a778f9f4e9fd",
+  "timestamp": 1798610157
+ },
+ "https://agenticir.si/100daysofaofs/day-6": {
+  "date": "2026-12-30",
+  "sha256": "54f8ed7fd1791d164523f2976966c92aadad143ca3dbece897fbef1e8461f13b",
+  "timestamp": 1798610157
+ },
  "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/": {
   "date": "2026-12-25",
   "sha256": "919c7ed57c80b67cb5d66e728d7c9f1a860ad782928c487f560c4d4e3e30e52b",
@@ -128,6 +143,11 @@
   "date": "2026-12-25",
   "sha256": "16b309a6078fd1c9c20ef1c89cb1cb8a4086f5b64d9dbebdfc4a4df1f315cff4",
   "timestamp": 1798215490
+ },
+ "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/": {
+  "date": "2026-12-30",
+  "sha256": "32e9a0f9fa03450f8e3c111b61053321f0965057768766278f759cbfdaa796d8",
+  "timestamp": 1798610157
  },
  "https://www.group-ib.com/blog/cybersuperman-ai-agent/": {
   "date": "2026-12-25",
