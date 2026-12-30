@@ -1,0 +1,473 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "da929364-5aaf-5ff0-9a97-9de71384b893",
+    "value": "43.162.217.241"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e7b10235-9026-54df-b2d0-69f67994d313",
+    "value": "43.162.133.89"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e02701f9-312f-59ad-8a2a-d2ad7cae9030",
+    "value": "119.28.10.96"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "515e15c0-5a6c-5321-a5f1-8dd99eecfdad",
+    "value": "101.32.76.2"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c7061d7e-132f-52c7-ac72-8f5556f8f287",
+    "value": "43.132.115.221"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "46948423-bc30-5e0a-b8de-293c4e8876c7",
+    "value": "43.132.131.52"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4adfba61-840b-5bab-ae27-84ec8ab7dcd9",
+    "value": "43.162.132.81"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f5208f0e-7be4-5d48-807f-b8ff3e5da754",
+    "value": "101.32.72.225"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7c269969-42f2-5fbd-b53d-dba1971069b4",
+    "value": "43.132.193.105"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "99b6371e-b705-5ed4-aded-b0c7885d5796",
+    "value": "43.154.207.124"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "74fe9094-6f40-5526-9a7e-fa7a9fe7afd2",
+    "value": "129.226.120.225"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "bda6b588-7657-506d-a772-3bd49f2e7baa",
+    "value": "43.135.41.35"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "356a6251-431e-5036-bb5a-0667dd5d1337",
+    "value": "43.135.19.148"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "707e3e4f-e1a2-5ba3-ae83-e767e35d0629",
+    "value": "43.129.162.44"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a3d22444-baad-5b4e-a65b-7f10b52d6e05",
+    "value": "43.135.87.132"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b2983c91-216c-50e6-a0d8-5ee1616fe8ca",
+    "value": "43.135.15.21"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b45d0549-b8c0-50ef-b788-17a177356342",
+    "value": "43.132.198.185"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "5f05feef-276c-51bb-9ee4-01d81f68387e",
+    "value": "43.132.192.10"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8b283240-28e9-5c3a-a755-fdc1eb5013cb",
+    "value": "101.32.202.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "09a2c074-0851-5144-b8a6-c754f289fd9a",
+    "value": "124.156.107.54"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7e86bd07-4b3d-5ba1-8322-894144c3425b",
+    "value": "43.159.193.195"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "04316ae7-5355-5efe-85c0-89b2b753d6bd",
+    "value": "150.109.104.46"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Service principal sign-ins and Graph activity seen by Microsoft; also in Ivanti's advisory. Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7a2a9f81-a880-5b1a-8524-362c984e1ba6",
+    "value": "101.32.207.229"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Storm-3429 Ivanti integration abuse: Listed in Ivanti's advisory only (not seen by Microsoft; not in Microsoft's hunting query). Storm-3429 used stolen Ivanti ITSM integration secrets to sign in as service principals (AOF-driven per Microsoft). Cloud-hosted and rotating; Microsoft says an IP match alone does not confirm compromise. Hunt in Entra SPN sign-ins, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0f78963d-d78f-5883-b6e5-fefef54ae706",
+    "value": "129.226.67.248"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Microsoft)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "3121ac02-4f5d-54df-8e07-d17853759841",
+    "value": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Microsoft: Storm-3429 Ivanti integration abuse",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "331b4376-477a-5af2-8e37-ffca18c7c5d2"
+ }
+}

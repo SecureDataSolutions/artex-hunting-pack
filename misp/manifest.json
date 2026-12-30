@@ -1,0 +1,824 @@
+{
+ "10bfefc3-accb-5bff-881b-8a8c8af86d26": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "CrowdStrike: Apereo CAS LLM-assisted (unattributed)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "1333ff8c-1002-5047-b493-3f0f2abdb00e": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: DEUTZ SerDia updater supply chain (possible ARTEX, low confidence)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "15a289d1-e315-56ff-a9ce-c27d05314f19": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Wiz Research: ARTEX agentic attacks in the wild (Wiz)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "331b4376-477a-5af2-8e37-ffca18c7c5d2": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: Storm-3429 Ivanti integration abuse",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "371481e3-0295-57bf-93e7-143400838da5": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "CrowdStrike: KR finance (unattributed)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "410995dd-0c86-5fd3-86f2-bb8cf2940a1a": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "CIRCL: ARTEX exposed host seen scanning (CIRCL)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "45e6862f-bc43-5a52-b3a1-c0ab01ad0f3d": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Censys: PentestCode download-site hijack (Censys)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "56cf9b95-2849-53d9-a9b5-efad56288dae": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Acronis TRU: BOSSAI multi-agent intrusions (Acronis)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "5d0f392e-d0af-5d91-990b-3e265e3e3f95": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Palo Alto Unit 42: Agentic web-shell intrusions (Unit 42)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "6f67b459-5cb6-5a39-8639-37cd025f0a18": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "CrowdStrike: VAPOR PANDA",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "75d68c0f-989d-52fc-9bbd-730f39570b17": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Brandefense (Odin): White-labeled AI offense exposure (Brandefense)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "7baa338f-2638-5a19-843a-17121e9c37d5": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Check Point Research: ARTEX cybercrime (Check Point)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Palo Alto Unit 42: ARTEX web/IdP probing (Unit 42)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "92987ebd-92ce-5fb4-ab87-64b07cdd4d35": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: CyberStrikeAI Linux ISP intrusion (Microsoft)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "99fc71ca-f1a9-5526-9d2a-35d6dba26a17": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Stormshield CTI: exploit_agent operator (GTIG name) running ARTEX",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "9e03797c-fb8f-5b5c-a435-9cca10974d9e": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Palo Alto Unit 42: CL-CRI-1331 Inception extortion (Unit 42)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "a20b515a-b9a2-5c37-9886-9b5953a73f11": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Group-IB: CyberSuperMan / LATAM lender (Group-IB)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "a4d823fb-ae76-516d-bd5d-06eceb7c2eab": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: Storm-3358 (finance)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "aae67efc-7149-5215-99a9-1b5d340dd1d4": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "FBI IC3: FBI PSA I-120526 (AI-automated intrusions)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "ae16e519-2aa3-5bc2-8ed3-4ddc1c95e926": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: Storm-0940",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "bcc2b7b6-be84-5fad-826e-14d56e4099bd": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Datadog Security Labs: ARTEX AWS intrusions (Datadog)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "c4b1c3a9-efc6-5b85-8658-e7420cdb0404": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Corelight: ARTEX / WISP delivery (Corelight) (+2 more)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "c6333b51-b669-5ede-90d6-a61b63d2c1be": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Team Cymru (via secondary reporting): FortiGate campaign",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "c6cbf810-5633-5f03-9a11-f2054b62daed": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Amazon Threat Intelligence: ARTEX AI credential theft (Amazon C1) (+1 more)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "c9f6205a-86e0-5bd3-a39a-6226a6c33c68": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Censys: Censys exposure scan",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "ca254bec-c37a-5023-9e26-cca8e276cf72": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "GreyNoise: GT13 Check Point SMS intrusions (GreyNoise)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "cc477a5e-6fc9-56ba-9c5b-1aacf217b738": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Amazon Threat Intelligence: Cairn university intrusions (Amazon)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "ccc576cc-eac3-5ecb-a06b-10a933253417": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Elastic Security Labs: ARTEX fork user agents (Elastic)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "d1b8a948-dd9f-5d08-8d27-32c7be8df17b": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Flare: Storm-3358 (finance)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "df0ec34e-6ce1-5d33-96e1-b0cbd4c64ecd": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Microsoft: ARTEX exposed-secrets abuse (Microsoft)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "e0ebf20c-a4ae-5bf1-b15b-7e370e81c94b": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Elastic Security Labs: Agentic framework detection (Elastic)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "eb8f731c-3195-5510-909a-fb25d7e08678": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "SentinelOne: ARTEX appendix (SentinelOne)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "f43b1fa7-b590-5cdf-adfd-bdd25e9f6b0b": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "Sophos: ARTEX finance campaign (Sophos)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ },
+ "fbcd7135-5995-5f91-ba54-63b6db8e73e3": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "info": "S-RM: ARTEX IR cases (S-RM)",
+  "threat_level_id": "2",
+  "timestamp": "1798215490"
+ }
+}

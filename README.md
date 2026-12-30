@@ -1,30 +1,46 @@
 # ARTEX / CyberStrikeAI Hunting Pack
 
-**TLP:CLEAR · Compiled 2026-11-08 by Eddie Espino, [Secure Data Solutions](https://www.sdsitgroup.com) · MIT licensed. Use it, share it, fork it.**
+**TLP:CLEAR · v2.0, updated 2026-12-25 · Compiled by Eddie Espino, [Secure Data Solutions](https://www.sdsitgroup.com) · MIT licensed. Use it, share it, fork it.**
 
 Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in real intrusions now. The agent is new. The traffic isn't. Planning happens on the attacker's server, execution happens on your network, and the implant still has to call home. This pack gives you published indicators in formats your tools already eat, plus behavior hunts that keep working after the IPs rotate.
 
 > **New here? Start with the [Hunt & Response Playbook](docs/PLAYBOOK.md).** It covers what to check before you hunt, the order to run things in, what each hit means, and what to do in the first hours after one.
+
+## New in v2.0
+
+- **552 indicators from 34 public reports** (was 168). 162 are block-grade. The other 390 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
+- **A MISP feed you can subscribe to**, and a STIX 2.1 bundle. See [MISP and STIX](#misp-and-stix).
+- **Framework rules, not just addresses.** 20 Suricata rules and a Zeek package for how ARTEX, CyberStrikeAI, HexStrike-AI, Wisp and the PentestCode campaign's bot behave on the wire. They keep working when the IPs change, until an operator changes the defaults.
+- **`zeek/agentic_hunt.py`** searches the Zeek logs you already have. Nothing to install.
+- **Tested.** Every Suricata rule has to fire on a test flow, and near misses have to stay silent, on every change. See [How this is tested](#how-this-is-tested).
+
+**Upgrading from v1, two changes matter:** rule 9260002 ("inbound from attack infrastructure") also fired on replies to your own outbound connections, so earlier alerts from it may have the direction wrong. That is fixed in rev 3. Hunt-only addresses no longer raise a Zeek notice; they still log to `intel.log`.
 
 ## What's in here
 
 | Path | What it is | Drop it into |
 |---|---|---|
 | `iocs.csv` | Every indicator with source, campaign, confidence, first/last seen and a block vs. hunt-only action | Anything. This is the source of truth |
-| `feeds/edl_block_ipv4.txt` | 56 single IPs plus 22 CIDR blocks (250 addresses in two Check Point ARTEX C&C ranges), one per line | Palo Alto EDL, FortiGate External Threat Feed, Cisco FMC Security Intelligence |
+| `feeds/edl_block_ipv4.txt` | 102 single IPs plus 22 CIDR blocks (250 addresses in two Check Point ARTEX C&C ranges), one per line | Palo Alto EDL, FortiGate External Threat Feed, Cisco FMC Security Intelligence |
 | `feeds/edl_block_ipv4_ranges.txt` | Same block list, with the CIDR blocks written as first-last ranges (`38.11.173.1-38.11.173.125`) | Check Point Custom Intelligence Feed (its docs list hyphen ranges, not CIDR) or any feed that takes ranges |
-| `feeds/edl_block_domains.txt` | Published BLOODALCHEMY and BOSSAI domains | DNS firewall / RPZ, proxy, URL EDL |
-| `feeds/hunt_only_ipv4.txt` | 59 IPs. **Do not block.** Commercial VPN exits (only meaningful Oct 15–16, 2026 with ConnectWise app context) and unattributed scan-observed ARTEX hosts | SIEM lookups |
-| `feeds/sha256.txt` | BLOODALCHEMY loader, payload and side-load host | EDR custom IOCs |
+| `feeds/edl_block_domains.txt` | 23 published C2 and operator domains | DNS firewall / RPZ, proxy, URL EDL |
+| `feeds/hunt_only_ipv4.txt` | 330 IPs. **Do not block.** VPN exits, shared cloud addresses that rotate, and unattributed scan-observed hosts. Check the context column before acting | SIEM lookups |
+| `feeds/sha256.txt` | 34 file hashes. One is a legitimate GameHook binary used for side-loading; see `iocs.csv` | EDR custom IOCs |
+| `feeds/stix21_bundle.json` | STIX 2.1 indicators with confidence, source and a block-and-hunt / hunt-only label | TAXII server, Sentinel TI upload, OpenCTI |
+| `misp/` | MISP feed: one event per source report | MISP, as a remote feed |
 | `feeds/artex_intel.dat` | Zeek Intel framework file | Zeek / Security Onion / Corelight |
-| `suricata/artex_ioc.rules` | IP reputation (both directions), DNS and TLS SNI for the IOCs | Suricata 7+; November 25 combined rules rebuilt and structurally checked; engine load not re-tested |
+| `suricata/artex_ioc.rules` | IP reputation (both directions), DNS and TLS SNI for the IOCs | Suricata 7+ |
+| `suricata/agentic_frameworks.rules` | Framework user agents, web shell probes, implant check-ins, unsigned JWTs, callback services | Suricata 7+ |
 | `suricata/artex_behavior.rules` | Hunting-grade: inbound agent scanners, web servers pulling ELFs, LLM API egress from servers | Suricata 7+ |
 | `zeek/artex_intel.zeek` | Loads the intel file, notices on LLM API egress from server subnets | Zeek `local.zeek` |
+| `zeek/agentic/` | Zeek package: notices for framework user agents, implant check-ins, C2 banners, executed web shell probes, and one source rotating tools at machine speed | Zeek `local.zeek` |
+| `zeek/agentic_hunt.py` | Same detections over logs you already have, plus artex-probe files on SMB, ArtexProbe accounts, and fixed-rhythm callbacks | Any box with Python 3.8+ |
 | `zeek/beacon_hunt.py` | Scores beaconing in conn.log (TSV/JSON/.gz) and flags IOC traffic. No dependencies | Any box with Python 3.8+ |
 | `kql/01_ioc_hunt_defender.kql` | IOC hunt across network, DNS and file events. Splits **allowed** from blocked | Defender XDR Advanced Hunting |
 | `kql/02_ioc_hunt_sentinel_asim.kql` | Same IOCs across every ASIM network source (firewalls, NSG, Zeek…) | Sentinel |
-| `kql/03_behavior_hunts_defender.kql` | 9 behavior hunts: beaconing, machine-speed recon, ARTEX host markers, BLOODALCHEMY side-load, EDR-coverage inventory, Kerberoast, DCSync, LSASS, web servers pulling tools | Defender XDR |
-| `kql/04_identity_and_dc_hunts_sentinel.kql` | Raw 4769/4662, spray-then-success, SP credential abuse, AWS ARTEX markers | Sentinel |
+| `kql/03_behavior_hunts_defender.kql` | 11 behavior hunts: beaconing, machine-speed recon, ARTEX host markers, BLOODALCHEMY side-load, EDR-coverage inventory, Kerberoast, DCSync, LSASS, web servers pulling tools, PentestCode loader, numbered web shells | Defender XDR |
+| `kql/04_identity_and_dc_hunts_sentinel.kql` | Raw 4769/4662, spray-then-success, service principal abuse (including Storm-3429's Graph reconnaissance), AWS ARTEX markers | Sentinel |
+| `sigma/` | 3 Sigma rules: framework user agents, implant URIs, ArtexProbe accounts | Any SIEM with a Sigma converter |
 | `build.py` | Regenerates every feed, rule and IOC query from `iocs.csv`. Certificate fingerprints, Docker image names and user agents remain reference rows in the CSV. Types: `ipv4`, `ipv4_range` (CIDR, or a first-last range that is converted to the exact CIDR cover), `domain`, `sha256`, `user_agent` | Edit the CSV, run this |
 | `docs/PLAYBOOK.md` | Pre-hunt checklist, run order, hit severity table, false positives, first-hours response | Your team |
 
@@ -32,7 +48,13 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 
 **Firewall team (15 minutes).** Point your EDL / external feed at `edl_block_ipv4.txt` and `edl_block_domains.txt`. Block **inbound and outbound**, and log every hit. Then search the last 30 days of firewall logs for the same list with action = allow. Investigate allowed matches in context. Record denied matches and verify the indicator is still relevant.
 
-**NDR / Zeek / Security Onion.** Load `artex_intel.dat`, drop both Suricata rule files in, then run the beacon scorer over yesterday's logs:
+**NDR / Zeek / Security Onion.** Look back first, across every log type you have:
+
+```bash
+python3 zeek/agentic_hunt.py /nsm/zeek/logs/$(date -d yesterday +%F)/*.log.gz --json hits.json
+```
+
+Exit code 2 means at least one high-severity hit. Then load `artex_intel.dat`, `zeek/agentic` and the three Suricata rule files, and run the beacon scorer:
 
 ```bash
 python3 zeek/beacon_hunt.py /nsm/zeek/logs/$(date -d yesterday +%F)/conn.*.log.gz
@@ -43,6 +65,30 @@ It prints IOC traffic first (any direction), then the most regular low-fan-in ou
 **Defender XDR.** Run `01` for IOCs, then `03` B1 (beaconing) and B2 (machine-speed recon). Those two find agent activity regardless of which infrastructure it runs from.
 
 **Sentinel without MDI.** Run `02` and `04`.
+
+## MISP and STIX
+
+In MISP: **Sync Actions > Feeds > Add Feed**, provider `Secure Data Solutions`, input source *Network*, source format *MISP Feed*, URL:
+
+```
+https://raw.githubusercontent.com/SecureDataSolutions/artex-hunting-pack/main/misp/
+```
+
+Then enable it and fetch. Each source report is one event, tagged `tlp:clear`, with the ARTEX, HexStrike AI and PentAGI galaxy clusters where they apply. **`to_ids` is set only on block-grade indicators**, so an automated export from MISP will not block a VPN exit. The feed carries a confidence tag on every indicator.
+
+For STIX, load `feeds/stix21_bundle.json`. Filter on the `block-and-hunt` label before you automate anything.
+
+## How this is tested
+
+| Check | What it proves |
+|---|---|
+| Suricata replay | Every rule fires on its own test flow; near misses (a brand app called ArtexStore, the same path on a normal port, a signed JWT) stay silent |
+| Zeek replay | The notices raised match the expected list exactly, in the official Zeek container |
+| Log hunter | Positive and negative cases in TSV, JSON and gzip |
+| False-positive gate | No block-grade indicator is on a MISP warninglist for CDNs, public DNS or cloud services. Rechecked weekly |
+| Formats | PyMISP loads every event, the STIX validator passes, Microsoft's Kusto parser accepts every KQL query |
+
+**What it does not prove:** the test traffic is synthetic, built from published descriptions. Nobody has run these rules against a captured intrusion, and the KQL is checked for syntax, not run against a live tenant.
 
 ## Why behavior beats the list
 
@@ -87,12 +133,40 @@ Combined PRs #2–5, adding 81 source-attributed rows. Indicator dates describe 
 - https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/
 - https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/
 
+Added in v2.0:
+
+- Check Point Research: https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/
+- Censys: https://censys.com/blog/artex-agentic-asbestos/
+- S-RM: https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks
+- GreyNoise: https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
+- Wiz Research: https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+- Microsoft: https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+- Sophos: https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign
+- FBI IC3: https://www.ic3.gov/PSA/2026/PSA261205
+- Palo Alto Unit 42: https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
+- CrowdStrike: https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/
+- Microsoft: https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+- Stormshield CTI: https://www.stormshield.com/news/cti-exploit-agent-agentic-threat/
+- Group-IB: https://www.group-ib.com/blog/cybersuperman-ai-agent/
+- Flare: https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
+- Palo Alto Unit 42: https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt
+- Brandefense (Odin): https://brandefense.io/odin-research/reports/white-labeled-ai-offense/
+- Microsoft: https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+- Censys: https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
+- Corelight: https://corelight.com/blog/detecting-and-hunting-artex-with-corelight
+- CIRCL: https://www.circl.lu/blog/ai-agents-through-the-lens-of-a-network-telescope/
+- Elastic Security Labs: https://www.elastic.co/guide/en/security/8.19/potential-agentic-offensive-frameworks-user-agent.html
+- Detection details: [Elastic Security Labs](https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex), [Google GTIG](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks), [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/), [Andrea Palmieri, What 14 AI pentest tools give away](https://andpalmier.com/posts/agentic-frameworks-beyond-artex/)
+- Broader rule coverage across more frameworks: [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) (MIT)
+
 ## Known caveats
 
 - Microsoft's Nov 6 post lists `178.16.54.129` in its IOC table but `178.15.54.129` in its own ASIM query. Both are in the feed; one is a typo.
 - `212.11.64.250` (CyberStrikeAI) was last seen running the tool on Jan 30, 2026. Treat as historical.
 - Behavior rules are hunting-grade. Expect noise until you scope `$HOME_NET`, `$HTTP_SERVERS` and the server subnets in `artex_intel.zeek`.
-- KQL was reviewed against the published table schemas but not executed against a live tenant. If a column name differs in yours, it's a one-word fix. PRs welcome.
+- KQL is syntax-checked but not executed against a live tenant. If a column name differs in yours, it's a one-word fix. PRs welcome.
+- HTTP rules need cleartext or decrypted traffic. DNS and TLS name rules work on encrypted traffic.
+- `norma/` and the RFC 6455 sample WebSocket key are shared with legitimate software. The rules say so in their message or restrict the port.
 
 ## Need a hand?
 

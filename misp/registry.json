@@ -1,0 +1,172 @@
+{
+ "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/": {
+  "date": "2026-12-25",
+  "sha256": "919c7ed57c80b67cb5d66e728d7c9f1a860ad782928c487f560c4d4e3e30e52b",
+  "timestamp": 1798215490
+ },
+ "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/": {
+  "date": "2026-12-25",
+  "sha256": "0b356a68c430b41b90d43e7eed214edc6302a357b7c4566bf57bebc9a16f44e4",
+  "timestamp": 1798215490
+ },
+ "https://brandefense.io/odin-research/reports/white-labeled-ai-offense/": {
+  "date": "2026-12-25",
+  "sha256": "198d4d639b105b6f875f7c44981f8f2117ff58d16d2094fdb26602b1ecfdac34",
+  "timestamp": 1798215490
+ },
+ "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/": {
+  "date": "2026-12-25",
+  "sha256": "1aa28624e605dd0d103b2ccc135c6421151b33a397d81d5efadac9d041ca67a8",
+  "timestamp": 1798215490
+ },
+ "https://censys.com/blog/artex-agentic-asbestos/": {
+  "date": "2026-12-25",
+  "sha256": "50cfae9e0eb7cd87ab528c0658d9d7548d5a89aa54a88c8bee6f1a2f6c286060",
+  "timestamp": 1798215490
+ },
+ "https://corelight.com/blog/detecting-and-hunting-artex-with-corelight": {
+  "date": "2026-12-25",
+  "sha256": "934c241e1f14346a6c3bc3ac4e79ab4201854c58892dd942762a6f06d51972f4",
+  "timestamp": 1798215490
+ },
+ "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions": {
+  "date": "2026-12-25",
+  "sha256": "66f9e75d978a66e007b89470eb6e5d42d21538d67a70945f5e0dbeb2e402a95c",
+  "timestamp": 1798215490
+ },
+ "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt": {
+  "date": "2026-12-25",
+  "sha256": "0b1d7e36b714a486588533da1380d5d30bb4cbb07db63fb14ce6ddb9a63a96d8",
+  "timestamp": 1798215490
+ },
+ "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt": {
+  "date": "2026-12-25",
+  "sha256": "fd450284c7aefb6bb1db7132ed36286f3501c97805dd082fadbcbed286e4fa40",
+  "timestamp": 1798215490
+ },
+ "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/": {
+  "date": "2026-12-25",
+  "sha256": "179d30bc103b36533ef932a027487689d54a59f3eddc57f8ea32dbda21c09f4e",
+  "timestamp": 1798215490
+ },
+ "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/": {
+  "date": "2026-12-25",
+  "sha256": "7a32a403fb4b22a77e983eed7e7f08e89819635223e33d836b20262a392d648c",
+  "timestamp": 1798215490
+ },
+ "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/": {
+  "date": "2026-12-25",
+  "sha256": "8e0102af43025af8ba0a25e0a530ae5d8e377bee0fdaf1201f11f72ed5f9b4d6",
+  "timestamp": 1798215490
+ },
+ "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/": {
+  "date": "2026-12-25",
+  "sha256": "b1a91b1ea1d48e3c94b80d8dbfaab57559d925bce89341dd86368a62cb704e6c",
+  "timestamp": 1798215490
+ },
+ "https://www.bleepingcomputer.com/news/security/cyberstrikeai-tool-adopted-by-hackers-for-ai-powered-attacks/": {
+  "date": "2026-12-25",
+  "sha256": "8c74aaef3129a2f9566b1603b51111908ee21703d939a350a7483cd339c47163",
+  "timestamp": 1798215490
+ },
+ "https://www.circl.lu/blog/ai-agents-through-the-lens-of-a-network-telescope/": {
+  "date": "2026-12-25",
+  "sha256": "50fec4a8c22a173090d92be4ffd159057966d0237f7f1766479e635af34e7f22",
+  "timestamp": 1798215490
+ },
+ "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
+  "date": "2026-12-25",
+  "sha256": "ff5b5b8d2c04bda5f4781829013936f4ba85ab98dff5884867e7b5c875463ad7",
+  "timestamp": 1798215490
+ },
+ "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/": {
+  "date": "2026-12-25",
+  "sha256": "181e8533cd831a08258bfcd635eca2d2391654a0547a7ee92597fe6a3608d0ed",
+  "timestamp": 1798215490
+ },
+ "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/": {
+  "date": "2026-12-25",
+  "sha256": "f3083df6f0497389c2aa8547678556b418be48fa8d2a273a43b5e8da68fad61f",
+  "timestamp": 1798215490
+ },
+ "https://www.elastic.co/guide/en/security/8.19/potential-agentic-offensive-frameworks-user-agent.html": {
+  "date": "2026-12-25",
+  "sha256": "e1eac2698b151fc221fdfbe2daaa299ce7c93542f114c5232c72d492c83eb56d",
+  "timestamp": 1798215490
+ },
+ "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex": {
+  "date": "2026-12-25",
+  "sha256": "fd8f477f44427640577767fbbb795fb8eaae122f7089bd51fc3c593883f92ce9",
+  "timestamp": 1798215490
+ },
+ "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign": {
+  "date": "2026-12-25",
+  "sha256": "16b309a6078fd1c9c20ef1c89cb1cb8a4086f5b64d9dbebdfc4a4df1f315cff4",
+  "timestamp": 1798215490
+ },
+ "https://www.group-ib.com/blog/cybersuperman-ai-agent/": {
+  "date": "2026-12-25",
+  "sha256": "0dda1828855eb5f76976471da911c6a03436fe04a1e3eb51636ebbb7fea43bfe",
+  "timestamp": 1798215490
+ },
+ "https://www.ic3.gov/PSA/2026/PSA261205": {
+  "date": "2026-12-25",
+  "sha256": "edaa4df54d242be16fec557ba87b6632cdabbce6bba66a3e4789ac4e9f8f55f5",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": {
+  "date": "2026-12-25",
+  "sha256": "41e09ddc9ea8fd986a52add22fdc297055e96cb90b1f19f05d4ae32ccf23e49d",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/": {
+  "date": "2026-12-25",
+  "sha256": "6ff9b70906ca0e6988f79d4139a099580eaa5b451f8ff90c9d4d111590635105",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/": {
+  "date": "2026-12-25",
+  "sha256": "b0f5b11286fc8dc62fdc98a36750c20abaa8c7d319258aec1817bba97f07a07a",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
+  "date": "2026-12-25",
+  "sha256": "0aa16964cd0c0af65a2b0853302a388133e6ca860014b6de8c6cda9fc51b3a07",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
+  "date": "2026-12-25",
+  "sha256": "b6c07d41ed993f055d1e8a66e29f51312e0dda88a90e83382d706f986d396200",
+  "timestamp": 1798215490
+ },
+ "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/": {
+  "date": "2026-12-25",
+  "sha256": "5ce828e00dbd6c41350b0d49f94265625a69d0f2ce962ae0944a0b3559c45662",
+  "timestamp": 1798215490
+ },
+ "https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks": {
+  "date": "2026-12-25",
+  "sha256": "d7064498fd055777485b03b923ffacd9aa5e4183d63c0b33190147c92c7773a4",
+  "timestamp": 1798215490
+ },
+ "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/": {
+  "date": "2026-12-25",
+  "sha256": "af671c18398d0dd3e5c8909cf4ace4047d250255cc27b5c934cb1be88060302e",
+  "timestamp": 1798215490
+ },
+ "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign": {
+  "date": "2026-12-25",
+  "sha256": "2bea4d243eb66c5366d2f09d6857aff7dbece481b17183bc0b34c129cbab10af",
+  "timestamp": 1798215490
+ },
+ "https://www.stormshield.com/news/cti-exploit-agent-agentic-threat/": {
+  "date": "2026-12-25",
+  "sha256": "c5c5f7d6a10f88abcf1e968832dd55f3124a498895679065814f2f0302679a84",
+  "timestamp": 1798215490
+ },
+ "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks": {
+  "date": "2026-12-25",
+  "sha256": "8e4f49b5359423574ec06ae9a3e45dd0c184119367dcaf6521ee0e6e846660f9",
+  "timestamp": 1798215490
+ }
+}

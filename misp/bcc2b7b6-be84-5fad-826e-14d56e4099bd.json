@@ -1,0 +1,405 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Caelus Technology LLC (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "49d4065e-c7ad-54b7-b067-f180e200e0e1",
+    "value": "169.128.55.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); NetLab Global (hosting); linked to Cognito SignUp spike Oct 26-27. Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1914877d-67c1-5634-919d-c4a0608473ea",
+    "value": "154.64.252.77"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); NetLab Global (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c407faa4-2c31-5b6e-88d0-77509fec4b58",
+    "value": "154.36.136.197"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); NetLab Global (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "61adabad-0880-5f73-9453-2c8c38855e46",
+    "value": "154.36.136.23"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Vilcom Networks (ISP, Kenya). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d10f3534-ddb7-57f3-83f0-eb465f3ee9ad",
+    "value": "102.216.154.102"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Zenixcloud (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4f75891f-84ae-5ccf-9cb8-66b946a73e95",
+    "value": "82.158.88.233"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); TTNet/Turk Telekom (ISP, Turkey). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b846c29c-8037-5c22-b922-705b53193876",
+    "value": "88.229.22.232"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Zeofast Network (hosting); used Oct 20 with a compromised long-term AWS key. Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e5772eef-26b0-53d8-accc-4b2b619c3467",
+    "value": "103.54.154.40"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Zeofast Network (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "de1faab7-ca11-5b87-9319-763420117928",
+    "value": "103.54.154.32"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): Source of ARTEX activity in AWS (CloudTrail); Yecaoyun.com / LUCIDACLOUD (hosting). Datadog publishes for hunting, not blocking",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7ffd0192-2b15-5c14-9cf4-290426805f87",
+    "value": "45.145.228.25"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "2f6df273-d79e-50ab-9a62-9e5ad7ff029a",
+    "value": "artex-readonly/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "08a4d8fe-b5ab-5446-bc8e-2f174a3a1c02",
+    "value": "artex-pentest/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "21ae2a2b-d3da-5970-a340-3ef2f41ea48c",
+    "value": "artex-audit/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed; seen on SignUp calls to public Cognito pool",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "5a615019-b5f1-599d-8561-402364907d07",
+    "value": "Mozilla/5.0 ARTeX"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "a017b26f-1cb8-5084-9c75-db61f7db4757",
+    "value": "artex-spawn/1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "68ea6a68-4475-562c-a493-745529f59bf0",
+    "value": "artex-verify/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "4b580bd5-2477-58df-baaa-ad46d994787d",
+    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "e04ffcd8-c933-5999-a583-6618bc44b061",
+    "value": "Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "23f18142-f970-5d40-8c5d-0a1be0210dc8",
+    "value": "artex-i21861-canary"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AWS intrusions (Datadog): ARTEX self-describing UA seen in AWS CloudTrail; trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "76023756-c37f-5618-8e19-3f60534bea2e",
+    "value": "ARTEX-worker/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Datadog Security Labs)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "0cab7a71-f3a0-5720-8797-520991f34b6b",
+    "value": "https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Datadog Security Labs: ARTEX AWS intrusions (Datadog)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "bcc2b7b6-be84-5fad-826e-14d56e4099bd"
+ }
+}

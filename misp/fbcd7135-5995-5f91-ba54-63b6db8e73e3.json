@@ -1,0 +1,83 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX IR cases (S-RM): ARTEX web-fetch SDK user agent, observed by S-RM IR in ARTEX intrusions",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "eb8d7d7c-04d9-577a-b24a-f098338872a3",
+    "value": "norma/0.4"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX IR cases (S-RM): ARTEX default enrichment user agent; S-RM notes it was NOT observed in their cases (operators change it)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "last_seen": "2026-11-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "c9b3fe15-63f5-50c1-b16a-5d84baefc30b",
+    "value": "artex-enrich/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (S-RM)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "522f32c8-6477-5200-bed4-4161bf4b842d",
+    "value": "https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "S-RM: ARTEX IR cases (S-RM)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "fbcd7135-5995-5f91-ba54-63b6db8e73e3"
+ }
+}

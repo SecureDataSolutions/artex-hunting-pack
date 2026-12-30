@@ -1,0 +1,225 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): WISP RAT C2 node",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-02T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "22bc8d96-b3c9-5135-8605-9ee7a5ce5331",
+    "value": "199.19.95.66"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): WISP RAT C2 node",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-02T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "8838ab89-a711-57d4-9811-2f31e705d2a2",
+    "value": "199.19.95.67"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): WISP RAT C2 node",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-02T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "a17b836b-beb4-58ec-8741-e5dff598a1dd",
+    "value": "199.19.95.68"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): ARTEX server",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-04T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "5c2661a0-cef5-551c-8726-d7cb631780dd",
+    "value": "91.92.240.238"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): ARTEX server",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-04T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "4e466c5c-ad2a-5fcb-8b24-c1273de6db46",
+    "value": "85.11.168.45"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): C2 server",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-04T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "0a520780-46c4-5a3e-8610-fa5ca9ef147f",
+    "value": "85.11.167.52"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): ARTEX server. NOTE: Microsoft's IOC table says 178.16.54.129, its ASIM query says 178.15.54.129. Both are listed here; hunt both",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "dc8e9b7e-456a-5b15-99bd-b4099c4882f5",
+    "value": "178.16.54.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): Variant of the above from Microsoft's own ASIM query; likely a typo in one place",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "478344f6-7a24-5375-9823-2e95fae1ae6e",
+    "value": "178.15.54.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Storm-3358 (finance): ARTEX server",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-28T00:00:00.000000+00:00",
+    "last_seen": "2026-11-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "32d49a42-59e2-560c-b3c8-2277d1e834bf",
+    "value": "31.77.229.35"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Microsoft)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "db56e1d8-958c-58b9-9e6b-2b50a4b5d246",
+    "value": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Microsoft: Storm-3358 (finance)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "a4d823fb-ae76-516d-bd5d-06eceb7c2eab"
+ }
+}

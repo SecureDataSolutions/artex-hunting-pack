@@ -1,0 +1,824 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "e541264b-5741-54fc-a2d1-6ae563ef6aad",
+    "value": "103.122.245.194"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "28a32819-0fa8-5bb4-8921-e4aa69b18b36",
+    "value": "103.122.245.198"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "9b64609b-0f72-5bed-bc48-55826d0303df",
+    "value": "103.122.245.199"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "884c40d8-358a-533b-a724-94d496c1b30e",
+    "value": "103.122.245.204"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1815dfb8-521a-55fb-bb9a-d09dc7e34095",
+    "value": "103.122.245.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "6ee98b35-d1c5-58f3-bf5b-c78cf8211397",
+    "value": "103.122.245.215"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "5cfeb06a-86d1-5412-a698-b946b876e873",
+    "value": "103.122.245.216"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "02b607de-3bc6-58bf-a331-4f98fef16e73",
+    "value": "103.122.245.217"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "6ac643c8-803a-52c7-a835-dd787fec1326",
+    "value": "103.122.245.218"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 2 (rolling dev-* version tag, synchronized updates); AS152918 Liberally Network, TH",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "413e67da-d71f-558a-9227-9a1dbed6eb48",
+    "value": "103.122.245.219"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 3 (version slug 0.3.15-pro.*); AS36352 HostPapa, US. Source table says 5 hosts but lists 4",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "18f4f403-63eb-5623-8240-49f51f5512be",
+    "value": "192.236.172.197"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 3 (version slug 0.3.15-pro.*); AS36352 HostPapa, US. Source table says 5 hosts but lists 4",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "e9d3abdc-7f56-59d0-ade8-9f19466c264f",
+    "value": "198.44.123.66"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 3 (version slug 0.3.15-pro.*); AS36352 HostPapa, US. Source table says 5 hosts but lists 4",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "e752a375-ef7b-514f-b21e-5f849cd5ec8d",
+    "value": "204.44.66.81"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 3 (version slug 0.3.15-pro.*); AS36352 HostPapa, US. Source table says 5 hosts but lists 4",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "57011f31-afa3-503f-8fb2-c19dec97d81a",
+    "value": "104.168.112.237"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 1 (version tag sco-fix2); AS54600 PEG TECH, US. Same cluster also spans 38.11.173.1-125 and 38.11.221.1-125 (ipv4_range rows)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "e8d6204b-71c8-529d-a14c-505d2cb9bbcd",
+    "value": "198.200.59.85"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 1 (version tag sco-fix2); AS54600 PEG TECH, US. Same cluster also spans 38.11.173.1-125 and 38.11.221.1-125 (ipv4_range rows)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "253a29f5-f562-52bb-8381-f87d32c0f4ce",
+    "value": "198.200.59.86"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 1 (version tag sco-fix2); AS54600 PEG TECH, US. Same cluster also spans 38.11.173.1-125 and 38.11.221.1-125 (ipv4_range rows)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "5a48bdb1-9d36-5f16-8374-6b7b94f1990c",
+    "value": "198.200.59.87"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 1 (version tag sco-fix2); AS54600 PEG TECH, US. Same cluster also spans 38.11.173.1-125 and 38.11.221.1-125 (ipv4_range rows)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "642fa459-2934-5e64-8d18-7f8e7e6b81ee",
+    "value": "198.200.59.88"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C, Check Point cluster 1 (version tag sco-fix2); AS54600 PEG TECH, US. Same cluster also spans 38.11.173.1-125 and 38.11.221.1-125 (ipv4_range rows)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "6fb99f8e-4174-5d6c-94a8-e364bbca9dc9",
+    "value": "198.200.59.89"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "04d27fcc-3625-5fe6-831f-e6992866bf80",
+    "value": "38.11.173.1/32"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "3ddced8b-672e-5458-8731-579368f5644a",
+    "value": "38.11.173.2/31"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "0d792d16-403a-5062-bdbc-463baa9f1aa4",
+    "value": "38.11.173.4/30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "2d5a66de-a1cf-5fb2-8955-f022101357c2",
+    "value": "38.11.173.8/29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "d37a8e89-56f0-5e7e-b8db-4ff0feede06d",
+    "value": "38.11.173.16/28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "146d3df8-eca9-5874-8726-901e818518e8",
+    "value": "38.11.173.32/27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "2cba930f-4534-5ead-a414-f32e16cd0627",
+    "value": "38.11.173.64/27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "48d0ec59-474f-5275-a767-55e8cc443564",
+    "value": "38.11.173.96/28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "a5989b97-8c4f-5159-8c99-4866e16d1850",
+    "value": "38.11.173.112/29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "b3978fbf-04dc-5fd6-b1f4-e8b75704f12f",
+    "value": "38.11.173.120/30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "cecfa352-4d24-503d-8974-5f3f2c2f397e",
+    "value": "38.11.173.124/31"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1290b535-02de-5efb-8552-7bec1af2a224",
+    "value": "38.11.221.1/32"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "9e10e365-dc55-555d-8185-43e8167b97f5",
+    "value": "38.11.221.2/31"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "5d0018dc-71db-50ad-9817-74bd6e3b9829",
+    "value": "38.11.221.4/30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "54bb6da6-3857-5b3f-ad21-bb0d8e26a00c",
+    "value": "38.11.221.8/29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "98897535-1fdb-52f4-8f58-063cb7a382da",
+    "value": "38.11.221.16/28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "a87b22e6-4952-539d-a256-1c57256258b1",
+    "value": "38.11.221.32/27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "0aac8372-8970-5c67-956e-a6307274174d",
+    "value": "38.11.221.64/27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "931e5b32-1d05-527d-8e63-bec7c60c5c38",
+    "value": "38.11.221.96/28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "8a14592e-cb2f-59e2-b6f9-881cd4902b7b",
+    "value": "38.11.221.112/29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "4eaa5131-b66b-50ab-99fa-36b70b086eb3",
+    "value": "38.11.221.120/30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX cybercrime (Check Point): ARTEX C&C range, Check Point cluster 1 (version tag sco-fix2; source table lists 38.11.173.1-125, 38.11.221.1-125 and 198.200.59.85-89 as 255 hosts); AS54600 PEG TECH, US",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1bf151a6-be8a-5c9f-811f-c82610c9d4aa",
+    "value": "38.11.221.124/31"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Check Point Research)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "13c3c232-bbe7-55ab-b316-d9789918a36f",
+    "value": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Check Point Research: ARTEX cybercrime (Check Point)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "7baa338f-2638-5a19-843a-17121e9c37d5"
+ }
+}

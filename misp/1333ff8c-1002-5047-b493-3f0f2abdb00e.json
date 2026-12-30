@@ -1,0 +1,523 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zzd32.dll, x86 browser-key recovery DLL",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "59a826da-4106-5a9d-ad0b-98dff4f47224",
+    "value": "b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zzd64.dll, x64 browser-key recovery DLL",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "1b3a6225-9830-564e-b3e9-5c9ec3a9c39b",
+    "value": "0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911_beacon.vbs, local collector and existing-PS1 launcher",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "47953713-d7bc-5cd7-9401-72e624ce237a",
+    "value": "07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v9.vbs, v9 recon and file uploader",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "84ca3485-f137-53e0-890f-2517d96461d3",
+    "value": "030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v8.vbs, v8 text collector and uploader",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "8b7e1019-d7d3-5759-a5dc-7fa747c677b0",
+    "value": "b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v10.vbs, v10 credential-file collector and uploader",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "547b6277-bc5e-5087-8347-ba21657c1b2b",
+    "value": "2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v11.vbs, v11 credential and diagnostic-config collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "c776993b-2bb1-55c9-b781-2a0fb5087099",
+    "value": "fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v13.vbs, v13 browser and DPAPI-file collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "d8973d22-1754-54b3-b398-e3d5b56ce119",
+    "value": "7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v12.vbs, v12 developer/cloud and remote-access collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "d1e265bd-5a85-539d-92e2-460845a12d09",
+    "value": "9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v14.vbs, v14 VPN and network-config collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "742a59d9-a757-5eff-ab46-1e906370e048",
+    "value": "c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911.ps1, local PowerShell DPAPI collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "69a419c6-b74a-54b4-82e8-e65a840c2eea",
+    "value": "9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911.exe, Startup launcher for sibling zz9911.ps1",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "0010ae8d-6df7-5282-8ab4-c111e160a5e2",
+    "value": "65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911.lnk, Startup shortcut targeting zz9911.exe",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "1c7e388a-d5a8-5ccb-8180-4f60cbd1243c",
+    "value": "228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911v9.vbs, earlier v9 variant",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "64717dc7-e0ea-50e9-a616-2528ebf72668",
+    "value": "ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911gpo.vbs, GPO-path hive and credential-store collector",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "b55798a7-9ff8-597d-987d-ac27e29937f2",
+    "value": "682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911.ps1, earlier PowerShell payload variant",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "f877226a-2e05-5299-bbd2-a420c28a9efb",
+    "value": "32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911gpo.vbs, copy in Group Policy Startup scripts dir",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "ba96674c-36ed-51a3-9efe-ee51a0742ab3",
+    "value": "847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911_beacon.vbs, downloader requesting /zz9911b/g.php",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "36808bdc-c71f-56c2-a0b3-54e3dae3f169",
+    "value": "83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: zz9911_beacon.vbs, earlier variant",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "76911d9b-41d8-5df1-8afe-784043097d2d",
+    "value": "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: collector for text/file uploads and download-error reports. URL-level only: deutz-diagnose.de also hosts the legitimate SerDia update service, so never block the domain. Not consumed by build.py; search proxy/URL logs.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "a00fed69-6e40-5bc9-90f5-8d64f4009165",
+    "value": "deutz-diagnose.de/zz9911b/c.php"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: host-identity and downloader-status reporting. URL-level only: deutz-diagnose.de also hosts the legitimate SerDia update service, so never block the domain. Not consumed by build.py; search proxy/URL logs.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "3c7bd568-c020-5829-a25d-7103e160058d",
+    "value": "deutz-diagnose.de/zz9911b/b.php"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: PowerShell download (early variant). URL-level only: deutz-diagnose.de also hosts the legitimate SerDia update service, so never block the domain. Not consumed by build.py; search proxy/URL logs.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "4c910779-dfb2-5efe-8893-3307eb79d471",
+    "value": "deutz-diagnose.de/zz9911b/p.ps1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: PowerShell download (later variant). URL-level only: deutz-diagnose.de also hosts the legitimate SerDia update service, so never block the domain. Not consumed by build.py; search proxy/URL logs.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "1da0439d-9b5b-59ef-857e-034aca586517",
+    "value": "deutz-diagnose.de/zz9911b/g.php"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] DEUTZ SerDia updater supply chain (possible ARTEX, low confidence): Microsoft 2026-12-14: historical serving IP for deutz-diagnose.de. Microsoft: hosting context, not a standalone malicious indicator. Expect legitimate SerDia update traffic.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "527eb2b3-b8f5-5855-bb10-48003f81b6b9",
+    "value": "85.209.49.57"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Microsoft)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "19cf5356-f3ce-5d2a-b5c9-f789dd9744f0",
+    "value": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Microsoft: DEUTZ SerDia updater supply chain (possible ARTEX, low confidence)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "1333ff8c-1002-5047-b493-3f0f2abdb00e"
+ }
+}

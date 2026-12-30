@@ -1,0 +1,149 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Agentic web-shell intrusions (Unit 42): Unit 42: C2 and payload staging; in PowerShell download cradles and cURL probes; hosted a CyberStrikeAI instance. Unit 42 says ReliaQuest also saw it as a staging/recon node. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "201dcc30-6c16-5e88-9b5a-aeeeec3ac86c",
+    "value": "204.194.54.240"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Agentic web-shell intrusions (Unit 42): Unit 42: reverse shell C2. Campaign not specified. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "8e3109eb-660f-591e-9222-d9e21750da08",
+    "value": "206.123.152.217"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic web-shell intrusions (Unit 42): Unit 42: 'Reverse shell target' (direction/role ambiguous, so not blocking). Campaign not specified. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "33cb0ad5-f778-5373-9262-0bd9964df35b",
+    "value": "150.242.254.199"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic web-shell intrusions (Unit 42): Unit 42: GSocket and SSH tunnel relay. May be relay infrastructure shared with non-malicious users; hunt, do not block. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "6f202f76-ffac-58e4-81d1-8f630ec913f1",
+    "value": "38.253.224.12"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic web-shell intrusions (Unit 42): Unit 42: C2 beacon. Full URL on a shared service: do not block webhook.site. Not consumed by build.py; search proxy/URL logs. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "db604816-f914-5c2a-b30d-9dac9dc1cb39",
+    "value": "webhook.site/72f421ea-5576-4a4a-8c55-a2a79c19c8b8"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Agentic web-shell intrusions (Unit 42): Unit 42: web shell download. Full URL on a shared service: do not block pastebin.com. Not consumed by build.py; search proxy/URL logs. Published 2026-11-24 (missed by earlier runs); activity dates not stated",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "c8b5dd15-bcfc-557d-be83-a4ce8d06ce49",
+    "value": "pastebin.com/raw/swqSMxYs"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Palo Alto Unit 42)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "bef46d48-def9-579d-ac1d-5414048ad4d6",
+    "value": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Palo Alto Unit 42: Agentic web-shell intrusions (Unit 42)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "5d0f392e-d0af-5d91-990b-3e265e3e3f95"
+ }
+}
