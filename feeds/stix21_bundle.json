@@ -17321,7 +17321,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "operator_infra: 157.230.117.70",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17351,7 +17351,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "operator_infra: 89.124.117.240",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17381,7 +17381,7 @@
     "hunt-only",
     "cyberstrikeai-server"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "cyberstrikeai_server: 154.19.231.239",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17411,7 +17411,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: 0080f663692d8712d61096c88b781eb34c26fafcc6f6f5ddc3760e0f0e92da50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17441,7 +17441,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: 101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17471,7 +17471,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: d90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17501,7 +17501,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:56:19.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"

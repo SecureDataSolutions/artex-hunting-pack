@@ -15,7 +15,7 @@
     "distribution": "5",
     "first_seen": "2026-10-12T00:00:00.000000+00:00",
     "last_seen": "2026-10-25T00:00:00.000000+00:00",
-    "timestamp": "1798610179",
+    "timestamp": "1798610157",
     "to_ids": false,
     "type": "ip-dst",
     "uuid": "50aa8c72-8f14-5a9e-a6e7-e09e6cbf08c4",
@@ -27,7 +27,7 @@
     "deleted": false,
     "disable_correlation": true,
     "distribution": "5",
-    "timestamp": "1798610179",
+    "timestamp": "1798610157",
     "to_ids": false,
     "type": "link",
     "uuid": "6af811f4-ed88-5275-b795-9ad853d1cc63",
@@ -52,10 +52,10 @@
   "date": "2026-12-30",
   "distribution": "3",
   "info": "Group-IB: CaravanCrawler vs Uzbekistan (Group-IB)",
-  "publish_timestamp": "1798610179",
+  "publish_timestamp": "1798610157",
   "published": true,
   "threat_level_id": "2",
-  "timestamp": "1798610179",
+  "timestamp": "1798610157",
   "uuid": "2beaa5ef-4001-5f3f-b70e-4ae09d2970a9"
  }
 }

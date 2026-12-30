@@ -15,7 +15,7 @@
     "distribution": "5",
     "first_seen": "2026-12-20T00:00:00.000000+00:00",
     "last_seen": "2026-12-26T00:00:00.000000+00:00",
-    "timestamp": "1798610179",
+    "timestamp": "1798610157",
     "to_ids": false,
     "type": "ip-dst",
     "uuid": "4027f418-a519-5447-b1f1-bf344cb5e246",
@@ -27,7 +27,7 @@
     "deleted": false,
     "disable_correlation": true,
     "distribution": "5",
-    "timestamp": "1798610179",
+    "timestamp": "1798610157",
     "to_ids": false,
     "type": "link",
     "uuid": "aaf21bb0-4f88-52d6-b61a-d3463c1c7849",
@@ -52,10 +52,10 @@
   "date": "2026-12-30",
   "distribution": "3",
   "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
-  "publish_timestamp": "1798610179",
+  "publish_timestamp": "1798610157",
   "published": true,
   "threat_level_id": "2",
-  "timestamp": "1798610179",
+  "timestamp": "1798610157",
   "uuid": "d5fc13d8-8483-5702-beee-6d36e29576e0"
  }
 }
