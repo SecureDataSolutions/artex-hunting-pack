@@ -17126,6 +17126,186 @@
    "confidence": 85,
    "created": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX swarm vs microfinance and iGaming (Etugen): ARTEX console (8787/tcp) and open directory (8099/tcp); AS218731. Etugen confirmed the services by direct scan",
+   "external_references": [
+    {
+     "source_name": "Etugen",
+     "url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+    }
+   ],
+   "id": "indicator--50cb6129-2c78-58cc-9261-72be9b77a453",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "artex-server"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "artex_server: 31.77.170.54",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '31.77.170.54']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX swarm vs microfinance and iGaming (Etugen): Earlier static VPS egress IP of the same operator, named in the agent logs; replaced by rotating mobile proxies, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Etugen",
+     "url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+    }
+   ],
+   "id": "indicator--f8c77cc6-4b39-5bf3-9194-32d0619b0dbc",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "proxy"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "proxy: 45.145.12.217",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '45.145.12.217']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX swarm vs microfinance and iGaming (Etugen): Uncensored LLM inference API set as the ARTEX model endpoint. Etugen does not call the service itself malicious; hunt for server-side egress, do not block on this alone",
+   "external_references": [
+    {
+     "source_name": "Etugen",
+     "url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+    }
+   ],
+   "id": "indicator--5ea63229-d9ef-5393-acd6-11fcbd59dae0",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "llm-api-gateway"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "llm_api_gateway: api.experientiallabs.ai",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'api.experientiallabs.ai']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX swarm vs microfinance and iGaming (Etugen): Out-of-band callback host in ARTEX worker probes. Exact FQDN only: oast.pro is a shared public interactsh service",
+   "external_references": [
+    {
+     "source_name": "Etugen",
+     "url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+    }
+   ],
+   "id": "indicator--63098517-c7fc-5084-bc83-81691c1b0628",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "oob-callback"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "oob_callback: dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX swarm vs microfinance and iGaming (Etugen): Out-of-band callback host in ARTEX worker probes. Exact FQDN only: dnslog.cn is a shared public DNS logging service",
+   "external_references": [
+    {
+     "source_name": "Etugen",
+     "url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+    }
+   ],
+   "id": "indicator--57497cea-3331-538a-b80f-6b3c660463d7",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "oob-callback"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "oob_callback: b19b4c30946b.dnslog.cn",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'b19b4c30946b.dnslog.cn']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Cinnabar Starling vs US policy organizations (Acronis): Exposed staging server running CyberStrikeAI and Xalgorix. Last task activity 2026-10-26, so recheck ownership before a long-lived block",
+   "external_references": [
+    {
+     "source_name": "Acronis TRU",
+     "url": "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/"
+    }
+   ],
+   "id": "indicator--2d35e4a8-0821-53e9-837c-6cadcf0101af",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "cyberstrikeai-server"
+   ],
+   "modified": "2026-12-30T05:47:06.000Z",
+   "name": "cyberstrikeai_server: 82.29.53.133",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '82.29.53.133']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-07-22T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
    "description": "CaravanCrawler vs Uzbekistan (Group-IB): PentestCode operator server: scanning, exploitation and open directory (8888/tcp). DigitalOcean VPS last reported online 2026-10-25, so may be reassigned: hunt, do not block",
    "external_references": [
     {
@@ -17141,7 +17321,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "operator_infra: 157.230.117.70",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17171,7 +17351,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "operator_infra: 89.124.117.240",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17201,7 +17381,7 @@
     "hunt-only",
     "cyberstrikeai-server"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "cyberstrikeai_server: 154.19.231.239",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17231,7 +17411,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: 0080f663692d8712d61096c88b781eb34c26fafcc6f6f5ddc3760e0f0e92da50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17261,7 +17441,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: 101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17291,7 +17471,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: d90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17321,7 +17501,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T05:47:12.000Z",
+   "modified": "2026-12-30T05:55:57.000Z",
    "name": "malware: eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
