@@ -46,7 +46,7 @@ def check(name, logs, code, needle=None, **k):
 rows = list(csv.DictReader(open(ROOT / "iocs.csv", newline="")))
 block = next(r["indicator"] for r in rows if r["type"] == "ipv4" and r["action"] == "block_and_hunt")
 hunt = next(r["indicator"] for r in rows if r["type"] == "ipv4" and r["action"] == "hunt_only")
-sha = next(r["indicator"] for r in rows if r["type"] == "sha256")
+sha = next(r["indicator"] for r in rows if r["type"] == "sha256" and r["action"] == "block_and_hunt")
 web = dict(src=EXT, dst=HOST, port=80)
 random.seed(7)
 

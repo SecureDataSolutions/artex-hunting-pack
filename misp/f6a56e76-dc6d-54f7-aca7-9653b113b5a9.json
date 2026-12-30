@@ -1,0 +1,239 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX host (.artex-key-*.pem); files name 69 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-12T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "674b8599-576b-5e63-97cf-49236254dae6",
+    "value": "56.10.176.1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX host on 8888 (artex_full.sql.gz); files name 55 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-15T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "2918cd8c-bc10-535f-80d4-86ee75f05c9a",
+    "value": "185.202.103.237"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX-main/ directory; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-09T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "4dd10277-b2cb-5462-ae3c-b589322a317f",
+    "value": "38.49.210.117"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): T3MP3ST and AIRecon directories; files name 8 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-08-05T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5f8e0015-bbfd-510e-a3d7-a45b023f5cee",
+    "value": "101.32.241.13"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI and DeepAudit directories; files name 7 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-08-05T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7d03190f-67cf-5abe-95a5-a5d92371db7b",
+    "value": "112.213.124.163"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 1 organization. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-08-06T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "1e45ebec-55ef-50c5-8442-f5ca5d343f61",
+    "value": "111.90.158.78"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 2 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-04-10T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "eaef2724-cfe9-53f8-8271-451a9ad4fac2",
+    "value": "81.90.25.70"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 1 organization. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-05-10T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "fb42fe4e-8d26-5217-8d86-ad9810f73e6f",
+    "value": "155.138.136.5"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): Decepticon directory; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-09-16T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "28d59b07-2400-5239-986a-449d082459f4",
+    "value": "64.7.199.201"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Exposed offensive AI servers, SE Asia payments recon (Silent Push): CyberStrikeAI and pentest-ai directories; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-07-19T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "65c918be-d049-5850-a1c0-3b4b9ac8abd8",
+    "value": "23.95.190.126"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Silent Push)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "7f0cbfb0-afac-57f9-b722-2405b970fa64",
+    "value": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Silent Push: Exposed offensive AI servers, SE Asia payments recon (Silent Push)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "f6a56e76-dc6d-54f7-aca7-9653b113b5a9"
+ }
+}

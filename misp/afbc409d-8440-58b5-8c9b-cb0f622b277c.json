@@ -1,0 +1,81 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs US government networks (SOCRadar): ARTEX Shodan recon skill user agent; name suggests operator-side egress to the search API (inference); trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "ba6c26ab-5dc5-53be-9ed7-51cce5efcad5",
+    "value": "artex-shodan-skill/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs US government networks (SOCRadar): ARTEX FOFA recon skill user agent; name suggests operator-side egress to the search API (inference); trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "14438eec-cfb0-597e-9318-9aba7d8d72da",
+    "value": "artex-fofa-skill/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (SOCRadar)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "e17369fb-be95-51f2-a97d-22eb7c5f484f",
+    "value": "https://socradar.io/research/artex-agents-us-government-networks/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "SOCRadar: ARTEX vs US government networks (SOCRadar)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "afbc409d-8440-58b5-8c9b-cb0f622b277c"
+ }
+}

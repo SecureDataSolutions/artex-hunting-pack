@@ -701,7 +701,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 199.19.95.66",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -731,7 +731,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 199.19.95.67",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -761,7 +761,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 199.19.95.68",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -791,7 +791,7 @@
     "block-and-hunt",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 91.92.240.238",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -821,7 +821,7 @@
     "block-and-hunt",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 85.11.168.45",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -851,7 +851,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 85.11.167.52",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -881,7 +881,7 @@
     "block-and-hunt",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 178.16.54.129",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -905,13 +905,13 @@
    ],
    "id": "indicator--0e08257f-cf51-5055-a41e-74a20b70a057",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 178.15.54.129",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -941,7 +941,7 @@
     "block-and-hunt",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 31.77.229.35",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -971,7 +971,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: nginxmysql.com",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1001,7 +1001,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 45.153.126.223",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1031,7 +1031,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: sqlserver-sqlite.com",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1061,7 +1061,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 89.46.234.50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1091,7 +1091,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: www.ddduuuppp.com",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1121,7 +1121,7 @@
     "block-and-hunt",
     "c2"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "c2: 192.121.47.20",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1145,13 +1145,13 @@
    ],
    "id": "indicator--a881b176-c6ba-5fef-9bbd-6efbde0a42f7",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "loader-host"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "loader_host: 49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1181,7 +1181,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "malware: 3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1211,7 +1211,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "malware: 364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7181,7 +7181,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 192.236.187.90",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7211,7 +7211,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 104.223.50.72",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7241,7 +7241,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 107.172.5.167",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7271,7 +7271,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 107.173.104.66",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7301,7 +7301,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.102.111",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7331,7 +7331,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.103.64",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7361,7 +7361,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.109.218",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7391,7 +7391,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 38.60.171.222",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7421,7 +7421,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.80.80",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7451,7 +7451,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.159",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7481,7 +7481,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.160",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7511,7 +7511,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.161",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7541,7 +7541,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.163",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7571,7 +7571,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.164",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7601,7 +7601,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.178",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7631,7 +7631,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 172.86.82.179",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7661,7 +7661,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 118.107.19.99",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7691,7 +7691,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 137.220.202.200",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7721,7 +7721,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 134.122.173.40",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7751,7 +7751,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 134.122.163.240",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7781,7 +7781,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 143.92.37.131",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7811,7 +7811,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 68.166.169.20",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7841,7 +7841,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 134.222.209.136",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7871,7 +7871,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 129.80.215.35",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7901,7 +7901,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 129.121.162.36",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7931,7 +7931,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 43.172.40.251",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7961,7 +7961,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 129.226.56.74",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -7991,7 +7991,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 142.86.89.21",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8021,7 +8021,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 168.143.104.44",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8051,7 +8051,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 103.27.80.145",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8081,7 +8081,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 216.203.20.186",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8111,7 +8111,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 66.179.31.32",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8141,7 +8141,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 8.208.101.210",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8171,7 +8171,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 8.222.148.117",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8201,7 +8201,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 47.79.40.236",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8231,7 +8231,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 47.84.82.39",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8261,7 +8261,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 47.79.89.122",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8291,7 +8291,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 58.243.42.153",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8321,7 +8321,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 123.116.51.114",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8351,7 +8351,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 5.181.181.168",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8381,7 +8381,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 37.77.150.119",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8411,7 +8411,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 45.76.225.196",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8441,7 +8441,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 72.57.131.24",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8471,7 +8471,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 149.255.35.138",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8501,7 +8501,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 154.86.0.28",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8531,7 +8531,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 162.251.248.190",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8561,7 +8561,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 166.0.23.89",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8591,7 +8591,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 180.178.51.150",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8621,7 +8621,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 187.77.250.192",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8651,7 +8651,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 194.59.30.231",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8681,7 +8681,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 45.199.130.250",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8711,7 +8711,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 111.223.247.165",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8741,7 +8741,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 45.38.20.153",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8771,7 +8771,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 85.193.69.250",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8801,7 +8801,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 82.29.53.185",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8825,13 +8825,13 @@
    ],
    "id": "indicator--74f689e2-d938-5cd9-a6cc-cd788f174009",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 68.68.250.114",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8855,13 +8855,13 @@
    ],
    "id": "indicator--81db7284-cdf3-5109-ae15-aeb6e0f445b1",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 192.238.246.157",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8885,13 +8885,13 @@
    ],
    "id": "indicator--e7a1181a-7f64-5887-9225-ddd24756460a",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 104.207.150.173",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8921,7 +8921,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 2.26.225.135",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8951,7 +8951,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 109.238.87.4",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -8981,7 +8981,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 111.223.247.202",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9011,7 +9011,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.108.151",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9041,7 +9041,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 161.77.116.139",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9071,7 +9071,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 185.87.121.140",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9101,7 +9101,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 45.199.130.245",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9131,7 +9131,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 2.26.226.17",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9161,7 +9161,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 2.26.225.235",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9191,7 +9191,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 134.122.173.60",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9221,7 +9221,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.103.197",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9251,7 +9251,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 76.13.169.197",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9281,7 +9281,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 82.29.131.60",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9311,7 +9311,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "attack_source: 130.94.35.151",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -9341,7 +9341,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "tool_ua: pentest-recon",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13595,13 +13595,13 @@
    ],
    "id": "indicator--5b8c6089-4a72-5626-bdb1-504fe11ce77a",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 185.87.255.214",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13625,13 +13625,13 @@
    ],
    "id": "indicator--b35d446c-4b6b-5df8-8c01-5de0521e1895",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 84.200.24.178",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -13661,7 +13661,7 @@
     "block-and-hunt",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: shiplyx.net",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14465,13 +14465,13 @@
    ],
    "id": "indicator--b3f8cdd8-585a-5090-9f52-b74db07dfc6e",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 112.213.123.38",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14495,13 +14495,13 @@
    ],
    "id": "indicator--1f66e03c-8fd7-5254-9688-ffd1c352cb3c",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 45.156.87.185",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14525,13 +14525,13 @@
    ],
    "id": "indicator--12b9eb4e-0637-5459-9e12-0641ece6a62e",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 8.135.3.123",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14555,13 +14555,13 @@
    ],
    "id": "indicator--19c6e196-688d-5a36-bb20-0631a6d13ab0",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 8.135.30.162",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14585,13 +14585,13 @@
    ],
    "id": "indicator--bb85bb39-a325-5682-9e67-dbcc1cafeb5c",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 45.144.137.148",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14615,13 +14615,13 @@
    ],
    "id": "indicator--3785f99b-2aca-5611-92cf-4cf970f4e327",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: 144.172.68.197",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14645,13 +14645,13 @@
    ],
    "id": "indicator--8534e291-c5b4-52e3-b22f-31608dd48a86",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 144.172.118.88",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14675,13 +14675,13 @@
    ],
    "id": "indicator--298d9e7c-05cc-51c6-b434-2ab299604e7e",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 205.186.67.47",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14705,13 +14705,13 @@
    ],
    "id": "indicator--2c396dbf-86de-5ea9-967c-9f90dfad35e4",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 38.127.244.14",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14735,13 +14735,13 @@
    ],
    "id": "indicator--a430310e-9d79-520c-a2fa-4e0c2aba83e7",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 82.208.23.183",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14765,13 +14765,13 @@
    ],
    "id": "indicator--7d870a11-011e-5651-a349-db017e515876",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 134.122.200.96",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14795,13 +14795,13 @@
    ],
    "id": "indicator--d81e08da-1db7-5a9f-b883-d920a8dd4ea2",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 38.76.218.100",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14825,13 +14825,13 @@
    ],
    "id": "indicator--d96e77bb-8e56-5234-85a5-84b73a1611c0",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: 47.120.40.104",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14855,13 +14855,13 @@
    ],
    "id": "indicator--6c65b4e6-9342-5d57-8539-7b2fbeb8e85d",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "artex-server"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "artex_server: artex.dwwork.live",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -14891,7 +14891,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "operator_infra: vps.notelab.cc",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16235,13 +16235,13 @@
    ],
    "id": "indicator--a32feb5d-7375-56f8-adc9-1b224ca7b630",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "loader-host"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "loader_host: 213.111.150.145",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16301,7 +16301,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "tool_ua: ReconProbe/1.0",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16331,7 +16331,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "tool_ua: artex-selfupdate",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16361,7 +16361,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-25T16:18:10.000Z",
+   "modified": "2026-12-30T02:31:45.000Z",
    "name": "tool_ua: Mozilla/5.0 (Compatible Exploit)",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16406,6 +16406,726 @@
    "confidence": 85,
    "created": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): AI assistant probe node; open dir on 18080 with recovered HTTP logs. Ports 20080/20081 also referenced",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--d29efdb5-ea65-5f5d-acde-699b9a166a80",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 130.94.114.30",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '130.94.114.30']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Intelligence aggregation node; AI-platform scanning, open dir on 9999",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--63b8a661-8fbc-52aa-8699-b0c79d764246",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 64.94.85.174",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '64.94.85.174']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Hermes AI agent and recon pipeline host; open dir on 8080",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--17b54117-ad2c-518c-9b18-189fcec441a2",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 203.25.119.71",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '203.25.119.71']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): ARTEX framework and CVE operations host; open dir on 18788",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--cfff8466-2817-5dc2-b431-1a614e993e23",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "artex-server"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "artex_server: 96.44.157.145",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '96.44.157.145']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Second operator host; source of ARTEX code copied by SCP to 96.44.157.145",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--b39a25ea-9eca-5d7b-9f1e-b5cf714b306f",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 198.44.51.39",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '198.44.51.39']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Operator access IP allow-listed on the ARTEX and cve-ops panels; exit type not stated so do not block",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--d579fc86-a57f-54a5-8510-1a52363393ff",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 185.220.236.52",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '185.220.236.52']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Operator client address in SSH/curl activity in ARTEX host bash history; exit type not stated",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--ff8cae4c-2e13-54fb-b0cd-3fe3705eb05b",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 198.44.58.7",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '198.44.58.7']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): Operator browser self-check to OOB server (Accept-Language zh-CN); exit type not stated",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--ec03f793-88ee-5099-b42e-1df252a76600",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: 128.14.226.191",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '128.14.226.191']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): US residential proxy (port 9999) used by enumeration and LiteLLM probe scripts; do not block",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--8f28b2b9-87f3-5a3a-88c2-149f3eaaeb51",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "proxy"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "proxy: 82.26.171.177",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '82.26.171.177']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Aerospace/defense supplier targeting (Hunt.io): scp destination in operator shell history on a SHARED hosting account; staging use unconfirmed by Hunt.io",
+   "external_references": [
+    {
+     "source_name": "Hunt.io",
+     "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    }
+   ],
+   "id": "indicator--7d6e759e-da22-5387-a6ce-2802ceb2e0bb",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:39:43.000Z",
+   "name": "operator_infra: previous-scene.metalseed.io",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'previous-scene.metalseed.io']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX host (.artex-key-*.pem); files name 69 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--6d1c1dd1-8378-5e39-84b3-d3c5ec4db2f4",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "artex-server"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "artex_server: 56.10.176.1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '56.10.176.1']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX host on 8888 (artex_full.sql.gz); files name 55 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--3f25dac7-83bd-55fc-b5ca-5f12721d6dca",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "artex-server"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "artex_server: 185.202.103.237",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '185.202.103.237']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): ARTEX-main/ directory; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--f4e26201-5069-55c4-8d50-5edead2adb3f",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "artex-server"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "artex_server: 38.49.210.117",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '38.49.210.117']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): T3MP3ST and AIRecon directories; files name 8 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--687f476a-37ff-57d7-8346-e1e59c9c1dc2",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 101.32.241.13",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '101.32.241.13']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI and DeepAudit directories; files name 7 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--e495b592-fbb5-5459-8b10-88dca4a74fb9",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 112.213.124.163",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '112.213.124.163']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 1 organization. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--ca17c18d-6e3a-55e1-8015-b4b3d543ad80",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 111.90.158.78",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '111.90.158.78']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 2 organizations. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--7d6c7ad3-8d7e-5e94-aaa6-c080872f1dab",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 81.90.25.70",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '81.90.25.70']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): HexStrike AI directory; files name 1 organization. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--2db6f178-15cb-5018-bd69-9e957846baf9",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 155.138.136.5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '155.138.136.5']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): Decepticon directory; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--73970408-9315-551d-b218-d37a5eedb3c4",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "operator_infra: 64.7.199.201",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '64.7.199.201']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Exposed offensive AI servers, SE Asia payments recon (Silent Push): CyberStrikeAI and pentest-ai directories; no organizations named. Open-directory scan observation; Silent Push does not establish compromise and authorized testing is possible",
+   "external_references": [
+    {
+     "source_name": "Silent Push",
+     "url": "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/"
+    }
+   ],
+   "id": "indicator--ba4e597f-410f-50f1-9ed7-2a150208057f",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "cyberstrikeai-server"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "cyberstrikeai_server: 23.95.190.126",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '23.95.190.126']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "AI-agent NemesIIS intrusions in Japan (JPCERT/CC): Listed in JPCERT/CC Appendix A without a stated role; case involved AI agents (Strix on DeepSeek) exploiting CVE-2026-142748",
+   "external_references": [
+    {
+     "source_name": "JPCERT/CC",
+     "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html"
+    }
+   ],
+   "id": "indicator--5dcd7709-5135-5ea1-bd85-d004c6fe9884",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "observed_infra: 95.214.181.14",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '95.214.181.14']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "AI-agent NemesIIS intrusions in Japan (JPCERT/CC): Listed in JPCERT/CC Appendix A without a stated role; case involved AI agents (Strix on DeepSeek) exploiting CVE-2026-142748",
+   "external_references": [
+    {
+     "source_name": "JPCERT/CC",
+     "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html"
+    }
+   ],
+   "id": "indicator--937e775c-b317-5928-8ebd-3661cd686571",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "observed_infra: 103.213.248.178",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '103.213.248.178']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs US government networks (SOCRadar): ARTEX Shodan recon skill user agent; name suggests operator-side egress to the search API (inference); trivially changed",
+   "external_references": [
+    {
+     "source_name": "SOCRadar",
+     "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+    }
+   ],
+   "id": "indicator--e9e0506b-a3e0-5c87-841a-8e557fbbecb2",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "tool_ua: artex-shodan-skill/1.0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'artex-shodan-skill/1.0']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs US government networks (SOCRadar): ARTEX FOFA recon skill user agent; name suggests operator-side egress to the search API (inference); trivially changed",
+   "external_references": [
+    {
+     "source_name": "SOCRadar",
+     "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+    }
+   ],
+   "id": "indicator--9f8c40e1-e561-572c-bd2e-75597262f26b",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T02:14:40.000Z",
+   "name": "tool_ua: artex-fofa-skill/1.0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'artex-fofa-skill/1.0']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
    "description": "CaravanCrawler vs Uzbekistan (Group-IB): PentestCode operator server: scanning, exploitation and open directory (8888/tcp). DigitalOcean VPS last reported online 2026-10-25, so may be reassigned: hunt, do not block",
    "external_references": [
     {
@@ -16421,7 +17141,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "operator_infra: 157.230.117.70",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16436,7 +17156,7 @@
    "confidence": 50,
    "created": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
-   "description": "PaperCut NG/MF zero-day chains (PaperCut): Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named",
+   "description": "PaperCut NG/MF zero-day chains (PaperCut): Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named. In a VPN/datacenter range on the MISP warninglists: recheck ownership before blocking",
    "external_references": [
     {
      "source_name": "PaperCut",
@@ -16445,13 +17165,13 @@
    ],
    "id": "indicator--dc88ea38-e378-5611-983a-b10a5d5d936d",
    "indicator_types": [
-    "malicious-activity"
+    "anomalous-activity"
    ],
    "labels": [
-    "block-and-hunt",
+    "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "operator_infra: 89.124.117.240",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16481,7 +17201,7 @@
     "hunt-only",
     "cyberstrikeai-server"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "cyberstrikeai_server: 154.19.231.239",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16511,7 +17231,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "malware: 0080f663692d8712d61096c88b781eb34c26fafcc6f6f5ddc3760e0f0e92da50",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16541,7 +17261,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "malware: 101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16571,7 +17291,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "malware: d90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -16601,7 +17321,7 @@
     "block-and-hunt",
     "malware"
    ],
-   "modified": "2026-12-30T02:14:40.000Z",
+   "modified": "2026-12-30T05:47:12.000Z",
    "name": "malware: eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
