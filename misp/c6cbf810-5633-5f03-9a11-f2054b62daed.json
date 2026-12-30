@@ -1,0 +1,265 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AI credential theft (Amazon C1): Amazon MadPot: ARTEX agent traffic, Campaign 1 (AI gateway/LLM API key theft). Role not stated; operators were told to route via proxies, so likely egress; Cloudflare 104.28.0.0/16 (likely WARP egress), shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "eb8eb37b-5627-5914-aff3-c4f4f6cfd5e7",
+    "value": "104.28.225.223"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AI credential theft (Amazon C1): Amazon MadPot: ARTEX agent traffic, Campaign 1 (AI gateway/LLM API key theft). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-14T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "9fef2340-fdeb-5262-ba49-36ca77431af5",
+    "value": "31.22.91.156"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AI credential theft (Amazon C1): Amazon MadPot: ARTEX agent traffic, Campaign 1 (AI gateway/LLM API key theft). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-10-31T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e1be3adf-dd77-5f16-b1b6-0a6d9d8bf2dd",
+    "value": "150.136.38.110"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AI credential theft (Amazon C1): Amazon MadPot: ARTEX agent traffic, Campaign 1 (AI gateway/LLM API key theft). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-31T00:00:00.000000+00:00",
+    "last_seen": "2026-10-31T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f93f7e02-7f95-594b-90cd-4bc0897ad5a7",
+    "value": "128.242.115.131"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX AI credential theft (Amazon C1): Amazon MadPot: ARTEX agent traffic, Campaign 1 (AI gateway/LLM API key theft). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-02T00:00:00.000000+00:00",
+    "last_seen": "2026-11-02T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "188c508c-60c9-5910-8650-d76ca9e07a1a",
+    "value": "216.176.239.231"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-14T00:00:00.000000+00:00",
+    "last_seen": "2026-10-14T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "162db505-9794-5cc8-ae6d-0263be875703",
+    "value": "212.107.28.51"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-17T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "55c81a40-72ae-58d0-84d5-9b204af24bb0",
+    "value": "103.142.140.158"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress; Cloudflare 104.28.0.0/16 (likely WARP egress), shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-18T00:00:00.000000+00:00",
+    "last_seen": "2026-10-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d5d432bf-1190-5e37-8307-44db9d2f4233",
+    "value": "104.28.251.98"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress; Cloudflare 104.28.0.0/16 (likely WARP egress), shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-18T00:00:00.000000+00:00",
+    "last_seen": "2026-10-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2259f8cf-f06c-5156-8fc7-e8893668ce46",
+    "value": "104.28.251.99"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress; Cloudflare 104.28.0.0/16 (likely WARP egress), shared",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-18T00:00:00.000000+00:00",
+    "last_seen": "2026-10-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "47dcd5d9-dcc5-5610-9092-93f466518b6f",
+    "value": "104.28.219.97"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX KYC deepfake bypass (Amazon C2): Amazon MadPot: ARTEX agent traffic, Campaign 2 (deepfake KYC bypass at crypto exchanges). Role not stated; operators were told to route via proxies, so likely egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-18T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2c49253e-6238-53bd-88c5-8e6699728567",
+    "value": "125.103.213.41"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Amazon Threat Intelligence)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "a57146a2-52b2-5387-b346-9259eea36e51",
+    "value": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Amazon Threat Intelligence: ARTEX AI credential theft (Amazon C1) (+1 more)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "c6cbf810-5633-5f03-9a11-f2054b62daed"
+ }
+}

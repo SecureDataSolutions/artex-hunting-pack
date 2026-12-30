@@ -1,0 +1,23 @@
+title: ArtexProbe Account Created
+id: b8c0a4b4-6f1e-4f0a-a6b7-3e8f1d7c5b33
+status: experimental
+description: ARTEX agents create numbered ArtexProbe accounts to test access and keep persistence.
+references:
+    - https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
+    - https://corelight.com/blog/detecting-and-hunting-artex-with-corelight
+author: Secure Data Solutions
+date: 2026-12-25
+tags:
+    - attack.persistence
+    - attack.t1136
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4720
+        TargetUserName|contains: 'ArtexProbe'
+    condition: selection
+falsepositives:
+    - Approved penetration tests
+level: critical

@@ -1,0 +1,61 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CyberStrikeAI open directories (Agentic Incident Response): Modified CyberStrikeAI v1.7.24 server with open directory. Single independent researcher, who advises searching logs for 2026-12-20 to 2026-12-26 and not blocking permanently",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-20T00:00:00.000000+00:00",
+    "last_seen": "2026-12-26T00:00:00.000000+00:00",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "4027f418-a519-5447-b1f1-bf344cb5e246",
+    "value": "154.19.231.239"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Agentic Incident Response (Renzon Cruz))",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "aaf21bb0-4f88-52d6-b61a-d3463c1c7849",
+    "value": "https://agenticir.si/100daysofaofs/day-5"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "d5fc13d8-8483-5702-beee-6d36e29576e0"
+ }
+}

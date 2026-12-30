@@ -1,0 +1,101 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] exploit_agent operator (GTIG name) running ARTEX: Stormshield 2026-12-15: ARTEX infrastructure on exploit_agent operator's infra. Hosting not stated; recheck before long-lived blocks.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-01T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "87b52eb1-bd98-5591-88b9-4a2406d8d151",
+    "value": "185.87.255.214"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] exploit_agent operator (GTIG name) running ARTEX: Stormshield 2026-12-15: ARTEX infrastructure on exploit_agent operator's infra. Hosting not stated; recheck before long-lived blocks.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-29T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "f707b336-22f9-5a65-9a33-f1d37bdef582",
+    "value": "84.200.24.178"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] exploit_agent operator (GTIG name) running ARTEX: Stormshield 2026-12-15: exploit_agent control panel domain.",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "922d3282-d0eb-576a-af15-0fe5a4ca42f9",
+    "value": "shiplyx.net"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Stormshield CTI)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "24ccdbca-ba83-540c-a5d5-8e5d4d815235",
+    "value": "https://www.stormshield.com/news/cti-exploit-agent-agentic-threat/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Stormshield CTI: exploit_agent operator (GTIG name) running ARTEX",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "99fc71ca-f1a9-5526-9d2a-35d6dba26a17"
+ }
+}

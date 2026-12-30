@@ -1,0 +1,113 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberStrikeAI Linux ISP intrusion (Microsoft): Incident console contact; Microsoft identifies active CyberStrikeAI infrastructure",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "51af8d35-1401-55b4-9ecf-b5068042d5a0",
+    "value": "2.26.80.51"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberStrikeAI Linux ISP intrusion (Microsoft): Domain Microsoft associates with the CyberStrikeAI console IP 2.26.80.51",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "d45777e6-2fce-5301-9be7-8a8409259cb9",
+    "value": "internet-money.xyz"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] CyberStrikeAI Linux ISP intrusion (Microsoft): Executable-download requests, connectivity tests and configured relay destination (hosting-range VPS; confirm before perimeter block)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "f4fc858c-5fa4-5b9e-b17e-b7884487fc8c",
+    "value": "78.47.123.137"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberStrikeAI Linux ISP intrusion (Microsoft): PHP web shell",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "d23d6b1c-0eb3-505a-8d20-488beaa03d57",
+    "value": "9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Microsoft)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "ad78e4e4-4026-53dd-83db-e2fe04924066",
+    "value": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Microsoft: CyberStrikeAI Linux ISP intrusion (Microsoft)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "92987ebd-92ce-5fb4-ab87-64b07cdd4d35"
+ }
+}

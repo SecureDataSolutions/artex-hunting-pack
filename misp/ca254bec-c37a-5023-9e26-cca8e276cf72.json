@@ -1,0 +1,1547 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-02T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "26966c82-65bc-59d2-a5e6-5a2ee8f337ab",
+    "value": "216.73.161.130"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-02T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7e3ce290-a53d-5d0c-967d-d903717f4e05",
+    "value": "216.73.161.123"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-02T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "9fd4ad76-2155-56c3-ab40-323f3f8b4121",
+    "value": "45.92.229.10"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d418cfc3-3b80-5b12-9da6-82658b743e19",
+    "value": "45.92.229.9"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b306f970-7120-58ff-9e0d-8e01bfae0d87",
+    "value": "173.239.211.240"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "34fc0ce0-96c3-5107-a48e-3b457b3c72c5",
+    "value": "45.92.229.6"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "67fae114-a7f9-52a6-bfbe-0eab160d1ac4",
+    "value": "173.239.211.248"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "96641fc8-2aa0-57a9-b7b0-208b0e07164d",
+    "value": "216.73.161.118"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3611eb41-79a2-5886-a614-8146dafdd7c4",
+    "value": "173.239.211.238"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c1483fb3-3fe1-5eb8-8a3c-d584febdc89d",
+    "value": "45.92.229.11"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "84e20921-e124-5a90-9c27-caae92a8e8c9",
+    "value": "216.73.161.120"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c5d408e5-b07c-52d3-a134-9448aafee2f8",
+    "value": "216.73.161.116"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "e92e09c2-9d9a-5434-92db-cbcdf8eaaf64",
+    "value": "173.239.211.251"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4abdf154-103e-5fb5-9aa3-3b74aad8d3ab",
+    "value": "216.73.161.131"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "dbf171a5-9d54-53b6-a342-a2a26ab8ea88",
+    "value": "45.92.229.8"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "af9ac6df-970f-513c-8a07-9e9efd034d3c",
+    "value": "173.239.211.243"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8ed35bb7-54fe-52f4-b448-696ce292bf12",
+    "value": "216.73.161.134"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4d6bec1a-f634-5c80-bbd0-74ee99640f09",
+    "value": "216.73.161.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "c8d42f13-19be-5271-9eb2-2eaf36415813",
+    "value": "173.239.211.242"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "27270619-a159-51a1-9732-e281acb96c51",
+    "value": "173.239.211.245"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4ea1537e-bb47-5958-be52-aeab40b358c1",
+    "value": "216.73.161.117"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f7f02694-5dd4-54b3-9430-c59b38ddbf8c",
+    "value": "45.92.229.1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f8432296-6517-5241-922a-308e2bbddb43",
+    "value": "216.73.161.112"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "94b46f0e-503f-525b-9f6d-1a7fe0433b8e",
+    "value": "173.239.211.246"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "b69e4b79-935e-52ad-9d47-0f39792e9683",
+    "value": "173.239.211.241"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1c1338f2-97c6-5145-89b4-6f26121e435e",
+    "value": "173.239.211.234"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-03T00:00:00.000000+00:00",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8a6d2e36-4bab-5c1a-8553-7756f2de8129",
+    "value": "216.73.161.132"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-05T00:00:00.000000+00:00",
+    "last_seen": "2026-10-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7af6598d-7a62-5524-ab38-07b844164c1e",
+    "value": "63.135.161.10"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-05T00:00:00.000000+00:00",
+    "last_seen": "2026-10-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4cb986e5-b073-5159-b863-702878a26e3b",
+    "value": "63.135.161.27"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-05T00:00:00.000000+00:00",
+    "last_seen": "2026-10-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "dbc9931f-c4c5-5569-b150-54b1eda2c320",
+    "value": "63.135.161.29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-05T00:00:00.000000+00:00",
+    "last_seen": "2026-10-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7ad2dfb5-b9ce-5378-aadd-2c615ea24283",
+    "value": "63.135.161.22"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-05T00:00:00.000000+00:00",
+    "last_seen": "2026-10-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "815b0de9-d657-5bcd-9f0c-a01a504d4a11",
+    "value": "63.135.161.24"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-06T00:00:00.000000+00:00",
+    "last_seen": "2026-10-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "29d80802-1d84-5aa5-b4cf-10678912c550",
+    "value": "216.73.160.188"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-06T00:00:00.000000+00:00",
+    "last_seen": "2026-10-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f429882a-9ffe-5359-bb4b-9ee7a5057030",
+    "value": "216.73.160.190"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-06T00:00:00.000000+00:00",
+    "last_seen": "2026-10-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "dd2329eb-c1c0-5fc4-a7b4-b02a74742509",
+    "value": "216.73.160.183"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-06T00:00:00.000000+00:00",
+    "last_seen": "2026-10-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a04cdf37-f9f1-512f-9479-85aa16f67f20",
+    "value": "216.73.160.29"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-06T00:00:00.000000+00:00",
+    "last_seen": "2026-10-06T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4bbb181b-a1f9-5530-bc32-d4231cd49f72",
+    "value": "216.73.160.23"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-08T00:00:00.000000+00:00",
+    "last_seen": "2026-10-08T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "58ec2963-570c-5523-ab48-2c2599a37bf9",
+    "value": "45.130.83.138"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-08T00:00:00.000000+00:00",
+    "last_seen": "2026-10-08T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ddf101a2-6b0b-5104-af55-067786afb7a2",
+    "value": "45.130.83.119"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator (ExpressVPN inferred by GreyNoise from /24). Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-08T00:00:00.000000+00:00",
+    "last_seen": "2026-10-08T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "a6b81562-a020-5505-a5e3-497c9f22d4d7",
+    "value": "45.92.229.208"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-17T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7a05612d-f903-5ff9-af8f-f2b00863feaa",
+    "value": "45.130.83.34"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0326d35d-d954-5c46-a7c3-9c33076dcbc6",
+    "value": "45.130.83.49"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-17T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ed781316-a48e-5f24-b403-4338cf3486b0",
+    "value": "45.130.83.39"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4e87f85f-a40e-5df3-bedb-2b624bda63b5",
+    "value": "45.130.83.43"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "10836a7a-3835-5dce-90d9-151cce7765fd",
+    "value": "45.130.83.48"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-17T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "4f6adcfd-ee93-5005-822d-e9f92a2b298b",
+    "value": "45.130.83.47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8316ef9d-365a-51b8-9e41-b0e0b4bcd1ea",
+    "value": "45.130.83.46"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "964109fa-b6fe-5e0d-88f8-24b13962f621",
+    "value": "45.130.83.55"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "62bbbc85-2276-519c-a22e-ad5229c9ae25",
+    "value": "45.130.83.45"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7405f200-8e19-519b-8351-2fdfe40ec2f1",
+    "value": "45.92.229.171"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "1999820f-b8b5-5c78-8879-7878b510ee44",
+    "value": "45.130.83.58"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3130dfb5-45a0-5984-a7c2-851151349420",
+    "value": "45.92.229.181"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "0770a65c-5657-537a-915a-0b7acade164b",
+    "value": "45.92.229.174"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ca5c3e0b-1f26-58fd-adf2-751933f799b7",
+    "value": "45.130.83.57"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d7a3a3ec-75fd-50c5-ab45-374b23e7467c",
+    "value": "45.130.83.42"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "9543b74b-c67d-506d-856b-2bdbd5601dd3",
+    "value": "45.130.83.51"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "50103137-a5bc-5337-a2e6-8728fa6be50a",
+    "value": "45.130.83.30"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "f4cfd236-bd77-525f-a30d-75e72c4da0c9",
+    "value": "45.130.83.53"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "d56a0311-74ba-58a3-9a73-7f44d234ae3d",
+    "value": "45.130.83.40"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2b6be0ea-d7d7-5f34-8e72-70e7f6b52ef4",
+    "value": "45.130.83.56"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2e9dcce5-4596-579d-90a0-ed488e53589b",
+    "value": "45.92.229.170"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "31be1b06-800f-560c-ac33-ca8628f9f34f",
+    "value": "45.92.229.161"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-19T00:00:00.000000+00:00",
+    "last_seen": "2026-10-19T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "946dffdb-dd73-5af5-8dbd-b41773295169",
+    "value": "45.92.229.175"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-20T00:00:00.000000+00:00",
+    "last_seen": "2026-10-20T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "48ad794b-d2d1-5228-ac17-6b2f7424d86b",
+    "value": "45.8.19.209"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-20T00:00:00.000000+00:00",
+    "last_seen": "2026-10-20T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ffff7608-6f77-51b6-adf8-e1ed257a6b55",
+    "value": "216.73.161.174"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-21T00:00:00.000000+00:00",
+    "last_seen": "2026-10-21T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7cc504cf-a0fc-56e8-9efe-e62f87368f2a",
+    "value": "45.8.19.244"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-21T00:00:00.000000+00:00",
+    "last_seen": "2026-10-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "7e31bc78-5d24-58f0-a3c2-3966e1ede502",
+    "value": "216.73.161.233"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-22T00:00:00.000000+00:00",
+    "last_seen": "2026-10-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "5c827415-5de1-5929-b8b8-4b41491a449c",
+    "value": "216.73.161.107"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): ExpressVPN AS206092 exit used by GT13 operator. Shared VPN: do not block; only meaningful in GreyNoise's time window or alongside Check Point SMS/HFS activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-02T00:00:00.000000+00:00",
+    "last_seen": "2026-11-02T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3432d2b6-5fac-5aa3-af8a-94cd95c351dc",
+    "value": "216.73.160.129"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] GT13 Check Point SMS intrusions (GreyNoise): GT13-controlled domain (registered 2026-03-13)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "4a16f059-32ac-5ad6-aafa-69110c13b7c9",
+    "value": "newpayapp.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] GT13 Check Point SMS intrusions (GreyNoise): GT13 ZULT Linux implant download domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "69fd90a6-5824-5910-b0a3-3fc07120b504",
+    "value": "data-zt.newpayapp.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] GT13 Check Point SMS intrusions (GreyNoise): GT13 subdomain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "b54f7549-c78e-59ed-9db5-b704fb823a42",
+    "value": "api-zt.newpayapp.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] GT13 Check Point SMS intrusions (GreyNoise): GT13 subdomain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "adedc537-d329-5e97-a66b-6b845256daac",
+    "value": "2ev5.newpayapp.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): GT13 UA during Rejetto HFS exploitation (CVE-2026-61500) and hook commands",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "77d72434-8f38-57ab-87ff-d447a1931bb8",
+    "value": "Mozilla/5.0 (X11; Linux x86_64) research"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): GT13 UA used once near HFS commands",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "be2bc3a5-78f5-519e-8e9d-d3419c68395d",
+    "value": "Mozilla/5.0 research"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] GT13 Check Point SMS intrusions (GreyNoise): OpenSSH 10 client HASSH. Common; GreyNoise says useful only combined with other GT13 TTPs such as ExpressVPN egress",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hassh-md5",
+    "uuid": "ac093e43-0394-5437-8599-3f43b1322fa8",
+    "value": "eeca2460550b9ded084ecf2f70a75356"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (GreyNoise)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "9864d28f-eac4-5f60-ac9d-67bd7deed57c",
+    "value": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "GreyNoise: GT13 Check Point SMS intrusions (GreyNoise)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "ca254bec-c37a-5023-9e26-cca8e276cf72"
+ }
+}

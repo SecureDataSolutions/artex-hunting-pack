@@ -1,0 +1,59 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PaperCut NG/MF zero-day chains (PaperCut): Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "be1a3194-fe78-571e-a3f5-362447176393",
+    "value": "89.124.117.240"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (PaperCut)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "f1ff8c15-1a9d-5a6f-b868-63543a6a953e",
+    "value": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "PaperCut: PaperCut NG/MF zero-day chains (PaperCut)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "06372d9b-2a80-5d77-a8b2-dc94bbfa4033"
+ }
+}

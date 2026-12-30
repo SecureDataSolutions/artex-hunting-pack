@@ -1,0 +1,412 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Operator server running the PentestCode AI pentest agent (AS219337); open directory on TCP 8901 also served setup-instaler.exe",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-20T00:00:00.000000+00:00",
+    "last_seen": "2026-12-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "22f50eb5-5cb4-5333-84db-3696edc2ea11",
+    "value": "48.102.161.144"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot server (AS214351, DE); moooooooooooops.cv resolves here from 2026-11-22. Bot uses TCP 406 (WebSocket) and TCP 408 (GET /task/<id>)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "2f151202-2927-5664-94a9-2272bc490089",
+    "value": "192.162.199.167"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Second bot server with matching responses (AS211381, NL)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "1fb26a94-52e7-54b8-81fe-7d8366b9b08e",
+    "value": "188.137.246.156"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Historical mops.to resolution 2026-11-04 to 2026-12-18; may be reassigned, hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-04T00:00:00.000000+00:00",
+    "last_seen": "2026-12-18T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "411fc7be-db78-5677-8f7d-18905b47269b",
+    "value": "196.251.122.57"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Historical mops.to resolution 2026-10-27 to 2026-11-03; may be reassigned, hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-27T00:00:00.000000+00:00",
+    "last_seen": "2026-11-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d9209f61-68ff-5cd8-9260-76293dcad76c",
+    "value": "89.105.213.118"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Historical mops.to resolution until 2026-10-26; may be reassigned, hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-26T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "bf82f593-39f2-5caf-a75b-7867e5992c6c",
+    "value": "45.91.202.47"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot C2 domain (points to 192.162.199.167 from 2026-11-22)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-22T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "c2fb78a0-12a0-596f-b7d6-dd39df906e6b",
+    "value": "moooooooooooops.cv"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot C2 domain behind Cloudflare from 2026-12-04; block the name, not the Cloudflare IPs",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-04T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "496fbc9e-9f08-5f7b-94f8-7d668288aaec",
+    "value": "intelij.cv"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot C2 domain behind Cloudflare from 2026-12-03; block the name, not the Cloudflare IPs",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-03T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "8344cc2c-9e48-5e30-9d44-27d272e61c20",
+    "value": "msicenterservice.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot C2 domain; resolved to 45.91.202.47, 89.105.213.118 and 196.251.122.57 between 2026-10 and 2026-12-18",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "domain",
+    "uuid": "3c67f287-7be2-5785-b87e-4958ab060eac",
+    "value": "mops.to"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Name for the operator server in the operator's own files; parent domain ownership not established, hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "caa9c619-b967-53ca-8a0a-967aa4eafaa2",
+    "value": "PENTEST2.play2go.cloud"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Loader setup-instaler.exe (15,150,080 bytes): adds Defender exclusions, drops the bot; served from hijacked ROM/game/software download pages",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "3b7c9c49-5050-5a11-8179-6bfbdf075f64",
+    "value": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Bot RuntimeBroker.exe (589,824 bytes), installed to C:\\ProgramData\\Windows\\Microsoft\\; mutex Global\\RuntimeBrokerAds",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "67adb704-cfaf-57a6-a6a5-c83122b07529",
+    "value": "989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): setup-file.exe / Installer-setup.exe (13,590,016 bytes) linked from hijacked Ziperto and Windows10Download pages",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "c4055be5-6c55-5c8c-92bb-0bf8be8a69cb",
+    "value": "00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Payload linked from MyRealGames, ETS2World and Vimm's Lair. myrealgames.com is a compromised legitimate site: URL-level only, do not block the domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "79b38372-d34b-5a7c-a48c-1a497b7ddf29",
+    "value": "https://www.myrealgames.com/files/setup-instaler.exe"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Payload linked from Ziperto and Windows10Download. myrealgames.com is a compromised legitimate site: URL-level only, do not block the domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "60a6c2f6-1601-503e-8506-dd896c1ea69e",
+    "value": "https://www.myrealgames.com/files/setup-file.exe"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Payload linked from Windows10Download. myrealgames.com is a compromised legitimate site: URL-level only, do not block the domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "8b35be13-67e0-5d43-a205-235c71d50104",
+    "value": "https://www.myrealgames.com/files/Installer-setup.exe"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Payload copy on MyRealGames. myrealgames.com is a compromised legitimate site: URL-level only, do not block the domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "a0148d60-6b9a-5d13-8d65-d7c7689f7e1e",
+    "value": "https://www.myrealgames.com/files/setup-installer.exe"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] PentestCode download-site hijack (Censys): Returns the payload under a game title with a .zip name. myrealgames.com is a compromised legitimate site: URL-level only, do not block the domain",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "url",
+    "uuid": "4671e57f-abb2-53c8-bcf8-063215b4dcfa",
+    "value": "https://www.myrealgames.com/files/dl.php"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] PentestCode download-site hijack (Censys): Payload on the operator's open directory",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "url",
+    "uuid": "2a7929a0-3241-5b40-a108-24a29b65c746",
+    "value": "http://48.102.161.144:8901/setup-instaler.exe"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Censys)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "c0d217c5-b441-5f09-87bd-69e47ed27b8b",
+    "value": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Censys: PentestCode download-site hijack (Censys)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "45e6862f-bc43-5a52-b3a1-c0ab01ad0f3d"
+ }
+}
