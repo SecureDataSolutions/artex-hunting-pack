@@ -9,6 +9,11 @@
   "sha256": "0b356a68c430b41b90d43e7eed214edc6302a357b7c4566bf57bebc9a16f44e4",
   "timestamp": 1798215490
  },
+ "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html": {
+  "date": "2026-12-30",
+  "sha256": "caa37ddc3207710c9b5ac2e44e9b00837eec90e8942d3c513d3e2cb1fbcca6db",
+  "timestamp": 1798596880
+ },
  "https://brandefense.io/odin-research/reports/white-labeled-ai-offense/": {
   "date": "2026-12-25",
   "sha256": "0dc1801cf9bb4dedfdac8897c51e6f7e90f318242b22ad92172f1aa1cbb6eb87",
@@ -32,7 +37,7 @@
  "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/": {
   "date": "2026-12-30",
   "sha256": "cd805f0f7c7d07963d4fd4dc1a38bc8095bd8c038663e177de7a08059ca64e84",
-  "timestamp": 1798596890
+  "timestamp": 1798609626
  },
  "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions": {
   "date": "2026-12-25",
@@ -49,6 +54,11 @@
   "sha256": "fd450284c7aefb6bb1db7132ed36286f3501c97805dd082fadbcbed286e4fa40",
   "timestamp": 1798215490
  },
+ "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers": {
+  "date": "2026-12-30",
+  "sha256": "3baab61026fffff4c215b0c06b8579cac3d7666208587ee84eddddb8b59ed47b",
+  "timestamp": 1798598383
+ },
  "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/": {
   "date": "2026-12-25",
   "sha256": "179d30bc103b36533ef932a027487689d54a59f3eddc57f8ea32dbda21c09f4e",
@@ -58,6 +68,11 @@
   "date": "2026-12-25",
   "sha256": "7a32a403fb4b22a77e983eed7e7f08e89819635223e33d836b20262a392d648c",
   "timestamp": 1798215490
+ },
+ "https://socradar.io/research/artex-agents-us-government-networks/": {
+  "date": "2026-12-30",
+  "sha256": "1eacea73413bebfc77534f18f366142f2501dd59c6327e4757a731968ce752d8",
+  "timestamp": 1798596880
  },
  "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/": {
   "date": "2026-12-25",
@@ -72,7 +87,7 @@
  "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/": {
   "date": "2026-12-30",
   "sha256": "7c17f5de743908d03bf7517ca86398551dfa46f108061d2b91891ac8f972b21d",
-  "timestamp": 1798598434
+  "timestamp": 1798609626
  },
  "https://www.bleepingcomputer.com/news/security/cyberstrikeai-tool-adopted-by-hackers-for-ai-powered-attacks/": {
   "date": "2026-12-25",
@@ -163,6 +178,11 @@
   "date": "2026-12-25",
   "sha256": "af671c18398d0dd3e5c8909cf4ace4047d250255cc27b5c934cb1be88060302e",
   "timestamp": 1798215490
+ },
+ "https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/": {
+  "date": "2026-12-30",
+  "sha256": "edca061c488beef12a0cbdde5600e0bf5d8f47de2e3727abd9be488792d8e584",
+  "timestamp": 1798596880
  },
  "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign": {
   "date": "2026-12-25",

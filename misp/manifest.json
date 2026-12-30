@@ -89,7 +89,28 @@
   "date": "2026-12-30",
   "info": "Acronis TRU: Cinnabar Starling vs US policy organizations (Acronis)",
   "threat_level_id": "2",
-  "timestamp": "1798598434"
+  "timestamp": "1798609626"
+ },
+ "2fb5afdc-2bdf-59d9-9b9d-b15f1efcf8a8": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "JPCERT/CC: AI-agent NemesIIS intrusions in Japan (JPCERT/CC)",
+  "threat_level_id": "2",
+  "timestamp": "1798596880"
  },
  "331b4376-477a-5af2-8e37-ffca18c7c5d2": {
   "Orgc": {
@@ -496,6 +517,56 @@
   "threat_level_id": "2",
   "timestamp": "1798215490"
  },
+ "afbc409d-8440-58b5-8c9b-cb0f622b277c": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "SOCRadar: ARTEX vs US government networks (SOCRadar)",
+  "threat_level_id": "2",
+  "timestamp": "1798596880"
+ },
+ "b7004053-6baf-5d0c-a70c-c20fb82fd441": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Hunt.io: Aerospace/defense supplier targeting (Hunt.io)",
+  "threat_level_id": "2",
+  "timestamp": "1798598383"
+ },
  "bcc2b7b6-be84-5fad-826e-14d56e4099bd": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -761,7 +832,7 @@
   "date": "2026-12-30",
   "info": "Etugen: ARTEX swarm vs microfinance and iGaming (Etugen)",
   "threat_level_id": "2",
-  "timestamp": "1798596890"
+  "timestamp": "1798609626"
  },
  "e0ebf20c-a4ae-5bf1-b15b-7e370e81c94b": {
   "Orgc": {
@@ -841,6 +912,35 @@
   "info": "Sophos: ARTEX finance campaign (Sophos)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "f6a56e76-dc6d-54f7-aca7-9653b113b5a9": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Silent Push: Exposed offensive AI servers, SE Asia payments recon (Silent Push)",
+  "threat_level_id": "2",
+  "timestamp": "1798596880"
  },
  "fbcd7135-5995-5f91-ba54-63b6db8e73e3": {
   "Orgc": {
