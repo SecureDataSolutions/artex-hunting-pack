@@ -2,17 +2,17 @@
  "https://agenticir.si/100daysofaofs/day-4": {
   "date": "2026-12-30",
   "sha256": "b0a3767762378b3b37a632cb6e8e7261e5ada334f601d6afcfda43d355183010",
-  "timestamp": 1798609632
+  "timestamp": 1798610179
  },
  "https://agenticir.si/100daysofaofs/day-5": {
   "date": "2026-12-30",
   "sha256": "45f886ffe964ebdab6de864d7d818811f518739cea676c6f2446a778f9f4e9fd",
-  "timestamp": 1798609632
+  "timestamp": 1798610179
  },
  "https://agenticir.si/100daysofaofs/day-6": {
   "date": "2026-12-30",
   "sha256": "54f8ed7fd1791d164523f2976966c92aadad143ca3dbece897fbef1e8461f13b",
-  "timestamp": 1798609632
+  "timestamp": 1798610179
  },
  "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/": {
   "date": "2026-12-25",
@@ -48,6 +48,11 @@
   "date": "2026-12-25",
   "sha256": "a8fab80db61fc2f4342df34245c0fb966d11d363363211a1ad1246ffea23b22b",
   "timestamp": 1798597905
+ },
+ "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/": {
+  "date": "2026-12-30",
+  "sha256": "cd805f0f7c7d07963d4fd4dc1a38bc8095bd8c038663e177de7a08059ca64e84",
+  "timestamp": 1798609626
  },
  "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions": {
   "date": "2026-12-25",
@@ -94,6 +99,11 @@
   "sha256": "b1a91b1ea1d48e3c94b80d8dbfaab57559d925bce89341dd86368a62cb704e6c",
   "timestamp": 1798215490
  },
+ "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/": {
+  "date": "2026-12-30",
+  "sha256": "7c17f5de743908d03bf7517ca86398551dfa46f108061d2b91891ac8f972b21d",
+  "timestamp": 1798609626
+ },
  "https://www.bleepingcomputer.com/news/security/cyberstrikeai-tool-adopted-by-hackers-for-ai-powered-attacks/": {
   "date": "2026-12-25",
   "sha256": "8c74aaef3129a2f9566b1603b51111908ee21703d939a350a7483cd339c47163",
@@ -137,7 +147,7 @@
  "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/": {
   "date": "2026-12-30",
   "sha256": "32e9a0f9fa03450f8e3c111b61053321f0965057768766278f759cbfdaa796d8",
-  "timestamp": 1798609632
+  "timestamp": 1798610179
  },
  "https://www.group-ib.com/blog/cybersuperman-ai-agent/": {
   "date": "2026-12-25",
@@ -182,7 +192,7 @@
  "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/": {
   "date": "2026-12-30",
   "sha256": "59d8c4a057dcc58efd809b275f5502570ec0f0044de586ad5685bcfda485a32f",
-  "timestamp": 1798609632
+  "timestamp": 1798610179
  },
  "https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks": {
   "date": "2026-12-25",

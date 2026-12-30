@@ -13,7 +13,7 @@
     "deleted": false,
     "disable_correlation": false,
     "distribution": "5",
-    "timestamp": "1798609632",
+    "timestamp": "1798610179",
     "to_ids": false,
     "type": "ip-dst",
     "uuid": "be1a3194-fe78-571e-a3f5-362447176393",
@@ -25,7 +25,7 @@
     "deleted": false,
     "disable_correlation": true,
     "distribution": "5",
-    "timestamp": "1798609632",
+    "timestamp": "1798610179",
     "to_ids": false,
     "type": "link",
     "uuid": "f1ff8c15-1a9d-5a6f-b868-63543a6a953e",
@@ -50,10 +50,10 @@
   "date": "2026-12-30",
   "distribution": "3",
   "info": "PaperCut: PaperCut NG/MF zero-day chains (PaperCut)",
-  "publish_timestamp": "1798609632",
+  "publish_timestamp": "1798610179",
   "published": true,
   "threat_level_id": "2",
-  "timestamp": "1798609632",
+  "timestamp": "1798610179",
   "uuid": "06372d9b-2a80-5d77-a8b2-dc94bbfa4033"
  }
 }

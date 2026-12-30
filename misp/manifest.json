@@ -18,7 +18,7 @@
   "date": "2026-12-30",
   "info": "PaperCut: PaperCut NG/MF zero-day chains (PaperCut)",
   "threat_level_id": "2",
-  "timestamp": "1798609632"
+  "timestamp": "1798610179"
  },
  "10bfefc3-accb-5bff-881b-8a8c8af86d26": {
   "Orgc": {
@@ -91,6 +91,27 @@
   "threat_level_id": "2",
   "timestamp": "1798597905"
  },
+ "1dc99174-3133-5835-ab8b-c5674d7d354d": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Acronis TRU: Cinnabar Starling vs US policy organizations (Acronis)",
+  "threat_level_id": "2",
+  "timestamp": "1798609626"
+ },
  "2beaa5ef-4001-5f3f-b70e-4ae09d2970a9": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -110,7 +131,7 @@
   "date": "2026-12-30",
   "info": "Group-IB: CaravanCrawler vs Uzbekistan (Group-IB)",
   "threat_level_id": "2",
-  "timestamp": "1798609632"
+  "timestamp": "1798610179"
  },
  "2fb5afdc-2bdf-59d9-9b9d-b15f1efcf8a8": {
   "Orgc": {
@@ -244,7 +265,7 @@
   "date": "2026-12-30",
   "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
   "threat_level_id": "2",
-  "timestamp": "1798609632"
+  "timestamp": "1798610179"
  },
  "56cf9b95-2849-53d9-a9b5-efad56288dae": {
   "Orgc": {
@@ -290,7 +311,7 @@
   "date": "2026-12-30",
   "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
   "threat_level_id": "2",
-  "timestamp": "1798609632"
+  "timestamp": "1798610179"
  },
  "5d0f392e-d0af-5d91-990b-3e265e3e3f95": {
   "Orgc": {
@@ -866,7 +887,7 @@
   "date": "2026-12-30",
   "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
   "threat_level_id": "2",
-  "timestamp": "1798609632"
+  "timestamp": "1798610179"
  },
  "df0ec34e-6ce1-5d33-96e1-b0cbd4c64ecd": {
   "Orgc": {
@@ -892,6 +913,31 @@
   "info": "Microsoft: ARTEX exposed-secrets abuse (Microsoft)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "e091f17d-eea6-589d-835e-0d998105a069": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Etugen: ARTEX swarm vs microfinance and iGaming (Etugen)",
+  "threat_level_id": "2",
+  "timestamp": "1798609626"
  },
  "e0ebf20c-a4ae-5bf1-b15b-7e370e81c94b": {
   "Orgc": {
