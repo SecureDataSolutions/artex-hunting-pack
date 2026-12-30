@@ -17303,6 +17303,186 @@
    "valid_from": "2026-07-22T00:00:00.000Z"
   },
   {
+   "confidence": 85,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CaravanCrawler vs Uzbekistan (Group-IB): PentestCode operator server: scanning, exploitation and open directory (8888/tcp). DigitalOcean VPS last reported online 2026-10-25, so may be reassigned: hunt, do not block",
+   "external_references": [
+    {
+     "source_name": "Group-IB",
+     "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+    }
+   ],
+   "id": "indicator--6c9be0e0-fb4b-5ba4-80da-9d7d3caa4e4b",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "operator_infra: 157.230.117.70",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '157.230.117.70']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-12T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI open directories (Agentic Incident Response): Modified CyberStrikeAI v1.7.24 server with open directory. Single independent researcher, who advises searching logs for 2026-12-20 to 2026-12-26 and not blocking permanently",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-5"
+    }
+   ],
+   "id": "indicator--4a2c443e-07b0-544d-8282-4ad981de8c9a",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "cyberstrikeai-server"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "cyberstrikeai_server: 154.19.231.239",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '154.19.231.239']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI open directories (Agentic Incident Response): cyberstrike-ai Linux binary, modified v1.7.24 build with jailbreak prompts, recovered from the attacker server",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-4"
+    }
+   ],
+   "id": "indicator--7ee41920-de0a-5604-9ce5-aca8f210ffea",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "malware: 0080f663692d8712d61096c88b781eb34c26fafcc6f6f5ddc3760e0f0e92da50",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '0080f663692d8712d61096c88b781eb34c26fafcc6f6f5ddc3760e0f0e92da50']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-20T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI open directories (Agentic Incident Response): implant_test: CyberStrikeAI implant, Linux test build. Recovered from an attacker server; not shown to have run on a victim",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-6"
+    }
+   ],
+   "id": "indicator--934500da-f2bf-5e09-97ba-cf361f3d3738",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "malware: 101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI open directories (Agentic Incident Response): pwnkit.so: PwnKit (CVE-2021-4034) payload recovered from an attacker server; no proof it succeeded",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-6"
+    }
+   ],
+   "id": "indicator--12339fd2-e819-50d7-bd9a-3533c95cf471",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "malware: d90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'd90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI open directories (Agentic Incident Response): cve-2021-4034: PwnKit exploit binary recovered from an attacker server; no proof it succeeded",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-6"
+    }
+   ],
+   "id": "indicator--e3541c68-aa73-52bf-8101-f12f1e1e5d31",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-30T05:55:57.000Z",
+   "name": "malware: eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
    "confidence": 50,
    "created": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
@@ -17321,7 +17501,7 @@
     "hunt-only",
     "cyberstrikeai-server"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "cyberstrikeai_server: 43.240.29.11",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17351,7 +17531,7 @@
     "hunt-only",
     "cyberstrikeai-server"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "cyberstrikeai_server: 43.240.29.28",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17381,7 +17561,7 @@
     "hunt-only",
     "operator-infra"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "operator_infra: 43.240.29.33",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17411,7 +17591,7 @@
     "hunt-only",
     "tls-cert"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tls_cert: c49bd35ec9dc0eeadfda744b3eb294743d5d243554cda63d365c203f69e04b4c",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17441,7 +17621,7 @@
     "hunt-only",
     "attack-source"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "attack_source: 5.9.58.248",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17471,7 +17651,7 @@
     "hunt-only",
     "c2"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "c2: 170.205.28.113",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17501,7 +17681,7 @@
     "hunt-only",
     "payload"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "payload: novaros.xyz",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17531,7 +17711,7 @@
     "hunt-only",
     "payload"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "payload: 196.251.122.150",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17549,7 +17729,7 @@
    "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for a Magento config and backup file checker. One independent researcher; no shop shown compromised; trivially changed",
    "external_references": [
     {
-     "source_name": "Agentic Incident Response",
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
      "url": "https://agenticir.si/100daysofaofs/day-7"
     }
    ],
@@ -17561,7 +17741,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tool_ua: Mozilla/5.0 (compatible; Recon/1.0)",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17579,7 +17759,7 @@
    "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for the WordPress version of its config file checker. One independent researcher; no shop shown compromised; trivially changed",
    "external_references": [
     {
-     "source_name": "Agentic Incident Response",
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
      "url": "https://agenticir.si/100daysofaofs/day-7"
     }
    ],
@@ -17591,7 +17771,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tool_ua: Mozilla/5.0 (compatible; WP-Recon/1.0)",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17609,7 +17789,7 @@
    "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for an early test script. One independent researcher; no shop shown compromised; trivially changed",
    "external_references": [
     {
-     "source_name": "Agentic Incident Response",
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
      "url": "https://agenticir.si/100daysofaofs/day-7"
     }
    ],
@@ -17621,7 +17801,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tool_ua: Mozilla/5.0 (compatible; recon test)",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17639,7 +17819,7 @@
    "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for its second CosmicSting (CVE-2024-34102) script. Exact match only: real Chrome sends a longer string. One independent researcher; no shop shown compromised; trivially changed",
    "external_references": [
     {
-     "source_name": "Agentic Incident Response",
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
      "url": "https://agenticir.si/100daysofaofs/day-7"
     }
    ],
@@ -17651,7 +17831,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tool_ua: Mozilla/5.0 Chrome/125",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -17669,7 +17849,7 @@
    "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for API and admin login attempts. Exact match only: real Chrome sends a longer string. One independent researcher; no shop shown compromised; trivially changed",
    "external_references": [
     {
-     "source_name": "Agentic Incident Response",
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
      "url": "https://agenticir.si/100daysofaofs/day-7"
     }
    ],
@@ -17681,7 +17861,7 @@
     "hunt-only",
     "tool-ua"
    ],
-   "modified": "2026-12-30T20:19:18.000Z",
+   "modified": "2026-12-30T22:42:06.000Z",
    "name": "tool_ua: Mozilla/5.0 Chrome/124",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"

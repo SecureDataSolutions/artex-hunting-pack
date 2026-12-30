@@ -8,7 +8,7 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 
 ## New in v2.0
 
-- **595 indicators from 43 public reports** (was 168). 144 are block-grade. The other 451 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
+- **601 indicators from 47 public reports** (was 168). 148 are block-grade. The other 453 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
 - **A MISP feed you can subscribe to**, and a STIX 2.1 bundle. See [MISP and STIX](#misp-and-stix).
 - **Framework rules, not just addresses.** 20 Suricata rules and a Zeek package for how ARTEX, CyberStrikeAI, HexStrike-AI, Wisp and the PentestCode campaign's bot behave on the wire. They keep working when the IPs change, until an operator changes the defaults.
 - **`zeek/agentic_hunt.py`** searches the Zeek logs you already have. Nothing to install.
@@ -24,8 +24,8 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 | `feeds/edl_block_ipv4.txt` | 86 single IPs plus 22 CIDR blocks (250 addresses in two Check Point ARTEX C&C ranges), one per line | Palo Alto EDL, FortiGate External Threat Feed, Cisco FMC Security Intelligence |
 | `feeds/edl_block_ipv4_ranges.txt` | Same block list, with the CIDR blocks written as first-last ranges (`38.11.173.1-38.11.173.125`) | Check Point Custom Intelligence Feed (its docs list hyphen ranges, not CIDR) or any feed that takes ranges |
 | `feeds/edl_block_domains.txt` | 22 published C2 and operator domains | DNS firewall / RPZ, proxy, URL EDL |
-| `feeds/hunt_only_ipv4.txt` | 376 IPs. **Do not block.** VPN exits, shared cloud addresses that rotate, and unattributed scan-observed hosts. Check the context column before acting | SIEM lookups |
-| `feeds/sha256.txt` | 33 file hashes. A legitimate GameHook binary used for side-loading is hunt-only and not in this list; see `iocs.csv` | EDR custom IOCs |
+| `feeds/hunt_only_ipv4.txt` | 378 IPs. **Do not block.** VPN exits, shared cloud addresses that rotate, and unattributed scan-observed hosts. Check the context column before acting | SIEM lookups |
+| `feeds/sha256.txt` | 37 file hashes. A legitimate GameHook binary used for side-loading is hunt-only and not in this list; see `iocs.csv` | EDR custom IOCs |
 | `feeds/stix21_bundle.json` | STIX 2.1 indicators with confidence, source and a block-and-hunt / hunt-only label | TAXII server, Sentinel TI upload, OpenCTI |
 | `misp/` | MISP feed: one event per source report | MISP, as a remote feed |
 | `feeds/artex_intel.dat` | Zeek Intel framework file | Zeek / Security Onion / Corelight |

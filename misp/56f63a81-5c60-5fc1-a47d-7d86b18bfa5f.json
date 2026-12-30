@@ -1,0 +1,95 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberStrikeAI open directories (Agentic Incident Response): implant_test: CyberStrikeAI implant, Linux test build. Recovered from an attacker server; not shown to have run on a victim",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798610157",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "ae748051-3901-5c7a-b83c-cd9773ee95f0",
+    "value": "101a80b57fe7d4d74059208caa67bc5d344a9574b7643e16b27b031815c8b85f"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberStrikeAI open directories (Agentic Incident Response): pwnkit.so: PwnKit (CVE-2021-4034) payload recovered from an attacker server; no proof it succeeded",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798610157",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "b99d3644-1326-50fc-b384-030392b9199f",
+    "value": "d90565128615d73d6075314713c78bdb6c43b12faf357cd14923eb3ab67e764f"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] CyberStrikeAI open directories (Agentic Incident Response): cve-2021-4034: PwnKit exploit binary recovered from an attacker server; no proof it succeeded",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798610157",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "52a39dd1-0004-5e34-b303-df564e98c745",
+    "value": "eac55ec25aaa11f4c6c9229d5be3ff990e9049dd41ad2d54ddc97a2b959321ae"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Agentic Incident Response (Renzon Cruz))",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798610157",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "5e85ef87-6627-52dd-8499-0fc9f14491a5",
+    "value": "https://agenticir.si/100daysofaofs/day-6"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
+  "publish_timestamp": "1798610157",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798610157",
+  "uuid": "56f63a81-5c60-5fc1-a47d-7d86b18bfa5f"
+ }
+}

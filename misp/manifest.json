@@ -91,6 +91,27 @@
   "threat_level_id": "2",
   "timestamp": "1798609626"
  },
+ "2beaa5ef-4001-5f3f-b70e-4ae09d2970a9": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Group-IB: CaravanCrawler vs Uzbekistan (Group-IB)",
+  "threat_level_id": "2",
+  "timestamp": "1798610157"
+ },
  "2fb5afdc-2bdf-59d9-9b9d-b15f1efcf8a8": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -204,6 +225,27 @@
   "threat_level_id": "2",
   "timestamp": "1798215490"
  },
+ "55257619-1986-5fb5-8457-721354fe477f": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
+  "threat_level_id": "2",
+  "timestamp": "1798610157"
+ },
  "56cf9b95-2849-53d9-a9b5-efad56288dae": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -228,6 +270,27 @@
   "info": "Acronis TRU: BOSSAI multi-agent intrusions (Acronis)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "56f63a81-5c60-5fc1-a47d-7d86b18bfa5f": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
+  "threat_level_id": "2",
+  "timestamp": "1798610157"
  },
  "5d0f392e-d0af-5d91-990b-3e265e3e3f95": {
   "Orgc": {
@@ -327,7 +390,7 @@
   "date": "2026-12-30",
   "info": "Elastic Security Labs: CyberStrikeAI AWS intrusion hosts (Elastic)",
   "threat_level_id": "2",
-  "timestamp": "1798661958"
+  "timestamp": "1798670526"
  },
  "7baa338f-2638-5a19-843a-17121e9c37d5": {
   "Orgc": {
@@ -371,9 +434,9 @@
   ],
   "analysis": "2",
   "date": "2026-12-30",
-  "info": "Agentic Incident Response: Hermes Agent vs Magento shops (Agentic IR)",
+  "info": "Agentic Incident Response (Renzon Cruz): Hermes Agent vs Magento shops (Agentic IR)",
   "threat_level_id": "2",
-  "timestamp": "1798661958"
+  "timestamp": "1798670526"
  },
  "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5": {
   "Orgc": {
@@ -611,7 +674,7 @@
   "date": "2026-12-30",
   "info": "HarfangLab: LLM-agent-driven intrusions (HarfangLab)",
   "threat_level_id": "2",
-  "timestamp": "1798661958"
+  "timestamp": "1798670526"
  },
  "b7004053-6baf-5d0c-a70c-c20fb82fd441": {
   "Orgc": {
@@ -854,6 +917,27 @@
   "info": "Flare: Storm-3358 (finance)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "d5fc13d8-8483-5702-beee-6d36e29576e0": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
+  "threat_level_id": "2",
+  "timestamp": "1798610157"
  },
  "df0ec34e-6ce1-5d33-96e1-b0cbd4c64ecd": {
   "Orgc": {

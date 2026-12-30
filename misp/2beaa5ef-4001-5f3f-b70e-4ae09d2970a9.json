@@ -1,0 +1,61 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CaravanCrawler vs Uzbekistan (Group-IB): PentestCode operator server: scanning, exploitation and open directory (8888/tcp). DigitalOcean VPS last reported online 2026-10-25, so may be reassigned: hunt, do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-12T00:00:00.000000+00:00",
+    "last_seen": "2026-10-25T00:00:00.000000+00:00",
+    "timestamp": "1798610157",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "50aa8c72-8f14-5a9e-a6e7-e09e6cbf08c4",
+    "value": "157.230.117.70"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Group-IB)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798610157",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "6af811f4-ed88-5275-b795-9ad853d1cc63",
+    "value": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Group-IB: CaravanCrawler vs Uzbekistan (Group-IB)",
+  "publish_timestamp": "1798610157",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798610157",
+  "uuid": "2beaa5ef-4001-5f3f-b70e-4ae09d2970a9"
+ }
+}
