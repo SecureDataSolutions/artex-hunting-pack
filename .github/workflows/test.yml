@@ -11,7 +11,7 @@ jobs:
   indicators:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - run: pip install --break-system-packages pymisp pymispwarninglists stix2 stix2-validator sigma-cli
       - name: Generated files match iocs.csv
         run: python3 build.py && git diff --exit-code
@@ -21,19 +21,19 @@ jobs:
   suricata:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq suricata && pip install --break-system-packages scapy
       - run: python3 tests/run_suricata.py
   zeek:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - run: pip install --break-system-packages scapy && python3 tests/make_zeek_inputs.py out
       - run: docker run --rm -v "$PWD:/pack" -w /pack zeek/zeek:lts sh tests/run_zeek.sh out/zeek.pcap out/expected.txt
   kql:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
         with: { dotnet-version: "8.0.x" }
       - run: dotnet run --project tests/kql -- kql

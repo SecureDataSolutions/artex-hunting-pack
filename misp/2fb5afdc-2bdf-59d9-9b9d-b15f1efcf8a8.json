@@ -1,0 +1,77 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] AI-agent NemesIIS intrusions in Japan (JPCERT/CC): Listed in JPCERT/CC Appendix A without a stated role; case involved AI agents (Strix on DeepSeek) exploiting CVE-2026-142748",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "d868d793-6d7d-5af4-a9e4-ca9980cccac3",
+    "value": "95.214.181.14"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] AI-agent NemesIIS intrusions in Japan (JPCERT/CC): Listed in JPCERT/CC Appendix A without a stated role; case involved AI agents (Strix on DeepSeek) exploiting CVE-2026-142748",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "54525ce0-aad1-562c-9413-31730733178f",
+    "value": "103.213.248.178"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (JPCERT/CC)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596880",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "444e4e29-5b9a-5b2c-b3b4-25db2a388726",
+    "value": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "JPCERT/CC: AI-agent NemesIIS intrusions in Japan (JPCERT/CC)",
+  "publish_timestamp": "1798596880",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596880",
+  "uuid": "2fb5afdc-2bdf-59d9-9b9d-b15f1efcf8a8"
+ }
+}
