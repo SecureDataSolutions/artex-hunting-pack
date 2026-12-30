@@ -34,6 +34,11 @@
   "sha256": "a8fab80db61fc2f4342df34245c0fb966d11d363363211a1ad1246ffea23b22b",
   "timestamp": 1798597905
  },
+ "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/": {
+  "date": "2026-12-30",
+  "sha256": "cd805f0f7c7d07963d4fd4dc1a38bc8095bd8c038663e177de7a08059ca64e84",
+  "timestamp": 1798609626
+ },
  "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions": {
   "date": "2026-12-25",
   "sha256": "66f9e75d978a66e007b89470eb6e5d42d21538d67a70945f5e0dbeb2e402a95c",
@@ -78,6 +83,11 @@
   "date": "2026-12-25",
   "sha256": "b1a91b1ea1d48e3c94b80d8dbfaab57559d925bce89341dd86368a62cb704e6c",
   "timestamp": 1798215490
+ },
+ "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/": {
+  "date": "2026-12-30",
+  "sha256": "7c17f5de743908d03bf7517ca86398551dfa46f108061d2b91891ac8f972b21d",
+  "timestamp": 1798609626
  },
  "https://www.bleepingcomputer.com/news/security/cyberstrikeai-tool-adopted-by-hackers-for-ai-powered-attacks/": {
   "date": "2026-12-25",

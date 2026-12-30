@@ -1,0 +1,138 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX swarm vs microfinance and iGaming (Etugen): ARTEX console (8787/tcp) and open directory (8099/tcp); AS218731. Etugen confirmed the services by direct scan",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-09T00:00:00.000000+00:00",
+    "last_seen": "2026-12-23T00:00:00.000000+00:00",
+    "timestamp": "1798609626",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "de42f205-dda6-5fd3-b946-8e35d43a1e29",
+    "value": "31.77.170.54"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX swarm vs microfinance and iGaming (Etugen): Earlier static VPS egress IP of the same operator, named in the agent logs; replaced by rotating mobile proxies, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798609626",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "2652e54e-70d0-5737-87d2-c339d80b38d1",
+    "value": "45.145.12.217"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX swarm vs microfinance and iGaming (Etugen): Uncensored LLM inference API set as the ARTEX model endpoint. Etugen does not call the service itself malicious; hunt for server-side egress, do not block on this alone",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-10T00:00:00.000000+00:00",
+    "timestamp": "1798609626",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "62ea711a-c1a2-53af-925a-b8a9563f00a7",
+    "value": "api.experientiallabs.ai"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX swarm vs microfinance and iGaming (Etugen): Out-of-band callback host in ARTEX worker probes. Exact FQDN only: oast.pro is a shared public interactsh service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798609626",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "846a70b3-647b-5da8-bd6f-16744af6f1c9",
+    "value": "dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX swarm vs microfinance and iGaming (Etugen): Out-of-band callback host in ARTEX worker probes. Exact FQDN only: dnslog.cn is a shared public DNS logging service",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798609626",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "650d87bf-eb43-5ada-91ec-a3d2e06ded3a",
+    "value": "b19b4c30946b.dnslog.cn"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Etugen)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798609626",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "c208c053-1b62-5853-9ef4-1cd5f9c8bf86",
+    "value": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Etugen: ARTEX swarm vs microfinance and iGaming (Etugen)",
+  "publish_timestamp": "1798609626",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798609626",
+  "uuid": "e091f17d-eea6-589d-835e-0d998105a069"
+ }
+}
