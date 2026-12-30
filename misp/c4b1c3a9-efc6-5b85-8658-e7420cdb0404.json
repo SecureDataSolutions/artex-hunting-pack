@@ -1,0 +1,123 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX / WISP delivery (Corelight): A financial-sector server downloaded the WISP agent (wisp-agent) from this host on TCP 8099 on 2026-11-05. Corelight does not say who runs the host or who observed the download",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-05T00:00:00.000000+00:00",
+    "last_seen": "2026-11-05T00:00:00.000000+00:00",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "2833a04d-5118-5859-990f-0b33f33cfdd8",
+    "value": "213.111.150.145"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX framework user agents (Corelight): Self-describing user agent seen in ARTEX-linked probing of vendors",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "f3793e85-1571-55f1-922f-861420c5b5d3",
+    "value": "ReconProbe/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX framework user agents (Corelight): ARTEX self-update client (prefix). Operator-side egress: seeing it leave your network means someone is running ARTEX there",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "bf532aba-f252-5da0-9e87-630efa6f688d",
+    "value": "artex-selfupdate"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike framework user agents (Corelight): Exact user agent of the HexStrike-AI exploit helper",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "86119aa2-c019-52f2-8976-15a067e1e1a0",
+    "value": "Mozilla/5.0 (Compatible Exploit)"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Corelight)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "536db387-e4c2-5d4a-ab79-681ee76a1c67",
+    "value": "https://corelight.com/blog/detecting-and-hunting-artex-with-corelight"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "Corelight: ARTEX / WISP delivery (Corelight) (+2 more)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "c4b1c3a9-efc6-5b85-8658-e7420cdb0404"
+ }
+}

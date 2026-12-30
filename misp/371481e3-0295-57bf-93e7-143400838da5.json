@@ -1,0 +1,243 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Hosted ARTEX instance + open dir (port 18899) used in South Korea finance intrusions",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "fd03b1d3-ca36-5538-a0f3-7319b218ab1e",
+    "value": "38.244.50.120"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy seen in Claude Code sessions during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "c2171070-114d-5c6b-867c-fcc9044dba3c",
+    "value": "101.53.80.20"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "793dd7ed-a2b5-5087-85a8-3034523c2dd4",
+    "value": "205.214.59.31"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "13dc4713-c924-55e6-bcbf-9b84c044fb96",
+    "value": "124.155.252.63"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "35d29f00-264e-56a7-9f0b-ba1ef9f15cae",
+    "value": "154.201.79.246"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "366150f9-2e02-5a7c-8c86-3289a1fff6fc",
+    "value": "23.248.249.90"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "15209932-a3d8-5cca-9ee1-cfe363b318cc",
+    "value": "23.158.220.98"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "c0b8dfa0-acc4-5f24-89c4-379132d89c1c",
+    "value": "103.248.148.84"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "480b26dc-dec0-514c-af56-a4b1b06e5414",
+    "value": "203.160.133.172"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] KR finance (unattributed): Operator proxy during ARTEX activity",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": true,
+    "type": "ip-src",
+    "uuid": "6c447c4d-a14a-5fe8-9204-79a04428e6ee",
+    "value": "209.209.85.38"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] KR finance (unattributed): Likely LLM API proxy/reseller used to reach DeepSeek. Egress from your network is worth a look; not inherently malicious",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "domain",
+    "uuid": "58c36380-6223-5413-9459-86326fcbd6e5",
+    "value": "xcai.pro"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (CrowdStrike)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798215490",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "05914504-ab89-5cba-9fb6-f125468e4c3b",
+    "value": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-25",
+  "distribution": "3",
+  "info": "CrowdStrike: KR finance (unattributed)",
+  "publish_timestamp": "1798215490",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798215490",
+  "uuid": "371481e3-0295-57bf-93e7-143400838da5"
+ }
+}

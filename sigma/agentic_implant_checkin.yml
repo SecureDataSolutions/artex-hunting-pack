@@ -1,0 +1,25 @@
+title: Agentic Framework Implant Check-In URI
+id: 0c3a0f3d-3c0c-4f8e-8f43-6f0b5d2c9a22
+status: experimental
+description: Default Wisp C2 beacon path, and the task path of the bot from the PentestCode download-site campaign when used on TCP 408.
+references:
+    - https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
+    - https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
+author: Secure Data Solutions
+date: 2026-12-25
+tags:
+    - attack.command-and-control
+    - attack.t1071.001
+logsource:
+    product: zeek
+    service: http
+detection:
+    selection_wisp:
+        uri|re: '^/api/b/[^/?]+/beacon(\?|$)'
+    selection_task:
+        id.resp_p: 408
+        uri|startswith: '/task/'
+    condition: 1 of selection_*
+falsepositives:
+    - An internal API that happens to use the same path
+level: high

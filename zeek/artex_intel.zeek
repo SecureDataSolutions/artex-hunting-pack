@@ -20,13 +20,14 @@ export {
     const llm_sni_patterns = /(^|\.)(api\.deepseek\.com|open\.bigmodel\.cn|xcai\.pro)$/ &redef;
 }
 
-event ssl_established(c: connection)
+# Uses the client's hello, not a finished handshake, so blocked and failed attempts are reported too.
+event ssl_extension_server_name(c: connection, is_client: bool, names: string_vec)
     {
-    if ( ! c$ssl?$server_name ) return;
+    if ( ! is_client || |names| == 0 ) return;
     if ( c$id$orig_h !in server_nets ) return;
-    if ( llm_sni_patterns !in c$ssl$server_name ) return;
+    if ( llm_sni_patterns !in names[0] ) return;
     NOTICE([$note=LLM_API_From_Server, $conn=c,
-            $msg=fmt("Server %s reached LLM API %s", c$id$orig_h, c$ssl$server_name),
-            $identifier=cat(c$id$orig_h, c$ssl$server_name),
+            $msg=fmt("Server %s contacted LLM API %s", c$id$orig_h, names[0]),
+            $identifier=cat(c$id$orig_h, names[0]),
             $suppress_for=1hr]);
     }

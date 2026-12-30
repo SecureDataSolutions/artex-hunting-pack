@@ -1,0 +1,61 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Cinnabar Starling vs US policy organizations (Acronis): Exposed staging server running CyberStrikeAI and Xalgorix. Last task activity 2026-10-26, so recheck ownership before a long-lived block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-07-22T00:00:00.000000+00:00",
+    "last_seen": "2026-10-26T00:00:00.000000+00:00",
+    "timestamp": "1798596890",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "62580335-b097-5031-b09e-4b0b500b6abb",
+    "value": "82.29.53.133"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Acronis TRU)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798596890",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "67a922cb-035d-563c-a0bb-4c8a8db935bf",
+    "value": "https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Acronis TRU: Cinnabar Starling vs US policy organizations (Acronis)",
+  "publish_timestamp": "1798596890",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798596890",
+  "uuid": "1dc99174-3133-5835-ab8b-c5674d7d354d"
+ }
+}

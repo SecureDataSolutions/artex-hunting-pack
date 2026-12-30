@@ -82,3 +82,51 @@ AWSCloudTrail
      or (EventName == "SendCommand" and RequestParameters has "art18-")
      or (EventSource == "ec2.amazonaws.com" and UserAgent has "artx")
 | project TimeGenerated, EventName, UserIdentityArn, SourceIpAddress, UserAgent, RequestParameters
+
+
+// --- S7. One IP failing against several apps with bad secrets, then getting in (Microsoft, 2026-11-25)
+// 7000215 = invalid client secret, 7000222 = expired client secret. An agent works through a stolen
+// secret dump this way. Three different apps from one IP is already odd; a success after it is the hit.
+let window = 14d;
+let Failures = AADServicePrincipalSignInLogs
+    | where TimeGenerated > ago(window)
+    | where ResultType in ("7000215", "7000222")
+    | summarize FailedApps = dcount(AppId), LastFailure = max(TimeGenerated) by IPAddress
+    | where FailedApps >= 3;
+AADServicePrincipalSignInLogs
+| where TimeGenerated > ago(window)
+| where ResultType == "0"
+| join kind=inner Failures on IPAddress
+| where TimeGenerated > LastFailure
+| summarize FirstSuccess = min(TimeGenerated), SignIns = count(), Apps = make_set(ServicePrincipalName, 20)
+            by IPAddress, FailedApps
+| order by FirstSuccess asc
+
+
+// --- S8. Service principal mapping the tenant through Graph (Storm-3429, Microsoft 2026-12-22) ----
+// An integration account normally touches one or two directory areas. Three or more in half an hour is
+// reconnaissance. Needs MicrosoftGraphActivityLogs turned on in Entra diagnostic settings.
+MicrosoftGraphActivityLogs
+| where TimeGenerated > ago(14d)
+| where isnotempty(ServicePrincipalId) and RequestMethod == "GET" and ResponseStatusCode < 300
+| extend Path = tolower(tostring(parse_url(RequestUri).Path))
+| extend Area = case(Path has "users", "users", Path has "groups", "groups", Path has "directoryroles", "roles",
+                     Path has "applications", "applications", Path has "serviceprincipals", "servicePrincipals",
+                     Path has "organization", "tenant", Path has "devicemanagement", "intune", "")
+| where isnotempty(Area)
+| summarize Areas = dcount(Area), AreaList = make_set(Area), Calls = count(), Start = min(TimeGenerated)
+            by AppId, ServicePrincipalId, IPAddress, bin(TimeGenerated, 30m)
+| where Areas >= 3
+| order by Areas desc, Calls desc
+
+
+// --- S9. An application, not a person, adds a credential to another application (Storm-3429) ------
+AuditLogs
+| where TimeGenerated > ago(30d)
+| where OperationName has_any ("Add service principal credentials", "Certificates and secrets management")
+| extend ActorApp = tostring(InitiatedBy.app.displayName), ActorUser = tostring(InitiatedBy.user.userPrincipalName)
+| where isnotempty(ActorApp) and isempty(ActorUser)
+| extend Target = tostring(TargetResources[0].displayName)
+| where Target != ActorApp
+| project TimeGenerated, ActorApp, Target, OperationName, CorrelationId
+| order by TimeGenerated desc
