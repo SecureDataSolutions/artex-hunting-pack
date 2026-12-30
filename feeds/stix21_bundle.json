@@ -17481,6 +17481,396 @@
    "spec_version": "2.1",
    "type": "indicator",
    "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI AWS intrusion hosts (Elastic): Source of the EC2 user-data calls in Elastic's AWS intrusion; ran CyberStrikeAI, ARTEX and PentAGI consoles. Consoles last seen Oct 2026 and Elastic says these IoCs are short-lived: use for retrospective searches of Sep-Oct 2026 logs only",
+   "external_references": [
+    {
+     "source_name": "Elastic Security Labs",
+     "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+    }
+   ],
+   "id": "indicator--3cb33c5b-9e72-55e1-813c-f9a0203856a5",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "cyberstrikeai-server"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "cyberstrikeai_server: 43.240.29.11",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '43.240.29.11']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-09-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI AWS intrusion hosts (Elastic): Same consoles as 43.240.29.11 and two shared SSH keys. Not seen in Elastic's AWS telemetry; short-lived per Elastic",
+   "external_references": [
+    {
+     "source_name": "Elastic Security Labs",
+     "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+    }
+   ],
+   "id": "indicator--4df540dc-0698-503c-8c7e-a0ef8ce2a004",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "cyberstrikeai-server"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "cyberstrikeai_server: 43.240.29.28",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '43.240.29.28']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI AWS intrusion hosts (Elastic): Linked to 43.240.29.28 by an identical page on 8090 and shared DNS; Ncat proxy and SOCKS5 suggest a relay role. Not seen in Elastic's AWS telemetry; short-lived per Elastic",
+   "external_references": [
+    {
+     "source_name": "Elastic Security Labs",
+     "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+    }
+   ],
+   "id": "indicator--1b7e1d49-e363-5e66-aa16-c20a4eb6e2aa",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "operator_infra: 43.240.29.33",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '43.240.29.33']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "CyberStrikeAI AWS intrusion hosts (Elastic): TLS certificate Elastic found on only four hosts (2026-10-09) and calls a high-confidence operator pivot. Unlike CN=CyberStrikeAI it is not a framework default",
+   "external_references": [
+    {
+     "source_name": "Elastic Security Labs",
+     "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+    }
+   ],
+   "id": "indicator--74861c16-2903-5626-b4c1-9a19f7ce993e",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tls-cert"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tls_cert: c49bd35ec9dc0eeadfda744b3eb294743d5d243554cda63d365c203f69e04b4c",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[x509-certificate:hashes.'SHA-256' = 'c49bd35ec9dc0eeadfda744b3eb294743d5d243554cda63d365c203f69e04b4c']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "LLM-agent-driven intrusions (HarfangLab): Agent source IP in case 3 (Oct 2026). HarfangLab assesses an LLM agent with high confidence but could not identify the framework",
+   "external_references": [
+    {
+     "source_name": "HarfangLab",
+     "url": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/"
+    }
+   ],
+   "id": "indicator--fbb08346-d829-5c5e-9401-8cc35c830b5a",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "attack-source"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "attack_source: 5.9.58.248",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '5.9.58.248']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "LLM-agent-driven intrusions (HarfangLab): Reverse shell listener on a VPS in case 4 (Nov 2026, PrestaShop card-data theft). In a VPN/datacenter range on the MISP warninglist, so confirm before blocking. LLM agent, framework not identified",
+   "external_references": [
+    {
+     "source_name": "HarfangLab",
+     "url": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/"
+    }
+   ],
+   "id": "indicator--c1bb7fe0-14bb-5434-9263-6d7ef3141537",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "c2"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "c2: 170.205.28.113",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '170.205.28.113']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "LLM-agent-driven intrusions (HarfangLab): Download server for the persistence script deep_persist_deploy.sh in case 4. The report does not say whether the domain is attacker-registered or a compromised site",
+   "external_references": [
+    {
+     "source_name": "HarfangLab",
+     "url": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/"
+    }
+   ],
+   "id": "indicator--bbf946db-75ce-5792-a078-5077c0e7d483",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "payload"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "payload: novaros.xyz",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'novaros.xyz']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "LLM-agent-driven intrusions (HarfangLab): IP address of novaros.xyz in case 4 (Nov 2026); may host other sites",
+   "external_references": [
+    {
+     "source_name": "HarfangLab",
+     "url": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/"
+    }
+   ],
+   "id": "indicator--9870c18e-cc9b-5e93-9d1d-78421d32d588",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "payload"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "payload: 196.251.122.150",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '196.251.122.150']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for a Magento config and backup file checker. One independent researcher; no shop shown compromised; trivially changed",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-7"
+    }
+   ],
+   "id": "indicator--c94dd506-c635-5d76-a929-2d5ea7553fdd",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tool_ua: Mozilla/5.0 (compatible; Recon/1.0)",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (compatible; Recon/1.0)']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-11-28T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for the WordPress version of its config file checker. One independent researcher; no shop shown compromised; trivially changed",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-7"
+    }
+   ],
+   "id": "indicator--2944f623-aace-5d8b-a3c1-27057ef28995",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tool_ua: Mozilla/5.0 (compatible; WP-Recon/1.0)",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (compatible; WP-Recon/1.0)']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-11-28T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for an early test script. One independent researcher; no shop shown compromised; trivially changed",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-7"
+    }
+   ],
+   "id": "indicator--6416d827-e0d8-5579-b51a-3274d3b7d813",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tool_ua: Mozilla/5.0 (compatible; recon test)",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (compatible; recon test)']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-11-28T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for its second CosmicSting (CVE-2024-34102) script. Exact match only: real Chrome sends a longer string. One independent researcher; no shop shown compromised; trivially changed",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-7"
+    }
+   ],
+   "id": "indicator--434fdb49-97eb-50a8-b043-866d686956c8",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tool_ua: Mozilla/5.0 Chrome/125",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 Chrome/125']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-30T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hermes Agent vs Magento shops (Agentic IR): Written by Hermes Agent for API and admin login attempts. Exact match only: real Chrome sends a longer string. One independent researcher; no shop shown compromised; trivially changed",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-7"
+    }
+   ],
+   "id": "indicator--c6e582e8-f8fb-5d5c-ba09-e7f74f9afb27",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-30T22:42:06.000Z",
+   "name": "tool_ua: Mozilla/5.0 Chrome/124",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 Chrome/124']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-11-28T00:00:00.000Z"
   }
  ],
  "type": "bundle"

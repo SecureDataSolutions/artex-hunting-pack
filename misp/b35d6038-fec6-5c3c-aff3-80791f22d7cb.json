@@ -1,0 +1,113 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] LLM-agent-driven intrusions (HarfangLab): Agent source IP in case 3 (Oct 2026). HarfangLab assesses an LLM agent with high confidence but could not identify the framework",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798670526",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "3839dcab-7d3f-55a5-a071-5d04f5597bbb",
+    "value": "5.9.58.248"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] LLM-agent-driven intrusions (HarfangLab): Reverse shell listener on a VPS in case 4 (Nov 2026, PrestaShop card-data theft). In a VPN/datacenter range on the MISP warninglist, so confirm before blocking. LLM agent, framework not identified",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798670526",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "b998dcf9-5aa9-5969-ac87-c541ad364725",
+    "value": "170.205.28.113"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] LLM-agent-driven intrusions (HarfangLab): Download server for the persistence script deep_persist_deploy.sh in case 4. The report does not say whether the domain is attacker-registered or a compromised site",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798670526",
+    "to_ids": false,
+    "type": "domain",
+    "uuid": "b8a962dc-4a0e-5745-b562-c369b66c7537",
+    "value": "novaros.xyz"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] LLM-agent-driven intrusions (HarfangLab): IP address of novaros.xyz in case 4 (Nov 2026); may host other sites",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798670526",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "f1d5dafd-ba32-5729-b3ba-b431aad715ce",
+    "value": "196.251.122.150"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (HarfangLab)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798670526",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "c3f41d13-4dc1-5a80-9b00-c331a439a391",
+    "value": "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "HarfangLab: LLM-agent-driven intrusions (HarfangLab)",
+  "publish_timestamp": "1798670526",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798670526",
+  "uuid": "b35d6038-fec6-5c3c-aff3-80791f22d7cb"
+ }
+}

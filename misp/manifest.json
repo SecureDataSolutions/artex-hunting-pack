@@ -363,6 +363,35 @@
   "threat_level_id": "2",
   "timestamp": "1798597905"
  },
+ "76e89353-a597-5831-ae2a-d84e0d162182": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Elastic Security Labs: CyberStrikeAI AWS intrusion hosts (Elastic)",
+  "threat_level_id": "2",
+  "timestamp": "1798670526"
+ },
  "7baa338f-2638-5a19-843a-17121e9c37d5": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -387,6 +416,27 @@
   "info": "Check Point Research: ARTEX cybercrime (Check Point)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "80d4e482-0534-5239-b78c-93fab85e65b1": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "Agentic Incident Response (Renzon Cruz): Hermes Agent vs Magento shops (Agentic IR)",
+  "threat_level_id": "2",
+  "timestamp": "1798670526"
  },
  "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5": {
   "Orgc": {
@@ -604,6 +654,27 @@
   "info": "SOCRadar: ARTEX vs US government networks (SOCRadar)",
   "threat_level_id": "2",
   "timestamp": "1798596880"
+ },
+ "b35d6038-fec6-5c3c-aff3-80791f22d7cb": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "info": "HarfangLab: LLM-agent-driven intrusions (HarfangLab)",
+  "threat_level_id": "2",
+  "timestamp": "1798670526"
  },
  "b7004053-6baf-5d0c-a70c-c20fb82fd441": {
   "Orgc": {
