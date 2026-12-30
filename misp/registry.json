@@ -189,11 +189,6 @@
   "sha256": "5ce828e00dbd6c41350b0d49f94265625a69d0f2ce962ae0944a0b3559c45662",
   "timestamp": 1798215490
  },
- "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/": {
-  "date": "2026-12-30",
-  "sha256": "59d8c4a057dcc58efd809b275f5502570ec0f0044de586ad5685bcfda485a32f",
-  "timestamp": 1798610157
- },
  "https://www.s-rminform.com/latest-thinking/artex-in-the-wild-lessons-from-responding-to-agentic-ai-attacks": {
   "date": "2026-12-25",
   "sha256": "d7064498fd055777485b03b923ffacd9aa5e4183d63c0b33190147c92c7773a4",

@@ -17336,36 +17336,6 @@
    "confidence": 50,
    "created": "2026-12-30T00:00:00.000Z",
    "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
-   "description": "PaperCut NG/MF zero-day chains (PaperCut): Outbound destination PaperCut lists as an IOC for attacked NG/MF Application Servers. Exact role not stated. PaperCut's advance notice describes the attacks as AI-generated; no framework named. In a VPN/datacenter range on the MISP warninglists: recheck ownership before blocking",
-   "external_references": [
-    {
-     "source_name": "PaperCut",
-     "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-    }
-   ],
-   "id": "indicator--dc88ea38-e378-5611-983a-b10a5d5d936d",
-   "indicator_types": [
-    "anomalous-activity"
-   ],
-   "labels": [
-    "hunt-only",
-    "operator-infra"
-   ],
-   "modified": "2026-12-30T05:55:57.000Z",
-   "name": "operator_infra: 89.124.117.240",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ],
-   "pattern": "[ipv4-addr:value = '89.124.117.240']",
-   "pattern_type": "stix",
-   "spec_version": "2.1",
-   "type": "indicator",
-   "valid_from": "2026-12-30T00:00:00.000Z"
-  },
-  {
-   "confidence": 50,
-   "created": "2026-12-30T00:00:00.000Z",
-   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
    "description": "CyberStrikeAI open directories (Agentic Incident Response): Modified CyberStrikeAI v1.7.24 server with open directory. Single independent researcher, who advises searching logs for 2026-12-20 to 2026-12-26 and not blocking permanently",
    "external_references": [
     {
