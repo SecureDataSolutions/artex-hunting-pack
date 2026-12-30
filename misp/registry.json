@@ -1,4 +1,9 @@
 {
+ "https://agenticir.si/100daysofaofs/day-7": {
+  "date": "2026-12-30",
+  "sha256": "9aa1342e6fd6f1fd40a1559e05af2a431cf13a0c2e401dddf404e3ca7843bc0d",
+  "timestamp": 1798661958
+ },
  "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/": {
   "date": "2026-12-25",
   "sha256": "919c7ed57c80b67cb5d66e728d7c9f1a860ad782928c487f560c4d4e3e30e52b",
@@ -53,6 +58,11 @@
   "date": "2026-12-25",
   "sha256": "fd450284c7aefb6bb1db7132ed36286f3501c97805dd082fadbcbed286e4fa40",
   "timestamp": 1798215490
+ },
+ "https://harfanglab.io/insidethelab/same-techniques-new-tempo-lessons-from-ai-driven-intrusions/": {
+  "date": "2026-12-30",
+  "sha256": "8e049f7b28befc1406310646263e14f64da83ebecf35599150a1ecbe17454128",
+  "timestamp": 1798661958
  },
  "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers": {
   "date": "2026-12-30",
@@ -123,6 +133,11 @@
   "date": "2026-12-25",
   "sha256": "fd8f477f44427640577767fbbb795fb8eaae122f7089bd51fc3c593883f92ce9",
   "timestamp": 1798215490
+ },
+ "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure": {
+  "date": "2026-12-30",
+  "sha256": "67bd0f0252cf52db0fc6b26cb05c0e259c871d5acf43829e166fc36e9c6497bd",
+  "timestamp": 1798661958
  },
  "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign": {
   "date": "2026-12-25",

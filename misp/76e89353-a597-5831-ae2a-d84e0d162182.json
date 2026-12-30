@@ -1,0 +1,126 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CyberStrikeAI AWS intrusion hosts (Elastic): Source of the EC2 user-data calls in Elastic's AWS intrusion; ran CyberStrikeAI, ARTEX and PentAGI consoles. Consoles last seen Oct 2026 and Elastic says these IoCs are short-lived: use for retrospective searches of Sep-Oct 2026 logs only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-09-30T00:00:00.000000+00:00",
+    "last_seen": "2026-10-16T00:00:00.000000+00:00",
+    "timestamp": "1798661958",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "971c8779-d07b-59c0-ba24-6fe62b7bc896",
+    "value": "43.240.29.11"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CyberStrikeAI AWS intrusion hosts (Elastic): Same consoles as 43.240.29.11 and two shared SSH keys. Not seen in Elastic's AWS telemetry; short-lived per Elastic",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-09T00:00:00.000000+00:00",
+    "timestamp": "1798661958",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a516ebce-a98f-5d22-b7b2-54bc83c91682",
+    "value": "43.240.29.28"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CyberStrikeAI AWS intrusion hosts (Elastic): Linked to 43.240.29.28 by an identical page on 8090 and shared DNS; Ncat proxy and SOCKS5 suggest a relay role. Not seen in Elastic's AWS telemetry; short-lived per Elastic",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-03T00:00:00.000000+00:00",
+    "timestamp": "1798661958",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "84172085-9e01-504f-a3ce-67c47baf6bdf",
+    "value": "43.240.29.33"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] CyberStrikeAI AWS intrusion hosts (Elastic): TLS certificate Elastic found on only four hosts (2026-10-09) and calls a high-confidence operator pivot. Unlike CN=CyberStrikeAI it is not a framework default",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-10-09T00:00:00.000000+00:00",
+    "timestamp": "1798661958",
+    "to_ids": false,
+    "type": "x509-fingerprint-sha256",
+    "uuid": "b6b72422-6c0c-5ebf-96ba-497705d145b0",
+    "value": "c49bd35ec9dc0eeadfda744b3eb294743d5d243554cda63d365c203f69e04b4c"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Elastic Security Labs)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798661958",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "0d932f52-1e12-5afe-be2c-8687c1e1d512",
+    "value": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"PentAGI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-30",
+  "distribution": "3",
+  "info": "Elastic Security Labs: CyberStrikeAI AWS intrusion hosts (Elastic)",
+  "publish_timestamp": "1798661958",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798661958",
+  "uuid": "76e89353-a597-5831-ae2a-d84e0d162182"
+ }
+}
