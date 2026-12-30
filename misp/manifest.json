@@ -68,7 +68,7 @@
   "date": "2026-12-25",
   "info": "Wiz Research: ARTEX agentic attacks in the wild (Wiz)",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "331b4376-477a-5af2-8e37-ffca18c7c5d2": {
   "Orgc": {
@@ -227,7 +227,7 @@
   "date": "2026-12-25",
   "info": "CrowdStrike: VAPOR PANDA",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "75d68c0f-989d-52fc-9bbd-730f39570b17": {
   "Orgc": {
@@ -256,7 +256,7 @@
   "date": "2026-12-25",
   "info": "Brandefense (Odin): White-labeled AI offense exposure (Brandefense)",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "7baa338f-2638-5a19-843a-17121e9c37d5": {
   "Orgc": {
@@ -352,7 +352,7 @@
   "date": "2026-12-25",
   "info": "Stormshield CTI: exploit_agent operator (GTIG name) running ARTEX",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "9e03797c-fb8f-5b5c-a435-9cca10974d9e": {
   "Orgc": {
@@ -427,7 +427,7 @@
   "date": "2026-12-25",
   "info": "Microsoft: Storm-3358 (finance)",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "aae67efc-7149-5215-99a9-1b5d340dd1d4": {
   "Orgc": {
@@ -527,7 +527,7 @@
   "date": "2026-12-25",
   "info": "Corelight: ARTEX / WISP delivery (Corelight) (+2 more)",
   "threat_level_id": "2",
-  "timestamp": "1798215490"
+  "timestamp": "1798597905"
  },
  "c6333b51-b669-5ede-90d6-a61b63d2c1be": {
   "Orgc": {
