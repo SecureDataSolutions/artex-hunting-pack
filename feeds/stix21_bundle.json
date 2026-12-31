@@ -17481,6 +17481,1206 @@
    "spec_version": "2.1",
    "type": "indicator",
    "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Numa agent crew vs HaloPSA (Lupovis): Numa AI agent harness operator machine; probed a hosted HaloPSA tenant without credentials. Lupovis obtained files from it on Dec 4 and advises blocking it",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+    }
+   ],
+   "id": "indicator--96d7714b-ab46-5495-8a02-a47d11c7b7ed",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "operator-infra"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "operator_infra: 85.193.68.77",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '85.193.68.77']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Numa agent crew vs HaloPSA (Lupovis): Numa agent user agent. Match as a case-insensitive substring: Lupovis says to look for it in any spelling. Trivially changed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+    }
+   ],
+   "id": "indicator--0418861c-82d8-5581-aac3-8c8d88cfa22e",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "tool_ua: NumaPentest",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'NumaPentest']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): Ransomware operator VPS: SOCKS relay on 80/443/8443/12198, payloads on 8080/8888/18078/18080, SSH on 18045. ARTEX labels in the operator tooling; logs run to Dec 16",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--d5b7f545-cfba-5e1d-8a8b-17491d35fb9d",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "c2"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "c2: 45.61.137.19",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '45.61.137.19']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): Attacker-run Velociraptor console used to control implants. The name imitates a security vendor",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--3f23aea1-58b6-57ed-979e-cd84f6ae9c0e",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "c2"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "c2: console.rapidseven.org",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 'console.rapidseven.org']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (80,896 bytes, port 8080 copy). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--8728faff-47c6-5fdc-b460-53d0d8a0936e",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: c74d143b3aa8ecc20400aacc5c4e2bea2ff093bba760c47ad1756b19f4eb9583",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'c74d143b3aa8ecc20400aacc5c4e2bea2ff093bba760c47ad1756b19f4eb9583']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (port 18080 copy). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--737f31ff-b2d6-51f7-878e-5f40765b69e8",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 8fd43f6a7e73749fdb8b72ccca46e5a84820893b019a6d3eb0fb2aa1a0460159",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '8fd43f6a7e73749fdb8b72ccca46e5a84820893b019a6d3eb0fb2aa1a0460159']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (port 8888 copy). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--0d49e6ac-ec73-5c73-93de-625a13c2fcd0",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: f4d1856822138f031c14145ec0b3a1d75cbe6c965a8e48efbdcbe0e297e9151d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'f4d1856822138f031c14145ec0b3a1d75cbe6c965a8e48efbdcbe0e297e9151d']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (artex3708 folder copy). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--fe7c4d29-cc9d-5d64-92cf-66da070d88a1",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 8bf127172fe83d87a435c8387457c8b6e464ed261897b265d5826b3299154d97",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '8bf127172fe83d87a435c8387457c8b6e464ed261897b265d5826b3299154d97']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_win_h.exe hardened Windows encryptor build (80,927 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--ac8a44c4-6645-507f-86b1-55fbe3916fee",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: d3e7ade9d4af9dc6c6ba9cf4e91707bf7f5477926e44f482d78829c2f9351b16",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'd3e7ade9d4af9dc6c6ba9cf4e91707bf7f5477926e44f482d78829c2f9351b16']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): e_esxi.out ESXi encryptor (996,000 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--b73f63a8-6a4c-518e-a61c-6a5be9420c2d",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 7cb9fe8e09a1eefd6c59d1fe1f08262af5a05b98c347dedf74d20a9ec4e44f8d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '7cb9fe8e09a1eefd6c59d1fe1f08262af5a05b98c347dedf74d20a9ec4e44f8d']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): ForceIO.exe driver-based AV killer (211,278 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--e9ebe67a-7ace-5470-8ab0-69b51f394186",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 5bc05e7e848d8a0cc6c326cc066070d60c1968423523ef786dd6bf1cf68a6dbf",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '5bc05e7e848d8a0cc6c326cc066070d60c1968423523ef786dd6bf1cf68a6dbf']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): ForceIO.exe driver-based AV killer (drill kit copy). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--4571449d-ff28-5db0-83b3-1633e286d04f",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 89ec110db0b40fdb8035f21d524276a32222a8d41fd909187026819c9af37f35",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '89ec110db0b40fdb8035f21d524276a32222a8d41fd909187026819c9af37f35']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): fio_2.exe, ForceIO AV killer renamed. Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--bd26e5d5-e19a-554b-9f0e-22992eeed213",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 95a2a81e09b6ac8b27bd803ad36545a145704efbf851f3a1ecd6e484239cfd20",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '95a2a81e09b6ac8b27bd803ad36545a145704efbf851f3a1ecd6e484239cfd20']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): downloader.bin .NET stager loaded through NemesIIS (CVE-2026-142748). Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--9ee1457d-3d92-5381-91d7-03ed6bbdaef3",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: ccb7f0faad9284a6ad7f988d3527effa04e6baa919834053e03d1e38b95acd61",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'ccb7f0faad9284a6ad7f988d3527effa04e6baa919834053e03d1e38b95acd61']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): samradduser.bin, assembly that creates a local admin. Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--f4daa68f-58af-5f16-8ab2-577669a35acc",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 20c9f3625e5c9779c7cff073a76b527e5aa75ed8439d4fde18404ce3c634860b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '20c9f3625e5c9779c7cff073a76b527e5aa75ed8439d4fde18404ce3c634860b']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): wolfMemShell.bin IceScorpion memory shell. Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--5bd833f9-e3f6-51e3-ad64-8c55574a53de",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 0e8279ac50a5cecfda50cdc55c901ae69ff201b852493e5abbe8915062f7bfd9",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '0e8279ac50a5cecfda50cdc55c901ae69ff201b852493e5abbe8915062f7bfd9']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): lpe.bin BadPotato privilege escalation wrapper. Recovered from the operator server; delivery to a victim not confirmed",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--1df03f86-4806-5016-8d75-7c0d29fed756",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "malware: 7d32b92b4ac17f5132fff42285476db8b473dff351d4424ba1a33c3c15c02456",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '7d32b92b4ac17f5132fff42285476db8b473dff351d4424ba1a33c3c15c02456']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX ransomware operation (Lupovis): ve2.msi Velociraptor installer as the attacker deployed it. Velociraptor is a legitimate DFIR tool and the post does not say whether this build is customized, so hunt only",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+    }
+   ],
+   "id": "indicator--0511005a-75ce-5ef8-b216-4c6103b38c52",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "loader-host"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "loader_host: 495215f9b6e0c12214086daafa7ed82087b1dab72217580ba9b48f92c86aaaa6",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '495215f9b6e0c12214086daafa7ed82087b1dab72217580ba9b48f92c86aaaa6']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs VPN gateway decoy (Lupovis): ARTEX console (8787/tcp, AS402169) that ran a 19-hour session against a decoy. Seen one morning in November, exact day not published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+    }
+   ],
+   "id": "indicator--31a4d5d8-a091-5933-99c2-ad9ee7bf6952",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "artex-server"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "artex_server: 186.244.215.55",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '186.244.215.55']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+    }
+   ],
+   "id": "indicator--07cd1903-0f84-5f39-b741-3b56ec4eeb43",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "tool_ua: ARTX1384-whd-fp/1.0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'ARTX1384-whd-fp/1.0']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+    }
+   ],
+   "id": "indicator--c10afaa7-33eb-52af-9b79-95deb3d62df0",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "tool_ua: ArtxRecon/1.0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'ArtxRecon/1.0']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+    }
+   ],
+   "id": "indicator--c7e9303d-074b-51af-bc59-785f0ba00366",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "tool_ua: Mozilla/5.0 (artex-i1086)",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'Mozilla/5.0 (artex-i1086)']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+    }
+   ],
+   "id": "indicator--4a53c8ff-9ddf-5e38-8765-f8a719f5bafd",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "tool-ua"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "tool_ua: ARTEX-FastLane/1.0",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'ARTEX-FastLane/1.0']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "AI-assisted ActiveMQ and Alfresco intrusion (Lupovis): Operator server: payloads on 8000, reverse shells on 8888/8891/8892, LDAP callback on 1389. AI agent use is inferred by Lupovis from the command style; no framework or model identified",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/activemq-ai-agent-alfresco-before-cve-2026-149118"
+    }
+   ],
+   "id": "indicator--a166c9ba-a2d5-50df-8804-db308b13a01a",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "c2"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "c2: 103.22.183.71",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '103.22.183.71']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): IoT botnet payload host and C2 run by a Hermes Agent operator. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--666a27ca-1e4e-508a-b6a3-9368661dd521",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "c2"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "c2: 179.43.191.213",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '179.43.191.213']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Payload host of the Hermes-assisted IoT botnet operator. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--9500a175-4bf2-5f38-b0cf-6310fbc87f5a",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "payload"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "payload: 209.99.190.80",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '209.99.190.80']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Payload host of the Hermes-assisted IoT botnet operator. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--7670bf49-c04a-571c-90d3-918a4772c1e4",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "payload"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "payload: 209.99.188.124",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '209.99.188.124']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a crew taking over exposed Docker, Redis and Elasticsearch to mine Monero. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--8de07efd-88cc-507b-979d-a8b347767f36",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "operator_infra: 213.136.79.115",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '213.136.79.115']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a carding operation. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--fb9f978a-c197-5dc3-a507-0a60f6dd1255",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "operator_infra: 177.52.161.113",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '177.52.161.113']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a phishing and payment-fraud operation. No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--e5a3d545-7bbf-5bf1-901c-fb8eb9086a1e",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "operator_infra: 198.44.116.184",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '198.44.116.184']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a web-exploitation operator (ThinkCMF). No last-seen date published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+    }
+   ],
+   "id": "indicator--c5537ff3-3cd4-5403-b99d-63d28124c19c",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "operator_infra: 122.10.20.5",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '122.10.20.5']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): Data extraction server named in the operator inventory of Nov 13. No later sighting published, so may be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--e74ef9bc-cb62-50f0-8329-08e9be29befd",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "exfil"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "exfil: 91.210.146.155",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '91.210.146.155']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-13T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): Authenticated HTTP proxy (41449/tcp) used for target traffic from Oct 2. May be reassigned",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--9ec1d962-968a-5808-aa61-de456e0debd0",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "proxy"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "proxy: 23.182.129.33",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '23.182.129.33']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): Commercial VPN exit, Frankfurt, used for supplier logins. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--84fe6f18-4322-5ef8-94ba-fe548060faa1",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 146.70.117.77",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '146.70.117.77']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-11-13T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--9aa52002-09e9-5d1f-8d50-4d7869132744",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 169.150.198.81",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '169.150.198.81']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--b78dd3fb-a7a1-5cab-85d1-9bfc1945614a",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 194.127.165.232",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '194.127.165.232']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--a780e912-5d13-5f01-b4db-6623e6460004",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 23.234.80.84",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '23.234.80.84']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--9643526c-a556-5a72-b447-6de403bb9f9e",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 23.234.82.122",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '23.234.82.122']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--e25313bd-fa58-516e-ac92-9dbc490b24c8",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "vpn-exit"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "vpn_exit: 23.234.83.49",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '23.234.83.49']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-02T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2026-12-31T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "HexStrike AI vs food multinational (Lupovis): One exit of a rotating ISP proxy pool. Lupovis says to expect unrelated traffic: do not block",
+   "external_references": [
+    {
+     "source_name": "Lupovis",
+     "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+    }
+   ],
+   "id": "indicator--a00620f6-a39d-5fa0-93ad-1c5aa7217209",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "proxy"
+   ],
+   "modified": "2026-12-31T20:29:56.000Z",
+   "name": "proxy: 143.105.75.157",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '143.105.75.157']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-07T00:00:00.000Z"
   }
  ],
  "type": "bundle"

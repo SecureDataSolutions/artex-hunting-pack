@@ -1,0 +1,224 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): Data extraction server named in the operator inventory of Nov 13. No later sighting published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-13T00:00:00.000000+00:00",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "17ad7964-1d42-55c7-8018-203a1e11c1de",
+    "value": "91.210.146.155"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): Authenticated HTTP proxy (41449/tcp) used for target traffic from Oct 2. May be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "ec07be1e-ce39-5fa6-916b-3dbd87d6a4be",
+    "value": "23.182.129.33"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): Commercial VPN exit, Frankfurt, used for supplier logins. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-11-13T00:00:00.000000+00:00",
+    "last_seen": "2026-11-13T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "18d5ba2b-88fd-5cb9-92f8-6334c6e81020",
+    "value": "146.70.117.77"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "875cd676-af4a-5bb3-ae9e-f68fc8170e8c",
+    "value": "169.150.198.81"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "8aaaad90-ece0-5791-a79e-4beabbe83930",
+    "value": "194.127.165.232"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "fefa175f-d7bc-52bb-b75d-618fc7f553cb",
+    "value": "23.234.80.84"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "16d819c2-24d3-59f5-8a6b-0b2d43ad6cb7",
+    "value": "23.234.82.122"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): VPN exit used by the operator. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-02T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "81d0299d-7a8e-5bf9-ba72-9eb9d6e9ba90",
+    "value": "23.234.83.49"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] HexStrike AI vs food multinational (Lupovis): One exit of a rotating ISP proxy pool. Lupovis says to expect unrelated traffic: do not block",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-07T00:00:00.000000+00:00",
+    "last_seen": "2026-10-07T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-src",
+    "uuid": "6dd0c1d8-e6eb-5907-a8ef-fd168bf83237",
+    "value": "143.105.75.157"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "235d8e94-a07a-5cb4-857c-31712b70d9b6",
+    "value": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: HexStrike AI vs food multinational (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "90178d95-341e-5807-8754-af0157ab8105"
+ }
+}

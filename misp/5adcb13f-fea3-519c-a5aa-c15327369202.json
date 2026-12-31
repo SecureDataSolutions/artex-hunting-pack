@@ -1,0 +1,79 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Numa agent crew vs HaloPSA (Lupovis): Numa AI agent harness operator machine; probed a hosted HaloPSA tenant without credentials. Lupovis obtained files from it on Dec 4 and advises blocking it",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-02T00:00:00.000000+00:00",
+    "last_seen": "2026-12-04T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "c51b7eee-d68b-59d2-b680-a20502c9b61d",
+    "value": "85.193.68.77"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Numa agent crew vs HaloPSA (Lupovis): Numa agent user agent. Match as a case-insensitive substring: Lupovis says to look for it in any spelling. Trivially changed",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "7b557eaa-c2d2-5257-b950-1560c18fac52",
+    "value": "NumaPentest"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "caaf8bb6-4744-5948-998e-131c12b2f0c8",
+    "value": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: Numa agent crew vs HaloPSA (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "5adcb13f-fea3-519c-a5aa-c15327369202"
+ }
+}

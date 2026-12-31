@@ -204,6 +204,27 @@
   "threat_level_id": "2",
   "timestamp": "1798215490"
  },
+ "44ac1cf4-caf1-527f-89ef-ad2bd7178caa": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: Criminal Hermes Agent operators (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
+ },
  "45e6862f-bc43-5a52-b3a1-c0ab01ad0f3d": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -291,6 +312,27 @@
   "info": "Agentic Incident Response (Renzon Cruz): CyberStrikeAI open directories (Agentic Incident Response)",
   "threat_level_id": "2",
   "timestamp": "1798610157"
+ },
+ "5adcb13f-fea3-519c-a5aa-c15327369202": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: Numa agent crew vs HaloPSA (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
  },
  "5d0f392e-d0af-5d91-990b-3e265e3e3f95": {
   "Orgc": {
@@ -387,6 +429,31 @@
   "info": "Check Point Research: ARTEX cybercrime (Check Point)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "90178d95-341e-5807-8754-af0157ab8105": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"HexStrike AI\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: HexStrike AI vs food multinational (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
  },
  "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5": {
   "Orgc": {
@@ -629,6 +696,52 @@
   "info": "Hunt.io: Aerospace/defense supplier targeting (Hunt.io)",
   "threat_level_id": "2",
   "timestamp": "1798598383"
+ },
+ "b723bfc4-69ce-5a29-bcde-ce2d2ff0a655": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: AI-assisted ActiveMQ and Alfresco intrusion (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
+ },
+ "ba686c46-b648-55f9-b2ea-11b3a8572c11": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: ARTEX ransomware operation (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
  },
  "bcc2b7b6-be84-5fad-826e-14d56e4099bd": {
   "Orgc": {
@@ -892,6 +1005,31 @@
   "info": "Microsoft: ARTEX exposed-secrets abuse (Microsoft)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "dff39bb4-8d7c-5405-8d2a-ca4714eacf02": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "info": "Lupovis: ARTEX vs VPN gateway decoy (Lupovis)",
+  "threat_level_id": "2",
+  "timestamp": "1798748996"
  },
  "e091f17d-eea6-589d-835e-0d998105a069": {
   "Orgc": {

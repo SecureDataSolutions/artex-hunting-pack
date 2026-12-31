@@ -1,0 +1,135 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs VPN gateway decoy (Lupovis): ARTEX console (8787/tcp, AS402169) that ran a 19-hour session against a decoy. Seen one morning in November, exact day not published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "74ed49ac-b4e0-5cfb-a7d4-eba2315d4a26",
+    "value": "186.244.215.55"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "ad3c68f3-84eb-510f-a3e8-90ff17f07794",
+    "value": "ARTX1384-whd-fp/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "6e82fe1a-8bc3-593e-8c37-b85dee775899",
+    "value": "ArtxRecon/1.0"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "1e0d1e4c-95d5-598d-b684-ee8fe185977b",
+    "value": "Mozilla/5.0 (artex-i1086)"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs VPN gateway decoy (Lupovis): User agent minted by an ARTEX agent during the session. Lupovis says these rotate: treat as an example of the artx/artex pattern, not a fixed string",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "user-agent",
+    "uuid": "bd833006-e817-5c35-b710-c100f07a8f77",
+    "value": "ARTEX-FastLane/1.0"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "e2e9b02c-8c7c-5fd1-83a1-693f6b696805",
+    "value": "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: ARTEX vs VPN gateway decoy (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "dff39bb4-8d7c-5405-8d2a-ca4714eacf02"
+ }
+}
