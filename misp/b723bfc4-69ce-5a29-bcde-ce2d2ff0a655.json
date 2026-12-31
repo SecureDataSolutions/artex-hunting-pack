@@ -1,0 +1,61 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] AI-assisted ActiveMQ and Alfresco intrusion (Lupovis): Operator server: payloads on 8000, reverse shells on 8888/8891/8892, LDAP callback on 1389. AI agent use is inferred by Lupovis from the command style; no framework or model identified",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-27T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "38774eb0-f3ef-526d-8df9-3467ad9213ba",
+    "value": "103.22.183.71"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "795c7acc-f84a-58f0-bf3e-52f851bce3fd",
+    "value": "https://www.lupovis.io/blog/activemq-ai-agent-alfresco-before-cve-2026-149118"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: AI-assisted ActiveMQ and Alfresco intrusion (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "b723bfc4-69ce-5a29-bcde-ce2d2ff0a655"
+ }
+}

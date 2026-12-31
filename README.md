@@ -8,7 +8,7 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 
 ## New in v2.0
 
-- **588 indicators from 44 public reports** (was 168). 148 are block-grade. The other 440 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
+- **628 indicators from 50 public reports** (was 168). 165 are block-grade. The other 463 are hunt-only on purpose: mostly VPN exits, shared cloud and scanners that would hurt you if you blocked them.
 - **A MISP feed you can subscribe to**, and a STIX 2.1 bundle. See [MISP and STIX](#misp-and-stix).
 - **Framework rules, not just addresses.** 20 Suricata rules and a Zeek package for how ARTEX, CyberStrikeAI, HexStrike-AI, Wisp and the PentestCode campaign's bot behave on the wire. They keep working when the IPs change, until an operator changes the defaults.
 - **`zeek/agentic_hunt.py`** searches the Zeek logs you already have. Nothing to install.
@@ -21,11 +21,11 @@ Offensive AI agent frameworks (ARTEX, CyberStrikeAI, PentAGI and others) are in 
 | Path | What it is | Drop it into |
 |---|---|---|
 | `iocs.csv` | Every indicator with source, campaign, confidence, first/last seen and a block vs. hunt-only action | Anything. This is the source of truth |
-| `feeds/edl_block_ipv4.txt` | 86 single IPs plus 22 CIDR blocks (250 addresses in two Check Point ARTEX C&C ranges), one per line | Palo Alto EDL, FortiGate External Threat Feed, Cisco FMC Security Intelligence |
+| `feeds/edl_block_ipv4.txt` | 89 single IPs plus 22 CIDR blocks (250 addresses in two Check Point ARTEX C&C ranges), one per line | Palo Alto EDL, FortiGate External Threat Feed, Cisco FMC Security Intelligence |
 | `feeds/edl_block_ipv4_ranges.txt` | Same block list, with the CIDR blocks written as first-last ranges (`38.11.173.1-38.11.173.125`) | Check Point Custom Intelligence Feed (its docs list hyphen ranges, not CIDR) or any feed that takes ranges |
-| `feeds/edl_block_domains.txt` | 22 published C2 and operator domains | DNS firewall / RPZ, proxy, URL EDL |
-| `feeds/hunt_only_ipv4.txt` | 372 IPs. **Do not block.** VPN exits, shared cloud addresses that rotate, and unattributed scan-observed hosts. Check the context column before acting | SIEM lookups |
-| `feeds/sha256.txt` | 37 file hashes. A legitimate GameHook binary used for side-loading is hunt-only and not in this list; see `iocs.csv` | EDR custom IOCs |
+| `feeds/edl_block_domains.txt` | 23 published C2 and operator domains | DNS firewall / RPZ, proxy, URL EDL |
+| `feeds/hunt_only_ipv4.txt` | 389 IPs. **Do not block.** VPN exits, shared cloud addresses that rotate, and unattributed scan-observed hosts. Check the context column before acting | SIEM lookups |
+| `feeds/sha256.txt` | 50 file hashes. A legitimate GameHook binary used for side-loading and an attacker-deployed Velociraptor installer are hunt-only and not in this list; see `iocs.csv` | EDR custom IOCs |
 | `feeds/stix21_bundle.json` | STIX 2.1 indicators with confidence, source and a block-and-hunt / hunt-only label | TAXII server, Sentinel TI upload, OpenCTI |
 | `misp/` | MISP feed: one event per source report | MISP, as a remote feed |
 | `feeds/artex_intel.dat` | Zeek Intel framework file | Zeek / Security Onion / Corelight |
@@ -156,6 +156,12 @@ Added in v2.0:
 - Corelight: https://corelight.com/blog/detecting-and-hunting-artex-with-corelight
 - CIRCL: https://www.circl.lu/blog/ai-agents-through-the-lens-of-a-network-telescope/
 - Elastic Security Labs: https://www.elastic.co/guide/en/security/8.19/potential-agentic-offensive-frameworks-user-agent.html
+- Lupovis: https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before
+- Lupovis: https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron
+- Lupovis: https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect
+- Lupovis: https://www.lupovis.io/blog/activemq-ai-agent-alfresco-before-cve-2026-149118
+- Lupovis: https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents
+- Lupovis: https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown
 - Detection details: [Elastic Security Labs](https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex), [Google GTIG](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks), [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/), [Andrea Palmieri, What 14 AI pentest tools give away](https://andpalmier.com/posts/agentic-frameworks-beyond-artex/)
 - Broader rule coverage across more frameworks: [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) (MIT)
 

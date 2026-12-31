@@ -1,0 +1,350 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): Ransomware operator VPS: SOCKS relay on 80/443/8443/12198, payloads on 8080/8888/18078/18080, SSH on 18045. ARTEX labels in the operator tooling; logs run to Dec 16",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "48651768-2310-5c32-9315-9fa5e04b130f",
+    "value": "45.61.137.19"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): Attacker-run Velociraptor console used to control implants. The name imitates a security vendor",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-11T00:00:00.000000+00:00",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "hostname",
+    "uuid": "371c7417-eb96-5c0a-9085-3abe0831b8bb",
+    "value": "console.rapidseven.org"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (80,896 bytes, port 8080 copy). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "f07ecbd5-251c-5ad9-b124-a6407142c82f",
+    "value": "c74d143b3aa8ecc20400aacc5c4e2bea2ff093bba760c47ad1756b19f4eb9583"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (port 18080 copy). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "14564928-6213-57d2-8b95-8d9147dcc2f8",
+    "value": "8fd43f6a7e73749fdb8b72ccca46e5a84820893b019a6d3eb0fb2aa1a0460159"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (port 8888 copy). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "c3f6aad3-34bf-58f7-b621-80825d939d8a",
+    "value": "f4d1856822138f031c14145ec0b3a1d75cbe6c965a8e48efbdcbe0e297e9151d"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_win.exe Windows encryptor (artex3708 folder copy). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "deaf03e7-4864-5527-9717-fa5df1d0526a",
+    "value": "8bf127172fe83d87a435c8387457c8b6e464ed261897b265d5826b3299154d97"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_win_h.exe hardened Windows encryptor build (80,927 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "2108373b-03a6-5e19-b0c4-fb7b7d39b991",
+    "value": "d3e7ade9d4af9dc6c6ba9cf4e91707bf7f5477926e44f482d78829c2f9351b16"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): e_esxi.out ESXi encryptor (996,000 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "859f6827-a755-5f89-aa34-5980db4d24a6",
+    "value": "7cb9fe8e09a1eefd6c59d1fe1f08262af5a05b98c347dedf74d20a9ec4e44f8d"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): ForceIO.exe driver-based AV killer (211,278 bytes). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "b9cc2543-569e-5c63-890f-659b5641740d",
+    "value": "5bc05e7e848d8a0cc6c326cc066070d60c1968423523ef786dd6bf1cf68a6dbf"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): ForceIO.exe driver-based AV killer (drill kit copy). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "7e5a332e-543c-5261-a44c-2ebb1355ffba",
+    "value": "89ec110db0b40fdb8035f21d524276a32222a8d41fd909187026819c9af37f35"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): fio_2.exe, ForceIO AV killer renamed. Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "33f0bd10-5d88-5cd9-9ddc-de1c9dcf07b0",
+    "value": "95a2a81e09b6ac8b27bd803ad36545a145704efbf851f3a1ecd6e484239cfd20"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): downloader.bin .NET stager loaded through NemesIIS (CVE-2026-142748). Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "9f99a1d6-a208-5499-bbce-a5ed11e698b1",
+    "value": "ccb7f0faad9284a6ad7f988d3527effa04e6baa919834053e03d1e38b95acd61"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): samradduser.bin, assembly that creates a local admin. Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "0ac37d94-f354-54bd-9538-db5fedbeef1b",
+    "value": "20c9f3625e5c9779c7cff073a76b527e5aa75ed8439d4fde18404ce3c634860b"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): wolfMemShell.bin IceScorpion memory shell. Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "ff70d058-7888-5a18-a484-add4214030c0",
+    "value": "0e8279ac50a5cecfda50cdc55c901ae69ff201b852493e5abbe8915062f7bfd9"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] ARTEX ransomware operation (Lupovis): lpe.bin BadPotato privilege escalation wrapper. Recovered from the operator server; delivery to a victim not confirmed",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "256314ad-8413-505c-93ae-257bd29fffc9",
+    "value": "7d32b92b4ac17f5132fff42285476db8b473dff351d4424ba1a33c3c15c02456"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] ARTEX ransomware operation (Lupovis): ve2.msi Velociraptor installer as the attacker deployed it. Velociraptor is a legitimate DFIR tool and the post does not say whether this build is customized, so hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "last_seen": "2026-12-16T00:00:00.000000+00:00",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "4423621d-8c23-5bac-b3c7-990b40e084fb",
+    "value": "495215f9b6e0c12214086daafa7ed82087b1dab72217580ba9b48f92c86aaaa6"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "a4383eaf-aed9-529b-8721-158bdfe933a4",
+    "value": "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: ARTEX ransomware operation (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "ba686c46-b648-55f9-b2ea-11b3a8572c11"
+ }
+}

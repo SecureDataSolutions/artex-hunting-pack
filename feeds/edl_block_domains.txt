@@ -4,6 +4,7 @@ api-zt.newpayapp.com
 attacker-collector.com
 boss.jytian.cc.cd
 c.xs1.ccwu.cc
+console.rapidseven.org
 data-zt.newpayapp.com
 gdp.gasjy.kdns.fr
 gds.gasjy.kdns.fr

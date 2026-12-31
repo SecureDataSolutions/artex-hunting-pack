@@ -1,0 +1,167 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): IoT botnet payload host and C2 run by a Hermes Agent operator. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "63860bbb-28ac-56f1-bf21-3fff3c8500e8",
+    "value": "179.43.191.213"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Payload host of the Hermes-assisted IoT botnet operator. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "6c736244-7ab7-5443-8b2f-83fd81019388",
+    "value": "209.99.190.80"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Payload host of the Hermes-assisted IoT botnet operator. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "5eebed8f-3321-5eb0-9784-93419e2506f9",
+    "value": "209.99.188.124"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a crew taking over exposed Docker, Redis and Elasticsearch to mine Monero. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "62f7010d-6e6e-5166-b579-0044a9ecdb54",
+    "value": "213.136.79.115"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a carding operation. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "2a8245b2-d70c-5e62-beaa-3432e1103765",
+    "value": "177.52.161.113"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a phishing and payment-fraud operation. No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9823eb74-6d7e-559c-9cbf-a365df0ca585",
+    "value": "198.44.116.184"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Criminal Hermes Agent operators (Lupovis): Hermes Agent server of a web-exploitation operator (ThinkCMF). No last-seen date published, so may be reassigned",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "595bca30-42e2-503f-bd72-c4021e9b8965",
+    "value": "122.10.20.5"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Lupovis)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798748996",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "72f4b512-440a-5e54-a385-edc84cf50205",
+    "value": "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2026-12-31",
+  "distribution": "3",
+  "info": "Lupovis: Criminal Hermes Agent operators (Lupovis)",
+  "publish_timestamp": "1798748996",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798748996",
+  "uuid": "44ac1cf4-caf1-527f-89ef-ad2bd7178caa"
+ }
+}

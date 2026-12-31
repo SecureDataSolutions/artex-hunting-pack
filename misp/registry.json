@@ -159,6 +159,36 @@
   "sha256": "edaa4df54d242be16fec557ba87b6632cdabbce6bba66a3e4789ac4e9f8f55f5",
   "timestamp": 1798215490
  },
+ "https://www.lupovis.io/blog/activemq-ai-agent-alfresco-before-cve-2026-149118": {
+  "date": "2026-12-31",
+  "sha256": "2eae4709820074420cc9f5b6adab529676cb9dcdfb38b7b5802f710f5051bc55",
+  "timestamp": 1798748996
+ },
+ "https://www.lupovis.io/blog/ai-agent-lost-foothold-ransomware-cron": {
+  "date": "2026-12-31",
+  "sha256": "58980ea8b863590228fbcf88820d4f17b7cca7cddf0a4a9090f593960976c762",
+  "timestamp": 1798748996
+ },
+ "https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect": {
+  "date": "2026-12-31",
+  "sha256": "510122c73c81e6971b0f3794f6aba54e853c5f4519288c797bdd6dc6fc95405e",
+  "timestamp": 1798748996
+ },
+ "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown": {
+  "date": "2026-12-31",
+  "sha256": "6be23ea7a7f913ca2fa0387de5fd96a7bc08a820b9e9cdf5174b15ca814b0358",
+  "timestamp": 1798748996
+ },
+ "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before": {
+  "date": "2026-12-31",
+  "sha256": "eaf4ff0dd4687e1b5efef4bee65dd251ad80ba4883677dc28e9c648eca47a419",
+  "timestamp": 1798748996
+ },
+ "https://www.lupovis.io/blog/what-criminals-type-into-their-ai-agents": {
+  "date": "2026-12-31",
+  "sha256": "bc7440a86ad9f9cff91da3f26184b5f0107750ccc1e682367ce43ac242d803b2",
+  "timestamp": 1798748996
+ },
  "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/": {
   "date": "2026-12-25",
   "sha256": "41e09ddc9ea8fd986a52add22fdc297055e96cb90b1f19f05d4ae32ccf23e49d",
