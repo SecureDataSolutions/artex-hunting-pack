@@ -154,6 +154,31 @@
   "threat_level_id": "2",
   "timestamp": "1798215490"
  },
+ "3439d8b3-1138-5825-b7f6-ad8c027a9dcf": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "info": "Agentic Incident Response (Renzon Cruz): ARTEX open directory (Agentic Incident Response)",
+  "threat_level_id": "2",
+  "timestamp": "1798834735"
+ },
  "371481e3-0295-57bf-93e7-143400838da5": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -387,6 +412,31 @@
   "info": "Check Point Research: ARTEX cybercrime (Check Point)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "83047361-c2eb-5486-a519-dd99931438e8": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "info": "Palo Alto Unit 42: ARTEX vs online shops and card platforms (Unit 42)",
+  "threat_level_id": "2",
+  "timestamp": "1798834735"
  },
  "914bb3dd-c7fe-5d86-b737-0a60b43b6ed5": {
   "Orgc": {
@@ -972,6 +1022,31 @@
   "threat_level_id": "2",
   "timestamp": "1798215490"
  },
+ "f301e443-c22f-5087-9f8e-c21bd638b542": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "info": "InTheCyber: ARTEX via Ollama honeypot (InTheCyber)",
+  "threat_level_id": "2",
+  "timestamp": "1798834735"
+ },
  "f43b1fa7-b590-5cdf-adfd-bdd25e9f6b0b": {
   "Orgc": {
    "name": "Secure Data Solutions",
@@ -1050,5 +1125,26 @@
   "info": "S-RM: ARTEX IR cases (S-RM)",
   "threat_level_id": "2",
   "timestamp": "1798215490"
+ },
+ "ff044bb7-9029-566b-a4c9-d475dcc747ae": {
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "info": "Ransom-ISAC: Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC)",
+  "threat_level_id": "2",
+  "timestamp": "1798834735"
  }
 }

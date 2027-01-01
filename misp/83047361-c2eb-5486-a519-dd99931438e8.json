@@ -1,0 +1,225 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "aeab6b80-d1f3-5a88-ada0-f92739e824be",
+    "value": "45.61.137.16"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "cb16fc5b-f12d-5050-bc93-dbce6f1f33d3",
+    "value": "49.77.53.44"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "39e79c7c-fe8a-5538-8ba8-d361341d2e8e",
+    "value": "49.77.53.45"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a68c2089-13e9-5485-aa86-7917dc0af7d3",
+    "value": "49.77.53.54"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "a54cc861-cf50-5d00-9481-ed0a3b1aa815",
+    "value": "58.213.79.138"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "e69c2353-e48d-596b-9d8d-c7e34d1d764b",
+    "value": "101.33.238.141"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "010f04d0-f66c-5c03-9474-8e3b8c0c4812",
+    "value": "114.132.157.121"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "71a8f588-96a6-55f7-81c1-051882a1d6e8",
+    "value": "144.24.21.191"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-10-26T00:00:00.000000+00:00",
+    "last_seen": "2026-12-02T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "1553cdb0-d9f9-5573-8555-3da978c59c69",
+    "value": "183.206.17.252"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Palo Alto Unit 42)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "ffa82eb3-8f74-56f4-8881-81cc4f13651e",
+    "value": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "distribution": "3",
+  "info": "Palo Alto Unit 42: ARTEX vs online shops and card platforms (Unit 42)",
+  "publish_timestamp": "1798834735",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798834735",
+  "uuid": "83047361-c2eb-5486-a519-dd99931438e8"
+ }
+}

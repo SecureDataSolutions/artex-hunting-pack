@@ -1,0 +1,65 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX open directory (Agentic Incident Response): Open directory on 8123 holding an ARTEX database and web-traffic recording. Found Dec 30, gone Dec 31. Author has not confirmed attack traffic came from it",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-30T00:00:00.000000+00:00",
+    "last_seen": "2026-12-30T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "7dbe3256-d22f-5205-9d85-8e9e2b5d48fe",
+    "value": "138.124.79.108"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Agentic Incident Response (Renzon Cruz))",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "70b73ad6-f567-5132-ab56-8cd97492dea1",
+    "value": "https://agenticir.si/100daysofaofs/day-9"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "distribution": "3",
+  "info": "Agentic Incident Response (Renzon Cruz): ARTEX open directory (Agentic Incident Response)",
+  "publish_timestamp": "1798834735",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798834735",
+  "uuid": "3439d8b3-1138-5825-b7f6-ad8c027a9dcf"
+ }
+}

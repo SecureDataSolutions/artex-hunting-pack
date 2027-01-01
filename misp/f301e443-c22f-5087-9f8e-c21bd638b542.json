@@ -1,0 +1,99 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "47a05406-b08c-59fd-b76d-7b1d434a015c",
+    "value": "68.235.46.198"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "676ccebd-0276-5285-88a7-fdc1b9ce2aa2",
+    "value": "146.70.165.100"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"rarely-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "c2215e3d-56cd-5111-9dde-ec30694f6300",
+    "value": "138.199.43.73"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (InTheCyber)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "802bcfeb-4280-544a-93da-b1ba3d33bbd5",
+    "value": "https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   },
+   {
+    "colour": "#0088cc",
+    "name": "misp-galaxy:tool=\"ARTEX\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "distribution": "3",
+  "info": "InTheCyber: ARTEX via Ollama honeypot (InTheCyber)",
+  "publish_timestamp": "1798834735",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798834735",
+  "uuid": "f301e443-c22f-5087-9f8e-c21bd638b542"
+ }
+}
