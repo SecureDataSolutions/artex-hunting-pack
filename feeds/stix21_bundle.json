@@ -17481,6 +17481,1266 @@
    "spec_version": "2.1",
    "type": "indicator",
    "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock operator server: open directory of a CyberStrikeAI project on 8899, FortiGate exploit kit on 8777, login page on 8090 (AS403005)",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--e23b9e1d-9287-5ce7-95ee-90f60fd0c075",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "operator-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "operator_infra: 46.151.182.234",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '46.151.182.234']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Probable second Hyflock server: same login page on 8090, SMB name hyflocksupport, BeEF on 3000. Ransom-ISAC rates the link probable, not proven",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--84ceb9e0-b056-56e7-9d6d-9f0c538e2552",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "operator-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "operator_infra: 196.251.102.233",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '196.251.102.233']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock leak site on 9090. Hosting not described, and analysts visit it too, so hunt only",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--75ce323f-2425-5ec1-a006-9eb10d01f67f",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 217.8.202.136",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '217.8.202.136']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock affiliate and negotiation panel on 9090. Hosting not described and no dates published, so hunt only",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--757c93e1-4c74-5d5a-9b56-4fa32ff18695",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 135.136.74.165",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '135.136.74.165']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Cloud storage endpoint that received stolen data. Shared hosting: Ransom-ISAC says alert, do not block blindly",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--78d37c30-2159-5dff-9c77-c86a48265db9",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "exfil"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "exfil: s3.fi-hel-1.imprezahost.com",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[domain-name:value = 's3.fi-hel-1.imprezahost.com']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): mexcio-nishi-windows-x64.exe (mn.bin) encryptor, x64. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--c45915e9-3ff8-5e87-bbc9-4a8f5d9e7284",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 0e7cc2b2a5a658dea5548bdbf745d670c7cc8f29f2cd1cb9291202b1a9866928",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '0e7cc2b2a5a658dea5548bdbf745d670c7cc8f29f2cd1cb9291202b1a9866928']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): mexcio-nishi-windows-x86.exe (mn32.exe) encryptor, x86. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--c1d25164-71fc-5270-9c79-4025bcda8f0f",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 6e147bab2ffaddc17a6f73970d249cfab4b0e8aed4da0b83260381b575931b7b",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '6e147bab2ffaddc17a6f73970d249cfab4b0e8aed4da0b83260381b575931b7b']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): SysUtil-K7.exe Rust driver loader and process killer. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--8245b603-e47e-570e-ab77-e21c1d0579b0",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 1ff3cfb23be5ec39b000edb047b21d368113e306a7afdb4ae5c0fa47858aa866",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '1ff3cfb23be5ec39b000edb047b21d368113e306a7afdb4ae5c0fa47858aa866']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): k.exe .NET Defender killer with persistence. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--7ac7f626-b2a7-523b-8abe-9a1ecc0fee64",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: b17a9cfe2cb75c3a4fb2d82f3cb99d9d8ad03ec123bd910e71f7484803d39720",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'b17a9cfe2cb75c3a4fb2d82f3cb99d9d8ad03ec123bd910e71f7484803d39720']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m2m2.exe native K7 driver loader. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--549bc69c-caaa-5acd-8fe2-9a5040b9c782",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: dbdfa8b4fa34e7eb1d1f5467ac674993692d2031255ffcc2907f607388c66ec3",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'dbdfa8b4fa34e7eb1d1f5467ac674993692d2031255ffcc2907f607388c66ec3']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m2.exe early K7 driver loader. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--784e6aa0-4d75-535e-b1fc-62e63735aca6",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: cd05d80979894efe18aebadc06dbfab5a46d9083688f5d0f01d12560bba6a925",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'cd05d80979894efe18aebadc06dbfab5a46d9083688f5d0f01d12560bba6a925']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): dumplsass.exe LSASS dumper. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--cfc86ec7-04a7-5028-a04f-4a1aad33af90",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: b09f9323c6aae98caa216dc70e834a08a20ad912dbf64bfcf8273a7b7927c561",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'b09f9323c6aae98caa216dc70e834a08a20ad912dbf64bfcf8273a7b7927c561']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): pp.exe named-pipe privilege escalation. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--0a0305ff-39e8-5516-bdcc-016144b7906f",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 2625682f6144074ce4828cd7336839151e2329a382630d7cd4642909d04d1fcc",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '2625682f6144074ce4828cd7336839151e2329a382630d7cd4642909d04d1fcc']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): ib.exe DPAPI data access. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--61c86510-deae-5af3-a3ac-b2477cc30e6e",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 2804543ce2f13eff2358303c85dcf298bccda4f607bbe9aee5b3d54191247f44",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '2804543ce2f13eff2358303c85dcf298bccda4f607bbe9aee5b3d54191247f44']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.hta reconnaissance download. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--538d5d78-496e-5292-8184-f78c5c9a554d",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 2d36de88c1da1a7252541df39b4e36f4955ed62de1aa31a62eed4bb80ae84237",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '2d36de88c1da1a7252541df39b4e36f4955ed62de1aa31a62eed4bb80ae84237']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.ps1 file-share command backdoor. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--9dbdd9d2-28ab-5573-a81c-dfd96544b461",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: cc1b2d62b20fa97ccffa1806f11f07c7db2cf1d0886d96681c0e8799c299ad42",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'cc1b2d62b20fa97ccffa1806f11f07c7db2cf1d0886d96681c0e8799c299ad42']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.msi fake PrintFix installer, version 1. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--872a9be6-788c-5d50-b63f-4a90ed204134",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 257d018c2c79799378e455f82c878d6d0f1c0943a8aebfd5ba29745d46c8d2d1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '257d018c2c79799378e455f82c878d6d0f1c0943a8aebfd5ba29745d46c8d2d1']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): t.msi fake PrintFix installer, version 2. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--26d3d69c-4792-51da-b940-ead090e7961b",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 2554426ccc0ea2d1b54167b776fcf13d53fb4577fae4a601eb0e81c6a708d41f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '2554426ccc0ea2d1b54167b776fcf13d53fb4577fae4a601eb0e81c6a708d41f']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a2.msi fake PrintFix installer, version 3. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--f24e4ad2-3c11-5974-b862-3039b0f3dcb0",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 712722c2c8d1e4ea2cca5ad29d2a2cc326958155e9cf82ed9b9c0bd0bc8f6f05",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '712722c2c8d1e4ea2cca5ad29d2a2cc326958155e9cf82ed9b9c0bd0bc8f6f05']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 85,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): p6.exe .NET launcher inside the fake installers. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--215ff730-5c65-5624-88b9-b6eef11cca18",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 588339841e867725e4cea4680dabcc6593e7bd42d0463bfc64997d64e015eae1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '588339841e867725e4cea4680dabcc6593e7bd42d0463bfc64997d64e015eae1']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m4.exe registry tool for SAM and DPAPI_SYSTEM keys. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--4063e3cf-df79-53a1-a806-fd464a6a2911",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 9f8ddbecf07be3db1d4ca2a93bda08ba65ad52a529cea342906d3e3c65185e0f",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '9f8ddbecf07be3db1d4ca2a93bda08ba65ad52a529cea342906d3e3c65185e0f']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m5.exe registry tool, adds PolEKList. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--525af9fc-2871-5a71-9ed5-27b92d2181ea",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 4e8a1b67219fbdd650f9bf923d72c5ec6b7111dc76bfc38bf72ce4fd414e0378",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '4e8a1b67219fbdd650f9bf923d72c5ec6b7111dc76bfc38bf72ce4fd414e0378']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m6.exe registry tool, saves keys to files. Published from the Hyflock operator files",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--3af2e57d-98ff-5acf-b952-e478ffcb93aa",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "block-and-hunt",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 5a0e2622500ef8a7319aee2c9fcebd1d77db888e2e452b51efcc8ec34f6f7e02",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '5a0e2622500ef8a7319aee2c9fcebd1d77db888e2e452b51efcc8ec34f6f7e02']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): K7RKScan.sys (2015 build), vulnerable K7 antivirus driver abused to kill processes. Vendor file, so hunt only",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--ef02805f-b15f-583f-818e-9253c91de655",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): K7RKScan.sys (2025 build), vulnerable K7 antivirus driver abused to kill processes. Vendor file, so hunt only",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--35ee53c6-d1e9-505e-894a-1b563b2c6351",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 5c6ce55a85f5d4640bd1485a72d0812bc4f5188ee966c5fe334248a7175d9040",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '5c6ce55a85f5d4640bd1485a72d0812bc4f5188ee966c5fe334248a7175d9040']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): cs.exe Chisel tunnel. Public tool, not unique to this actor",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--d5d0b885-f79d-51ff-aafe-a05ded229342",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: d8090f5058db31956d0503d0e4c9e16504d58623ba481715609a8ff1303d6e72",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'd8090f5058db31956d0503d0e4c9e16504d58623ba481715609a8ff1303d6e72']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): PrintSpoofer64.exe (ps64.exe) privilege escalation. Public tool, not unique to this actor",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--8168aefd-32fa-599c-9abd-6fbb8e39b3d7",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): ysoserial.jar Java deserialization. Public tool, not unique to this actor",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--eca7f698-f12e-527c-8271-abb2b5172006",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 2c9bddd6a1a4ec66c1078ea97dacb61eb66d1c41aec7b6d21e3c72214ce170f1",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '2c9bddd6a1a4ec66c1078ea97dacb61eb66d1c41aec7b6d21e3c72214ce170f1']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): How_to_Restore_My_Files.txt ransom note. Text file, evidence rather than malware",
+   "external_references": [
+    {
+     "source_name": "Ransom-ISAC",
+     "url": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+    }
+   ],
+   "id": "indicator--8f6ed851-b1c5-5b7d-ba83-7db8f64067a5",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "malware"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "malware: 34f311201ec7bc31b77624e0e9d5e2ba53e91924c09959db4ba2505eb7245c36",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '34f311201ec7bc31b77624e0e9d5e2ba53e91924c09959db4ba2505eb7245c36']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX open directory (Agentic Incident Response): Open directory on 8123 holding an ARTEX database and web-traffic recording. Found Dec 30, gone Dec 31. Author has not confirmed attack traffic came from it",
+   "external_references": [
+    {
+     "source_name": "Agentic Incident Response (Renzon Cruz)",
+     "url": "https://agenticir.si/100daysofaofs/day-9"
+    }
+   ],
+   "id": "indicator--32093c3b-2925-5985-84c0-6c27b23eb185",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 138.124.79.108",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '138.124.79.108']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--72357887-cd2f-5512-a135-cba219625551",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 45.61.137.16",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '45.61.137.16']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--e5004726-b4d6-5856-b136-441523ed2fbd",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 49.77.53.44",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '49.77.53.44']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--a0486e8a-78f2-5698-959b-a04e45709b89",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 49.77.53.45",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '49.77.53.45']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--5ae0f784-5417-579c-8c10-36a79a891a23",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 49.77.53.54",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '49.77.53.54']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--748517f0-c548-5952-9c06-b63d03700605",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 58.213.79.138",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '58.213.79.138']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--d09eddde-23fe-5302-8f58-24e9ec2450c1",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 101.33.238.141",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '101.33.238.141']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--8dea175b-046f-55f1-b700-d40e1f942750",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 114.132.157.121",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '114.132.157.121']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--aa4c8e0c-770a-5ae0-aa46-faabf488ea24",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 144.24.21.191",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '144.24.21.191']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 50,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX vs online shops and card platforms (Unit 42): Listed by Unit 42 for an ARTEX operation against small online shops and card platforms. Role not stated. Dates are the activity window, not per address",
+   "external_references": [
+    {
+     "source_name": "Palo Alto Unit 42",
+     "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt"
+    }
+   ],
+   "id": "indicator--48b33e5b-d467-56f3-a02b-d112660139e0",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 183.206.17.252",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '183.206.17.252']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-10-26T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+   "external_references": [
+    {
+     "source_name": "InTheCyber",
+     "url": "https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313"
+    }
+   ],
+   "id": "indicator--b2d4ce3b-2367-51d6-b825-6b78e5bdda1b",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 68.235.46.198",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '68.235.46.198']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+   "external_references": [
+    {
+     "source_name": "InTheCyber",
+     "url": "https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313"
+    }
+   ],
+   "id": "indicator--a01eb769-062c-5995-81f3-ff64da489f76",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 146.70.165.100",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '146.70.165.100']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "confidence": 15,
+   "created": "2027-01-01T00:00:00.000Z",
+   "created_by_ref": "identity--df7834db-91b1-5a8c-a70d-cf9254b9d682",
+   "description": "ARTEX via Ollama honeypot (InTheCyber): In the IoC list of an Ollama honeypot report on ARTEX using the decoy as its model. Role not stated per address; may be a VPN or hosting exit",
+   "external_references": [
+    {
+     "source_name": "InTheCyber",
+     "url": "https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313"
+    }
+   ],
+   "id": "indicator--528ff31c-64b4-5c0b-b91b-864a80f5487e",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "labels": [
+    "hunt-only",
+    "observed-infra"
+   ],
+   "modified": "2027-01-01T20:18:55.000Z",
+   "name": "observed_infra: 138.199.43.73",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "pattern": "[ipv4-addr:value = '138.199.43.73']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2027-01-01T00:00:00.000Z"
   }
  ],
  "type": "bundle"

@@ -1,0 +1,567 @@
+{
+ "Event": {
+  "Attribute": [
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock operator server: open directory of a CyberStrikeAI project on 8899, FortiGate exploit kit on 8777, login page on 8090 (AS403005)",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-11T00:00:00.000000+00:00",
+    "last_seen": "2026-12-27T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "ip-dst",
+    "uuid": "d4337095-7119-5c7e-99b8-8dae15addba2",
+    "value": "46.151.182.234"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Probable second Hyflock server: same login page on 8090, SMB name hyflocksupport, BeEF on 3000. Ransom-ISAC rates the link probable, not proven",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "first_seen": "2026-12-23T00:00:00.000000+00:00",
+    "last_seen": "2026-12-28T00:00:00.000000+00:00",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "3f0ef86b-5505-5edb-b2fe-a9239eca55bf",
+    "value": "196.251.102.233"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock leak site on 9090. Hosting not described, and analysts visit it too, so hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "9f456353-ef1d-5a76-9bba-644cecfcc68e",
+    "value": "217.8.202.136"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Hyflock affiliate and negotiation panel on 9090. Hosting not described and no dates published, so hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "ip-dst",
+    "uuid": "ed141dba-fba0-5796-82e4-28bc06a4b88e",
+    "value": "135.136.74.165"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Network activity",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): Cloud storage endpoint that received stolen data. Shared hosting: Ransom-ISAC says alert, do not block blindly",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "hostname",
+    "uuid": "07675e73-2ac4-580f-9821-1a3ac2b2f1e3",
+    "value": "s3.fi-hel-1.imprezahost.com"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): mexcio-nishi-windows-x64.exe (mn.bin) encryptor, x64. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "4a77d58f-db28-5261-bcaa-037ff64a9c50",
+    "value": "0e7cc2b2a5a658dea5548bdbf745d670c7cc8f29f2cd1cb9291202b1a9866928"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): mexcio-nishi-windows-x86.exe (mn32.exe) encryptor, x86. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "6ad4d98d-a802-59d7-aef4-e66f11bc0411",
+    "value": "6e147bab2ffaddc17a6f73970d249cfab4b0e8aed4da0b83260381b575931b7b"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): SysUtil-K7.exe Rust driver loader and process killer. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "8a2ab312-cea7-5290-8e3b-c2c843e8dbfd",
+    "value": "1ff3cfb23be5ec39b000edb047b21d368113e306a7afdb4ae5c0fa47858aa866"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): k.exe .NET Defender killer with persistence. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "3097028d-1b55-555b-aee1-0f4b3307ff73",
+    "value": "b17a9cfe2cb75c3a4fb2d82f3cb99d9d8ad03ec123bd910e71f7484803d39720"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m2m2.exe native K7 driver loader. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "67c29cfa-653b-5734-b0af-f304d8080188",
+    "value": "dbdfa8b4fa34e7eb1d1f5467ac674993692d2031255ffcc2907f607388c66ec3"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m2.exe early K7 driver loader. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "4067f797-2b02-571d-9320-4333c97786e6",
+    "value": "cd05d80979894efe18aebadc06dbfab5a46d9083688f5d0f01d12560bba6a925"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): dumplsass.exe LSASS dumper. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "3f5492bf-2fbb-54d5-98c0-fa7cb5c510b0",
+    "value": "b09f9323c6aae98caa216dc70e834a08a20ad912dbf64bfcf8273a7b7927c561"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): pp.exe named-pipe privilege escalation. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "4c73f65d-b898-5bcf-b324-19adac816b7f",
+    "value": "2625682f6144074ce4828cd7336839151e2329a382630d7cd4642909d04d1fcc"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): ib.exe DPAPI data access. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "3a04941d-31b1-573f-8f10-0a86b2f1824d",
+    "value": "2804543ce2f13eff2358303c85dcf298bccda4f607bbe9aee5b3d54191247f44"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.hta reconnaissance download. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "bbbae4ce-ee07-5628-bc61-ecf61dcdee9b",
+    "value": "2d36de88c1da1a7252541df39b4e36f4955ed62de1aa31a62eed4bb80ae84237"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.ps1 file-share command backdoor. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "4b3735dd-850d-53f4-a6f2-811df35d5512",
+    "value": "cc1b2d62b20fa97ccffa1806f11f07c7db2cf1d0886d96681c0e8799c299ad42"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a.msi fake PrintFix installer, version 1. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "21ee6e37-741c-5516-bb1f-ae4c0e7e199d",
+    "value": "257d018c2c79799378e455f82c878d6d0f1c0943a8aebfd5ba29745d46c8d2d1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): t.msi fake PrintFix installer, version 2. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "1a975223-93c8-5fb1-a469-f3af25b68ff0",
+    "value": "2554426ccc0ea2d1b54167b776fcf13d53fb4577fae4a601eb0e81c6a708d41f"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): a2.msi fake PrintFix installer, version 3. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "b016a7ca-ca0d-56d4-93e7-7ce494c78e9a",
+    "value": "712722c2c8d1e4ea2cca5ad29d2a2cc326958155e9cf82ed9b9c0bd0bc8f6f05"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"usually-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): p6.exe .NET launcher inside the fake installers. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "4ca4e840-a42e-50bf-b478-097129fc5984",
+    "value": "588339841e867725e4cea4680dabcc6593e7bd42d0463bfc64997d64e015eae1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m4.exe registry tool for SAM and DPAPI_SYSTEM keys. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "6916c6c8-9b57-5ef2-93d4-ba9e5a0f7f9c",
+    "value": "9f8ddbecf07be3db1d4ca2a93bda08ba65ad52a529cea342906d3e3c65185e0f"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m5.exe registry tool, adds PolEKList. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "6e956aa3-1391-5500-abfe-ee720e19365f",
+    "value": "4e8a1b67219fbdd650f9bf923d72c5ec6b7111dc76bfc38bf72ce4fd414e0378"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[block_and_hunt] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): m6.exe registry tool, saves keys to files. Published from the Hyflock operator files",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": true,
+    "type": "sha256",
+    "uuid": "cefac6f4-fbf4-5dd2-9bbd-344537d46db5",
+    "value": "5a0e2622500ef8a7319aee2c9fcebd1d77db888e2e452b51efcc8ec34f6f7e02"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): K7RKScan.sys (2015 build), vulnerable K7 antivirus driver abused to kill processes. Vendor file, so hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "655fe2d1-9bdc-55f4-91d4-0505762a00d9",
+    "value": "b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): K7RKScan.sys (2025 build), vulnerable K7 antivirus driver abused to kill processes. Vendor file, so hunt only",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "386b6e8a-f520-54bf-91b6-3e9774dbe405",
+    "value": "5c6ce55a85f5d4640bd1485a72d0812bc4f5188ee966c5fe334248a7175d9040"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): cs.exe Chisel tunnel. Public tool, not unique to this actor",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "6e80dd7c-1b3c-5896-b124-b5298a4bdaec",
+    "value": "d8090f5058db31956d0503d0e4c9e16504d58623ba481715609a8ff1303d6e72"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): PrintSpoofer64.exe (ps64.exe) privilege escalation. Public tool, not unique to this actor",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "8a657800-4571-56c3-9942-fde231ac8aa5",
+    "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): ysoserial.jar Java deserialization. Public tool, not unique to this actor",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "1b30ce00-9aab-51a4-9e58-5a832abe87c5",
+    "value": "2c9bddd6a1a4ec66c1078ea97dacb61eb66d1c41aec7b6d21e3c72214ce170f1"
+   },
+   {
+    "Tag": [
+     {
+      "colour": "#3a87ad",
+      "name": "misp:confidence-level=\"fairly-confident\""
+     }
+    ],
+    "category": "Payload delivery",
+    "comment": "[hunt_only] Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC): How_to_Restore_My_Files.txt ransom note. Text file, evidence rather than malware",
+    "deleted": false,
+    "disable_correlation": false,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "sha256",
+    "uuid": "d337c18f-08b4-50ef-87a9-224d57ae6d80",
+    "value": "34f311201ec7bc31b77624e0e9d5e2ba53e91924c09959db4ba2505eb7245c36"
+   },
+   {
+    "category": "External analysis",
+    "comment": "Primary report (Ransom-ISAC)",
+    "deleted": false,
+    "disable_correlation": true,
+    "distribution": "5",
+    "timestamp": "1798834735",
+    "to_ids": false,
+    "type": "link",
+    "uuid": "c5de27b4-513e-5522-8648-72ebdc05e699",
+    "value": "https://ransom-isac.org/blog/hyflock-behind-the-mask/"
+   }
+  ],
+  "Orgc": {
+   "name": "Secure Data Solutions",
+   "uuid": "df7834db-91b1-5a8c-a70d-cf9254b9d682"
+  },
+  "Tag": [
+   {
+    "colour": "#ffffff",
+    "name": "tlp:clear"
+   },
+   {
+    "colour": "#004646",
+    "name": "osint:source-type=\"technical-report\""
+   }
+  ],
+  "analysis": "2",
+  "date": "2027-01-01",
+  "distribution": "3",
+  "info": "Ransom-ISAC: Hyflock ransomware, CyberStrikeAI operator (Ransom-ISAC)",
+  "publish_timestamp": "1798834735",
+  "published": true,
+  "threat_level_id": "2",
+  "timestamp": "1798834735",
+  "uuid": "ff044bb7-9029-566b-a4c9-d475dcc747ae"
+ }
+}

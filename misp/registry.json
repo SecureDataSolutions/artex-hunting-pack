@@ -14,6 +14,11 @@
   "sha256": "54f8ed7fd1791d164523f2976966c92aadad143ca3dbece897fbef1e8461f13b",
   "timestamp": 1798610157
  },
+ "https://agenticir.si/100daysofaofs/day-9": {
+  "date": "2027-01-01",
+  "sha256": "aba9d538208faf602539663bc112ce7de33335e88b3a27afca92fc8c62323c8e",
+  "timestamp": 1798834735
+ },
  "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/": {
   "date": "2026-12-25",
   "sha256": "919c7ed57c80b67cb5d66e728d7c9f1a860ad782928c487f560c4d4e3e30e52b",
@@ -69,10 +74,25 @@
   "sha256": "fd450284c7aefb6bb1db7132ed36286f3501c97805dd082fadbcbed286e4fa40",
   "timestamp": 1798215490
  },
+ "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt": {
+  "date": "2027-01-01",
+  "sha256": "c6da19b38fa24a8505c4fb7216ad0c59209d439763d166f21e6a4c225c9f8899",
+  "timestamp": 1798834735
+ },
  "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers": {
   "date": "2026-12-30",
   "sha256": "3baab61026fffff4c215b0c06b8579cac3d7666208587ee84eddddb8b59ed47b",
   "timestamp": 1798598383
+ },
+ "https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-9-how-artex-fell-into-my-trap-and-exposed-two-campaigns-b00c022d0313": {
+  "date": "2027-01-01",
+  "sha256": "a00176f5438f37b3ebc1945d027ab4a5d8da1902df1e15840a89e52d15831dd0",
+  "timestamp": 1798834735
+ },
+ "https://ransom-isac.org/blog/hyflock-behind-the-mask/": {
+  "date": "2027-01-01",
+  "sha256": "0ea4b6fe7e5f4cf8ce9745acbda33f1350f1abb9fad1dafef4a918cbc2d9795e",
+  "timestamp": 1798834735
  },
  "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/": {
   "date": "2026-12-25",
